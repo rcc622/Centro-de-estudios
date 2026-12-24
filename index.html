@@ -1845,6 +1845,23 @@ let PRIMARY_COURSE_ID = null; // primer curso activo (el del hero)
 // 'en' busca primero la variante en content/<curso>/en/<archivo>.
 function langOf(){ return DB.lang === 'en' ? 'en' : 'es'; }
 
+// Revuelve las opciones al cargar: el contenido viejo trae la correcta en la
+// segunda opción 6 de cada 10 veces y un quiz se pasaba contestando siempre "b".
+// Las opciones tipo "Cualquiera de los anteriores" se quedan al final.
+function barajarOpciones(x){
+  if(Array.isArray(x)){ x.forEach(barajarOpciones); return x; }
+  if(!x || typeof x !== 'object') return x;
+  if(Array.isArray(x.options) && x.correct !== undefined){
+    const fija = o => /^(todas|todos|ninguna|ninguno|cualquiera) (de )?(las|los)\b.*anteriores/i.test(o);
+    const idx = x.options.map((_, i) => i);
+    const orden = [...shuffleArr(idx.filter(i => !fija(x.options[i]))), ...idx.filter(i => fija(x.options[i]))];
+    x.options = orden.map(i => x.options[i]);
+    x.correct = Array.isArray(x.correct) ? x.correct.map(c => orden.indexOf(c)) : orden.indexOf(x.correct);
+  }
+  Object.values(x).forEach(barajarOpciones);
+  return x;
+}
+
 // Carga un JSON de contenido respetando el idioma seleccionado, con fallback
 // al archivo base si la variante de idioma no existe (así un curso sin traducir
 // sigue funcionando: cae al español actual). Devuelve null si tampoco existe base.
@@ -1852,11 +1869,11 @@ async function fetchContentJson(courseId, file){
   const lang = langOf();
   try {
     const r = await fetch(`content/${courseId}/${lang}/${file}`);
-    if(r.ok) return await r.json();
+    if(r.ok) return barajarOpciones(await r.json());
   } catch(e){ /* variante de idioma ausente → fallback */ }
   try {
     const r2 = await fetch(`content/${courseId}/${file}`);
-    if(r2.ok) return await r2.json();
+    if(r2.ok) return barajarOpciones(await r2.json());
   } catch(e){ /* base ausente */ }
   return null;
 }
