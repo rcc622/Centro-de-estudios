@@ -1,0 +1,547 @@
+{
+  "id": "m1",
+  "title": "Módulo 1 — Qué es Scrum y sus 6 principios",
+  "sections": {
+    "b1": {
+      "ico": "🏉",
+      "title": "Bloque 1",
+      "sub": "Qué es Scrum y en qué se distingue"
+    },
+    "b2": {
+      "ico": "🔍",
+      "title": "Bloque 2",
+      "sub": "Principios 1 a 3"
+    },
+    "b3": {
+      "ico": "⏱️",
+      "title": "Bloque 3",
+      "sub": "Principios 4 a 6"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "1.1",
+      "title": "Qué es Scrum",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La idea en corto",
+          "body": "<strong>Scrum</strong> es un <em>framework</em> (marco de trabajo) para sacar proyectos por partes. En lugar de planear todo al inicio y entregar todo al final, un equipo pequeño trabaja en ciclos cortos y al cierre de cada ciclo entrega algo que ya sirve. Es <strong>adaptable e iterativo</strong>: lo que aprendes en un ciclo cambia el siguiente. Imagina una panadería en Puebla que quiere vender en línea. Con Scrum, en un mes ya vende tres productos por WhatsApp; no espera un año a tener la tienda perfecta."
+        },
+        {
+          "type": "concept",
+          "h": "El Sprint: el corazón de Scrum",
+          "body": "Cada ciclo se llama <strong>Sprint</strong> (carrera corta). Dura de <strong>1 a 4 semanas</strong> y, una vez elegida, la duración se mantiene fija para que el equipo agarre ritmo. Al terminar un Sprint hay un avance que se podría entregar al cliente: se le dice <strong>potentially shippable</strong> (potencialmente entregable). Una clínica dental que hace su sistema de citas podría cerrar el primer Sprint con la agenda básica funcionando y dejar los recordatorios para el segundo."
+        },
+        {
+          "type": "concept",
+          "h": "De dónde viene el nombre",
+          "body": "A mediados de los 80, <strong>Hirotaka Takeuchi</strong> e <strong>Ikujiro Nonaka</strong> describieron una forma de crear productos en la que todo el equipo avanza junto, como en el rugby, y no como carrera de relevos donde cada área le pasa la estafeta a la siguiente. En rugby, el <em>scrum</em> es la formación en la que los jugadores empujan en bloque. De ahí salió el nombre."
+        },
+        {
+          "type": "concept",
+          "h": "Qué es la SBOK Guide",
+          "body": "La <strong>SBOK Guide</strong> (Scrum Body of Knowledge, guía del cuerpo de conocimiento de Scrum) es el libro de SCRUMstudy, y tu examen SFC se basa en ella. Organiza todo Scrum en tres cajones: <strong>6 principios</strong>, <strong>5 aspectos</strong> y <strong>19 procesos</strong> repartidos en <strong>5 fases</strong>. Sirve para proyectos de cualquier tamaño y cualquier industria, no solo software. Si te aprendes esos cuatro números ya tienes el mapa del examen."
+        },
+        {
+          "type": "kvtable",
+          "h": "El mapa que tienes que traer en la cabeza",
+          "rows": [
+            [
+              "6 principios",
+              "Las reglas de fondo. <strong>No se negocian.</strong>"
+            ],
+            [
+              "5 aspectos",
+              "Lo que cuidas todo el proyecto: Organization, Business Justification, Quality, Change, Risk."
+            ],
+            [
+              "5 fases",
+              "Initiate, Plan and Estimate, Implement, Review and Retrospect, Release."
+            ],
+            [
+              "19 procesos",
+              "Las actividades concretas dentro de las fases."
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Los <strong>principios son obligatorios</strong>. Los aspectos y los procesos sí se pueden adaptar a tu proyecto. Si una pregunta te ofrece \"adaptar los principios a la empresa\", es la opción mala."
+        },
+        {
+          "type": "mcq",
+          "q": "Una escuela de idiomas quiere usar Scrum, pero pide saltarse la colaboración porque \"no va con su cultura\". ¿Qué dice la SBOK Guide?",
+          "options": [
+            "Se puede solo durante el primer Sprint del proyecto",
+            "No se puede: los principios se aplican siempre",
+            "Se puede, porque cada empresa adapta los principios",
+            "Se puede, si el Scrum Master lo autoriza por escrito"
+          ],
+          "correct": 1,
+          "explanation": "Collaboration es uno de los 6 principios y los principios no son negociables. Lo que sí se adapta son los aspectos y los procesos.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la estructura correcta de la SBOK Guide?",
+          "options": [
+            "5 principios, 6 aspectos, 5 fases y 19 procesos",
+            "6 principios, 5 aspectos, 5 fases y 19 procesos",
+            "6 principios, 5 aspectos, 4 fases y 16 procesos",
+            "6 principios, 6 aspectos, 5 fases y 21 procesos"
+          ],
+          "correct": 1,
+          "explanation": "La confusión fácil es voltear principios (6) y aspectos (5).",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "Scrum contra la gestión tradicional",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Dos formas de manejar un proyecto",
+          "body": "La gestión <strong>tradicional</strong> (también le dicen <em>waterfall</em>, cascada) planea todo al inicio, sigue ese plan paso a paso y entrega al final. <strong>Scrum</strong> planea poco al arranque, entrega por ciclos y ajusta. Piensa en un hotel de Mérida que remodela. En modo tradicional cierra ocho meses y reabre con todo. En modo Scrum entrega un piso cada mes, escucha a los huéspedes y mejora el piso siguiente."
+        },
+        {
+          "type": "kvtable",
+          "h": "Lado a lado",
+          "rows": [
+            [
+              "En qué se enfoca",
+              "Scrum: las personas · Tradicional: los procesos"
+            ],
+            [
+              "Documentación",
+              "Scrum: la mínima necesaria · Tradicional: completa"
+            ],
+            [
+              "Planeación inicial",
+              "Scrum: baja · Tradicional: alta"
+            ],
+            [
+              "Estilo",
+              "Scrum: iterativo · Tradicional: lineal"
+            ],
+            [
+              "Prioridad",
+              "Scrum: valor de negocio, se revisa seguido · Tradicional: fija en el plan"
+            ],
+            [
+              "Mando",
+              "Scrum: descentralizado · Tradicional: centralizado"
+            ],
+            [
+              "Liderazgo",
+              "Scrum: de apoyo · Tradicional: mandar y controlar"
+            ],
+            [
+              "Cambios",
+              "Scrum: se actualiza el backlog · Tradicional: sistema formal de cambios"
+            ],
+            [
+              "Retorno (ROI)",
+              "Scrum: desde temprano · Tradicional: al final"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Qué ganas con Scrum",
+          "body": "Los beneficios de Scrum son consecuencia de trabajar en ciclos. Hay <strong>transparencia</strong> porque el avance está a la vista de todos. Hay <strong>retroalimentación continua</strong> porque cada Sprint se enseña al cliente. Hay <strong>valor temprano</strong> porque lo más importante se hace primero. Y hay <strong>sustainable pace</strong> (ritmo sostenible): el equipo trabaja a un paso que puede mantener, sin quemarse antes de la entrega."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Truco para preguntas de comparación: si la opción suena a <strong>control, plan fijo o jefe que ordena</strong>, es tradicional. Si suena a <strong>valor, equipo que decide o ajuste</strong>, es Scrum."
+        },
+        {
+          "type": "mcq",
+          "q": "Una aseguradora mide su proyecto por qué tan pegado va al plan original. ¿Qué enfoque describe?",
+          "options": [
+            "Scrum, porque el plan inicial manda sobre el valor",
+            "Gestión tradicional, que mide el apego al plan",
+            "Ninguno, porque el avance no se mide en proyectos",
+            "Scrum, que mide el apego al Sprint Backlog fijo"
+          ],
+          "correct": 1,
+          "explanation": "En lo tradicional el desempeño se mide por conformidad con el plan. En Scrum se mide por el valor de negocio entregado.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuándo empieza a llegar el retorno de inversión en un proyecto Scrum?",
+          "options": [
+            "Desde temprano y a lo largo del proyecto",
+            "Cuando el sponsor firma el Project Charter",
+            "Solo después de la fase Release definitiva",
+            "Al final, cuando se cierra todo el alcance"
+          ],
+          "correct": 0,
+          "explanation": "Como cada Sprint entrega algo útil y lo más valioso va primero, el ROI llega temprano. Esperar al final es lo típico de cascada.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "Control empírico, autoorganización y colaboración",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Principio 1: Empirical Process Control",
+          "body": "<strong>Empirical Process Control</strong> (control empírico del proceso) quiere decir decidir con lo que observas, no con lo que supusiste al inicio. Se sostiene en tres ideas: <strong>transparency</strong> (transparencia: todos ven cómo va el trabajo), <strong>inspection</strong> (inspección: revisas lo que se hizo) y <strong>adaptation</strong> (adaptación: cambias algo con lo que aprendiste). Una taquería que prueba una salsa nueva un fin de semana, ve cuánta gente la pide y ajusta la receta está haciendo exactamente eso."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las tres patas, con ejemplos",
+          "rows": [
+            [
+              "Transparency",
+              "Scrumboard y Burndown Chart a la vista, Project Vision Statement compartido, Daily Standup"
+            ],
+            [
+              "Inspection",
+              "Revisar entregables con el cliente al cierre del Sprint, retro del equipo"
+            ],
+            [
+              "Adaptation",
+              "Ajustar el backlog, resolver impedimentos y aplicar mejoras en el siguiente Sprint"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Principio 2: Self-organization",
+          "body": "<strong>Self-organization</strong> (autoorganización) significa que el equipo decide <em>cómo</em> hace el trabajo. Nadie le reparte tareas: los integrantes las toman. No quiere decir que cada quien haga lo que quiera, porque las prioridades las sigue marcando el negocio. Se busca porque la gente que decide su trabajo se compromete más y propone mejores ideas. En una agencia de viajes, el equipo elige quién arma los paquetes de playa y quién los de ciudad, sin esperar a que un jefe asigne."
+        },
+        {
+          "type": "concept",
+          "h": "Principio 3: Collaboration",
+          "body": "<strong>Collaboration</strong> (colaboración) es crear valor junto con el cliente y los interesados, no solo pasarse información. Tiene tres dimensiones que conviene saber por nombre. <strong>Awareness</strong>: saber en qué andan los demás. <strong>Articulation</strong>: repartir el trabajo en partes y volver a juntarlas. <strong>Appropriation</strong>: adaptar la herramienta a tu propia situación. Ayuda mucho la <strong>colocation</strong> (que el equipo trabaje en el mismo lugar), porque las dudas se resuelven en el momento."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "No confundas las dos ternas. <strong>Transparency, inspection, adaptation</strong> son de Empirical Process Control. <strong>Awareness, articulation, appropriation</strong> son de Collaboration. Es fácil mezclarlas porque las dos son listas de tres."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué trío pertenece a Empirical Process Control?",
+          "options": [
+            "Transparency, inspection, adaptation",
+            "Planning, execution, inspection",
+            "Transparency, articulation, adaptation",
+            "Awareness, articulation, appropriation"
+          ],
+          "correct": 0,
+          "explanation": "Awareness, articulation y appropriation son las dimensiones de Collaboration. La tercera opción mezcla las dos ternas a propósito.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "En un Scrum Team autoorganizado de una fintech, ¿quién decide cómo se hace el trabajo del Sprint?",
+          "options": [
+            "El Product Owner, tarea por tarea",
+            "El propio Scrum Team",
+            "El sponsor, porque pone el presupuesto",
+            "El Scrum Master, que reparte las tareas"
+          ],
+          "correct": 1,
+          "explanation": "El Product Owner dice qué importa más; el equipo decide cómo hacerlo. El Scrum Master facilita, no asigna.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Prioridad por valor, tiempo fijo e iteraciones",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Principio 4: Value-based Prioritization",
+          "body": "<strong>Value-based Prioritization</strong> (priorizar por valor) es hacer primero lo que más le sirve al negocio y al cliente. Para ordenar la lista se pesan tres cosas: el <strong>valor</strong>, el <strong>riesgo o incertidumbre</strong> y las <strong>dependencias</strong> (qué tiene que existir antes). Una farmacia que arma su app pone primero \"pedir a domicilio\" y deja para después \"cambiar el color del tema\". Si el proyecto se detuviera a la mitad, ya se quedó con lo más valioso."
+        },
+        {
+          "type": "concept",
+          "h": "Principio 5: Time-boxing",
+          "body": "<strong>Time-boxing</strong> (cajas de tiempo) es ponerle un límite fijo a cada actividad y respetarlo. Lo que no se terminó no estira la caja: pasa a la siguiente. Sirve para evitar juntas eternas y para que nadie pula de más un detalle que no importa. Se aplica a los Sprints y a las juntas. Si en una distribuidora la junta diaria es de 15 minutos, a los 15 minutos se acaba, y lo pendiente se ve aparte con quien le toca."
+        },
+        {
+          "type": "kvtable",
+          "h": "Los tiempos que tienes que saber",
+          "rows": [
+            [
+              "Sprint",
+              "1 a 4 semanas"
+            ],
+            [
+              "Daily Standup Meeting",
+              "15 minutos, siempre"
+            ],
+            [
+              "Sprint Planning Meeting",
+              "8 h para un Sprint de un mes (2 h por semana)"
+            ],
+            [
+              "Sprint Review Meeting",
+              "4 h para un Sprint de un mes (1 h por semana)"
+            ],
+            [
+              "Retrospect Sprint Meeting",
+              "4 h para un Sprint de un mes (1 h por semana)"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Principio 6: Iterative Development",
+          "body": "<strong>Iterative Development</strong> (desarrollo iterativo) es construir por vueltas: haces una versión, la enseñas, aprendes y haces la siguiente mejor. Funciona porque el cliente casi nunca sabe con detalle lo que quiere hasta que lo ve. Un museo que diseña su recorrido en audio prueba primero una sala, mira qué se saltan los visitantes y corrige antes de grabar las demás. Así el cambio cuesta poco, porque llega temprano."
+        },
+        {
+          "type": "warn",
+          "label": "OJO CON LA EDICIÓN",
+          "body": "En material viejo vas a ver Sprints de <strong>1 a 6 semanas</strong>. La edición actual de la SBOK Guide y su glosario dicen <strong>1 a 4 semanas</strong>. Si te toca una pregunta así, contesta con lo que diga el material de tu clase; si solo aparece una de las dos, esa es."
+        },
+        {
+          "type": "mcq",
+          "q": "Tu Sprint dura 2 semanas. ¿De cuánto es la caja del Sprint Planning Meeting?",
+          "options": [
+            "15 minutos",
+            "2 horas",
+            "4 horas",
+            "8 horas"
+          ],
+          "correct": 2,
+          "explanation": "Son 2 horas por cada semana de Sprint: 2 × 2 = 4. Las 8 horas son para un Sprint de un mes.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "A los 15 minutos de Daily Standup queda un tema abierto. ¿Qué haces?",
+          "options": [
+            "Cierras la junta y lo ves aparte con los involucrados",
+            "Le pasas la decisión al sponsor en ese mismo momento",
+            "Cancelas la junta de mañana para compensar el tiempo",
+            "Alargas la junta hasta que el tema quede resuelto"
+          ],
+          "correct": 0,
+          "explanation": "Time-boxing: la caja no se estira. El tema se trata después, solo con quien hace falta.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "1.caso",
+      "title": "Caso a resolver · La cadena de gimnasios",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Un gimnasio que quiere su app",
+          "body": "Una cadena de gimnasios en Querétaro quiere una app. El director pide un plan de un año con todo definido desde hoy. No sabe si a sus socios les importa más reservar clases o ver rutinas. Tú propones trabajar con Scrum."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es el mejor argumento para no cerrar todo el alcance hoy?",
+          "options": [
+            "Scrum prohíbe planear antes del primer Sprint",
+            "Hay dudas que solo se aclaran mostrando avances",
+            "Así el equipo se ahorra toda la documentación",
+            "Un plan anual sale siempre más caro que un Sprint"
+          ],
+          "correct": 1,
+          "explanation": "Cuando no está claro qué quiere el usuario, el control empírico y las iteraciones te dejan aprender barato. Scrum sí planea y sí documenta lo necesario.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "El director pregunta qué se hace primero. ¿Qué respondes?",
+          "options": [
+            "Lo que el equipo técnico tenga más dominado",
+            "Lo más fácil, para mostrar avance rápido",
+            "Todo al mismo tiempo, repartido por áreas",
+            "Lo que más valor dé a los socios y al negocio"
+          ],
+          "correct": 3,
+          "explanation": "Value-based Prioritization. Lo fácil o lo conocido puede ir primero solo si además es lo valioso.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Tras el primer Sprint, los socios casi no usan la reserva y piden rutinas. Cambian la prioridad. ¿Qué parte del control empírico es ese cambio?",
+          "options": [
+            "Transparency",
+            "Time-boxing",
+            "Articulation",
+            "Adaptation"
+          ],
+          "correct": 3,
+          "explanation": "Ver los datos es transparencia e inspección. Cambiar algo por lo que viste es adaptación.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.match",
+      "title": "Emparejar los 6 principios",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Empirical Process Control",
+          "Decidir con lo observado: transparencia, inspección y adaptación"
+        ],
+        [
+          "Self-organization",
+          "El equipo decide cómo hace su trabajo"
+        ],
+        [
+          "Collaboration",
+          "Crear valor junto con cliente e interesados"
+        ],
+        [
+          "Value-based Prioritization",
+          "Primero lo que más sirve al negocio"
+        ],
+        [
+          "Time-boxing",
+          "Límite de tiempo fijo para cada actividad"
+        ],
+        [
+          "Iterative Development",
+          "Construir por vueltas y mejorar en cada una"
+        ]
+      ]
+    },
+    {
+      "id": "1.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explícale a un dueño de restaurante qué es Scrum y por qué no necesita definir todo desde el inicio.",
+          "hint": "Piensa en ciclos cortos y en lo que aprendes de cada uno.",
+          "keywords": [
+            "Sprint",
+            "1 a 4 semanas",
+            "valor",
+            "ajustar"
+          ],
+          "model": "Scrum es una forma de sacar un proyecto por partes en lugar de esperar al final. El trabajo se divide en ciclos llamados <strong>Sprint</strong>, que duran de 1 a 4 semanas, y cada uno cierra con algo que ya se puede usar. Primero se hace lo que da más valor al negocio. Al final de cada ciclo enseñas el avance, escuchas y puedes ajustar lo que sigue. No hace falta definir todo hoy porque muchas dudas solo se aclaran cuando el cliente ve algo funcionando. En un restaurante, abrirías pedidos en línea con diez platillos y crecerías el menú con lo que la gente sí pide.",
+          "explanation": "Es la misma idea que la diferencia entre Scrum y gestión tradicional."
+        },
+        {
+          "type": "recall",
+          "q": "Nombra las tres patas del control empírico y da un ejemplo de cada una.",
+          "hint": "Ver, revisar, cambiar.",
+          "keywords": [
+            "transparency",
+            "inspection",
+            "adaptation"
+          ],
+          "model": "El control empírico decide con lo que se observa. La primera pata es <strong>transparency</strong> (transparencia): el avance está a la vista de todos, por ejemplo en un Scrumboard. La segunda es <strong>inspection</strong> (inspección): se revisa el trabajo contra lo que se esperaba, como cuando el cliente ve el entregable al cierre del Sprint. La tercera es <strong>adaptation</strong> (adaptación): se cambia algo con lo aprendido, como mover la prioridad del backlog. Van en cadena, porque sin transparencia no hay qué inspeccionar, y sin inspección no sabes qué adaptar.",
+          "explanation": "No las confundas con awareness, articulation y appropriation, que son de Collaboration."
+        },
+        {
+          "type": "recall",
+          "q": "¿Qué es time-boxing y cuáles son los tiempos de las juntas para un Sprint de un mes?",
+          "hint": "Cuatro juntas: una es diaria.",
+          "keywords": [
+            "15 minutos",
+            "8 horas",
+            "4 horas"
+          ],
+          "model": "Time-boxing es poner un límite fijo de tiempo a cada actividad y no estirarlo: lo que falta pasa a la siguiente caja. El Daily Standup es de 15 minutos sin importar cuánto dure el Sprint. Para un Sprint de un mes, el Sprint Planning tiene hasta 8 horas. El Sprint Review tiene hasta 4 horas, y el Retrospect Sprint también. Si el Sprint es más corto, los tiempos bajan en proporción: 2 horas por semana para planear y 1 hora por semana para cada una de las otras dos.",
+          "explanation": "Con un Sprint de 2 semanas serían 4, 2 y 2 horas."
+        }
+      ]
+    },
+    {
+      "id": "1.flash",
+      "title": "Flashcards del Módulo 1",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿Cuántos principios, aspectos, fases y procesos hay?",
+          "a": "6 principios, 5 aspectos, 5 fases, 19 procesos."
+        },
+        {
+          "q": "¿Qué parte de Scrum no se negocia?",
+          "a": "Los 6 principios."
+        },
+        {
+          "q": "Los 6 principios",
+          "a": "Empirical Process Control, Self-organization, Collaboration, Value-based Prioritization, Time-boxing, Iterative Development."
+        },
+        {
+          "q": "Las 3 patas de Empirical Process Control",
+          "a": "Transparency, inspection, adaptation."
+        },
+        {
+          "q": "Las 3 dimensiones de Collaboration",
+          "a": "Awareness, articulation, appropriation."
+        },
+        {
+          "q": "¿Cuánto dura un Sprint?",
+          "a": "De 1 a 4 semanas."
+        },
+        {
+          "q": "¿Cuánto dura el Daily Standup?",
+          "a": "15 minutos, siempre."
+        },
+        {
+          "q": "Sprint Planning en un Sprint de un mes",
+          "a": "8 horas (2 h por semana)."
+        },
+        {
+          "q": "Sprint Review en un Sprint de un mes",
+          "a": "4 horas (1 h por semana)."
+        },
+        {
+          "q": "Retrospect Sprint en un Sprint de un mes",
+          "a": "4 horas (1 h por semana)."
+        },
+        {
+          "q": "¿Qué se pesa para priorizar?",
+          "a": "Valor, riesgo o incertidumbre, y dependencias."
+        },
+        {
+          "q": "¿De dónde viene el nombre Scrum?",
+          "a": "Del rugby. Takeuchi y Nonaka, mediados de los 80."
+        },
+        {
+          "q": "Colocation",
+          "a": "El equipo trabaja en el mismo lugar para coordinarse mejor."
+        },
+        {
+          "q": "¿Cómo se mide el desempeño en Scrum?",
+          "a": "Por el valor de negocio entregado, no por el apego al plan."
+        }
+      ]
+    }
+  ]
+}

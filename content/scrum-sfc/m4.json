@@ -1,0 +1,500 @@
+{
+  "id": "m4",
+  "title": "Módulo 4 — Arrancar y planear: procesos 1 al 12",
+  "sections": {
+    "b1": {
+      "ico": "🚀",
+      "title": "Bloque 1",
+      "sub": "Las 5 fases y la fase Initiate"
+    },
+    "b2": {
+      "ico": "📝",
+      "title": "Bloque 2",
+      "sub": "User Stories y estimación"
+    },
+    "b3": {
+      "ico": "📋",
+      "title": "Bloque 3",
+      "sub": "Tareas y Sprint Backlog"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "El mapa de los 19 procesos",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Fases y procesos",
+          "body": "Los <strong>19 procesos</strong> son las actividades concretas de un proyecto Scrum. Se agrupan en <strong>5 fases</strong>. No todas pasan una sola vez: <strong>Initiate</strong> se hace al arrancar; <strong>Plan and Estimate</strong>, <strong>Implement</strong> y <strong>Review and Retrospect</strong> se repiten en cada Sprint; y <strong>Release</strong> ocurre cuando se entrega al cliente, que no tiene que ser en cada Sprint."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las 5 fases en orden",
+          "rows": [
+            [
+              "1. Initiate (6)",
+              "Visión, personas y lista de pendientes"
+            ],
+            [
+              "2. Plan and Estimate (6)",
+              "Historias, estimación, compromiso y tareas"
+            ],
+            [
+              "3. Implement (3)",
+              "Construir, junta diaria y refinar el backlog"
+            ],
+            [
+              "4. Review and Retrospect (2)",
+              "Mostrar y mejorar"
+            ],
+            [
+              "5. Release (2)",
+              "Entregar y cerrar"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "TRUCO DE MEMORIA",
+          "body": "La cuenta es <strong>6 + 6 + 3 + 2 + 2 = 19</strong>. Con eso ubicas cualquier proceso y descartas opciones rápido."
+        },
+        {
+          "type": "warn",
+          "label": "OJO CON LA EDICIÓN",
+          "body": "Los nombres cambiaron en la edición actual de la SBOK Guide. En apuntes viejos vas a ver <em>Groom</em> en lugar de <strong>Refine</strong>, <em>Create Tasks</em> en lugar de <strong>Identify Tasks</strong>, <em>Create Sprint Backlog</em> en lugar de <strong>Update Sprint Backlog</strong> y <em>Retrospect Project</em> en lugar de <strong>Retrospect Release</strong>. Además, <em>Approve, Estimate, and Commit User Stories</em> era un solo proceso y hoy son dos: <strong>Estimate</strong> y <strong>Commit</strong>. Es la misma idea con otro nombre."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es el orden correcto de las fases?",
+          "options": [
+            "Initiate, Plan and Estimate, Implement, Release, Review and Retrospect",
+            "Plan and Estimate, Initiate, Implement, Review and Retrospect, Release",
+            "Initiate, Implement, Plan and Estimate, Release, Review and Retrospect",
+            "Initiate, Plan and Estimate, Implement, Review and Retrospect, Release"
+          ],
+          "correct": 3,
+          "explanation": "Release va al final: primero se muestra y se acepta el trabajo, y luego se entrega.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué fase se hace al arrancar y no se repite en cada Sprint?",
+          "options": [
+            "Implement",
+            "Initiate",
+            "Plan and Estimate",
+            "Review and Retrospect"
+          ],
+          "correct": 1,
+          "explanation": "Visión, equipo y backlog inicial se arman al comienzo. Las otras tres se repiten por Sprint.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Initiate: del sueño a la lista",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "kvtable",
+          "h": "Procesos 1 al 6",
+          "rows": [
+            [
+              "1. Create Project Vision",
+              "Nace el Project Vision Statement y se nombra al Product Owner"
+            ],
+            [
+              "2. Identify Scrum Master and Business Stakeholder(s)",
+              "Se elige al Scrum Master y a los interesados"
+            ],
+            [
+              "3. Form Scrum Team",
+              "Se arma el equipo"
+            ],
+            [
+              "4. Develop Epic(s)",
+              "La visión se baja a historias grandes"
+            ],
+            [
+              "5. Create Prioritized Product Backlog",
+              "Lista ordenada y Done Criteria"
+            ],
+            [
+              "6. Conduct Release Planning",
+              "Calendario de entregas y duración del Sprint"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Project Vision Statement",
+          "body": "El <strong>Project Vision Statement</strong> (declaración de visión) dice en pocas líneas qué necesidad de negocio resuelve el proyecto. Habla del <strong>qué y para qué</strong>, no del cómo. Para un acuario sería: \"que cualquier familia compre su entrada en un minuto desde el celular\". Si ahí ya dice con qué tecnología se hará, está mal escrita."
+        },
+        {
+          "type": "concept",
+          "h": "Epic y Prioritized Product Backlog",
+          "body": "Un <strong>Epic</strong> (épica) es una historia muy grande y todavía borrosa, como \"compra de boletos\". Después se parte en historias chicas. El <strong>Prioritized Product Backlog</strong> (lista priorizada de pendientes del producto) es la única lista ordenada de todo lo que el proyecto podría hacer. La maneja el <strong>Product Owner</strong> y nunca se considera terminada mientras el proyecto siga vivo."
+        },
+        {
+          "type": "concept",
+          "h": "Release Planning",
+          "body": "En <strong>Conduct Release Planning</strong> el Product Owner y el equipo arman el <strong>Release Planning Schedule</strong> (calendario de entregas): qué se libera y cuándo. Aquí también se fija la <strong>duración del Sprint</strong>. No todos los Sprints terminan en una entrega al público: el acuario puede juntar tres Sprints y salir antes de vacaciones."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Se confunden dos cosas de esta fase. Los <strong>Done Criteria</strong> se definen en <strong>Create Prioritized Product Backlog</strong>. La <strong>duración del Sprint</strong> se define en <strong>Conduct Release Planning</strong>."
+        },
+        {
+          "type": "mcq",
+          "q": "¿En qué proceso se define la duración del Sprint?",
+          "options": [
+            "Conduct Release Planning",
+            "Create Prioritized Product Backlog",
+            "Create Project Vision",
+            "Update Sprint Backlog"
+          ],
+          "correct": 0,
+          "explanation": "Sale junto con el Release Planning Schedule, todavía en la fase Initiate.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "\"Quiero un portal para mis pacientes\", dicho al inicio por una clínica y sin más detalle, es:",
+          "options": [
+            "Un Done Criteria",
+            "Una Task",
+            "Un Sprint Backlog",
+            "Un Epic"
+          ],
+          "correct": 3,
+          "explanation": "Es grande y borroso; luego se parte en User Stories.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "User Stories y estimación",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es una User Story",
+          "body": "Una <strong>User Story</strong> (historia de usuario) describe en una frase lo que alguien necesita. El formato es: <strong>\"Como [quién], quiero [qué], para [beneficio]\"</strong>. Por ejemplo: \"Como huésped, quiero hacer el check-in desde mi celular, para no formarme\". Cada una trae sus <strong>Acceptance Criteria</strong>. En <strong>Create User Stories</strong> (proceso 7) el <strong>Product Owner</strong> las escribe y las agrega al backlog."
+        },
+        {
+          "type": "concept",
+          "h": "Estimar en grupo",
+          "body": "En <strong>Estimate User Stories</strong> (proceso 8) el <strong>Scrum Team</strong> calcula el esfuerzo, con apoyo del Scrum Master. Se suele usar <strong>story points</strong> (puntos de historia): un número que compara tamaños, no horas. Si \"cambiar contraseña\" vale 2, \"pagar con tarjeta\" quizá vale 8. Se compara porque a la gente se le da mejor decir \"esto es cuatro veces más grande\" que \"esto toma 13 horas\"."
+        },
+        {
+          "type": "kvtable",
+          "h": "Técnicas para estimar",
+          "rows": [
+            [
+              "Planning Poker",
+              "Cada quien saca una carta al mismo tiempo, se discuten las diferencias y se repite"
+            ],
+            [
+              "Wideband Delphi",
+              "Estimación anónima en rondas, hasta que se acercan"
+            ],
+            [
+              "Affinity Estimation",
+              "Se acomodan muchas historias rápido en grupos: chica, mediana, grande"
+            ],
+            [
+              "Relative Sizing",
+              "Comparar una historia con otra ya conocida"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Comprometerse",
+          "body": "En <strong>Commit User Stories</strong> (proceso 9) el <strong>Scrum Team</strong> elige cuántas de las historias de arriba de la lista puede terminar y se compromete. De aquí sale el <strong>Sprint Backlog</strong>. Para calcular cuánto cabe se usa la <strong>velocity</strong> (velocidad): cuántos puntos terminó el equipo en Sprints anteriores. Si una mensajería cerró 20, 22 y 18 puntos, comprometerse a 40 es pedir problemas."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Quién escribe las User Stories según el proceso Create User Stories?",
+          "options": [
+            "El Scrum Guidance Body",
+            "El sponsor",
+            "El Scrum Master",
+            "El Product Owner"
+          ],
+          "correct": 3,
+          "explanation": "El Product Owner las crea con sus criterios de aceptación. El equipo las estima después.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "En Planning Poker salen un 3 y un 13 para la misma historia. ¿Qué sigue?",
+          "options": [
+            "Tomar el 13 para quedar del lado seguro",
+            "Que ambos expliquen por qué y se vote otra vez",
+            "Que decida el Product Owner por su cuenta",
+            "Sacar el promedio y anotar 8 como estimación"
+          ],
+          "correct": 1,
+          "explanation": "La diferencia avisa que alguien vio algo que el otro no. El valor está en la plática.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "De historias a tareas",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Procesos 10 al 12",
+          "body": "Ya con las historias comprometidas, el equipo las parte. En <strong>Identify Tasks</strong> (10) cada historia se divide en tareas concretas y sale la <strong>Task List</strong> (lista de tareas). En <strong>Estimate Tasks</strong> (11) se calcula el esfuerzo de cada una; este proceso es <strong>opcional</strong>. En <strong>Update Sprint Backlog</strong> (12) todo eso se pasa al Sprint Backlog."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo se ve",
+          "body": "Historia: \"Como huésped, quiero hacer el check-in desde mi celular\". Tareas: diseñar la pantalla, conectar con el sistema de habitaciones, probar con tres reservaciones y escribir la ayuda. Todo esto pasa en el <strong>Sprint Planning Meeting</strong>, y las tareas las propone el equipo, no el Scrum Master."
+        },
+        {
+          "type": "kvtable",
+          "h": "Dos backlogs, no los confundas",
+          "rows": [
+            [
+              "Prioritized Product Backlog",
+              "Todo el proyecto · Lo maneja el Product Owner · Cambia siempre"
+            ],
+            [
+              "Sprint Backlog",
+              "Solo este Sprint · Lo maneja el Scrum Team · Lo comprometido se respeta"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál de estos procesos es opcional?",
+          "options": [
+            "Commit User Stories",
+            "Estimate User Stories",
+            "Identify Tasks",
+            "Estimate Tasks"
+          ],
+          "correct": 3,
+          "explanation": "Muchos equipos estiman solo historias y dejan las tareas sin número.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "El equipo de una arrocera ve en una lista solo lo que hará estas dos semanas. ¿Qué lista es?",
+          "options": [
+            "Impediment Log",
+            "Prioritized Product Backlog",
+            "Sprint Backlog",
+            "Release Planning Schedule"
+          ],
+          "correct": 2,
+          "explanation": "Limitado al Sprint = Sprint Backlog. Lo de todo el proyecto está en el Prioritized Product Backlog.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.caso",
+      "title": "Caso a resolver · La veterinaria",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Citas para mascotas",
+          "body": "Una veterinaria de León quiere una app de citas. Ya tiene visión, Scrum Master y equipo. La dueña, que es Product Owner, escribió: \"Como dueño de mascota, quiero ver los horarios libres, para agendar sin llamar\". El equipo cerró 15, 17 y 16 puntos en sus últimos tres Sprints."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué le falta a esa User Story para poder aceptarse después?",
+          "options": [
+            "La lista de tareas técnicas",
+            "Un nombre de responsable",
+            "La fecha exacta de entrega",
+            "Sus Acceptance Criteria"
+          ],
+          "correct": 3,
+          "explanation": "Sin criterios de aceptación nadie puede decir objetivamente si quedó bien.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿A cuántos puntos conviene comprometerse en el próximo Sprint?",
+          "options": [
+            "A 8, para terminar siempre antes",
+            "A los 48 que suman los tres Sprints",
+            "Alrededor de 25, para subir el ritmo",
+            "Alrededor de 16"
+          ],
+          "correct": 3,
+          "explanation": "La velocity promedio es 16. Es la mejor pista de lo que de verdad cabe.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "La dueña dice: \"son 3 puntos, está fácil\". ¿Qué corresponde?",
+          "options": [
+            "Dejar la historia sin estimar esta vez",
+            "Usar 3, porque ella maneja el backlog",
+            "Que el equipo estime y ella aclare dudas",
+            "Que el Scrum Master ponga el número final"
+          ],
+          "correct": 2,
+          "explanation": "Estima el Scrum Team. La Product Owner explica qué necesita.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.order",
+      "title": "Ordenar los procesos de Initiate",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 procesos con ▲▼ y verifica.",
+      "items": [
+        "Create Project Vision",
+        "Identify Scrum Master and Business Stakeholder(s)",
+        "Form Scrum Team",
+        "Develop Epic(s)",
+        "Create Prioritized Product Backlog",
+        "Conduct Release Planning"
+      ],
+      "explanation": "Primero la visión, luego las personas (Scrum Master, interesados y equipo), después las historias grandes, la lista ordenada y al final el calendario de entregas."
+    },
+    {
+      "id": "4.order2",
+      "title": "Ordenar los procesos de Plan and Estimate",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 procesos con ▲▼ y verifica.",
+      "items": [
+        "Create User Stories",
+        "Estimate User Stories",
+        "Commit User Stories",
+        "Identify Tasks",
+        "Estimate Tasks",
+        "Update Sprint Backlog"
+      ],
+      "explanation": "Primero las historias (crear, estimar, comprometer) y luego las tareas (identificar, estimar, anotar)."
+    },
+    {
+      "id": "4.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Cuenta qué pasa en la fase Initiate, desde la idea hasta tener con qué trabajar.",
+          "hint": "Visión, personas, lista, calendario.",
+          "keywords": [
+            "visión",
+            "Product Owner",
+            "Epics",
+            "Backlog",
+            "duración del Sprint"
+          ],
+          "model": "Todo empieza con la visión: una declaración corta de la necesidad de negocio, y ahí se nombra al Product Owner. Luego se elige al Scrum Master y a los interesados, y se forma el Scrum Team. Con la visión se escriben los Epics, que son historias grandes y todavía borrosas. Esas se ordenan en el Prioritized Product Backlog, donde también se definen los Done Criteria. Al final se hace el plan de entregas, que fija qué se libera, cuándo, y la duración del Sprint.",
+          "explanation": "Fíjate en qué proceso sale cada cosa; ahí es donde es fácil confundirse."
+        },
+        {
+          "type": "recall",
+          "q": "¿En qué se diferencian el Prioritized Product Backlog y el Sprint Backlog?",
+          "hint": "Alcance, dueño y qué tanto cambia.",
+          "keywords": [
+            "todo el proyecto",
+            "Product Owner",
+            "Scrum Team",
+            "este Sprint"
+          ],
+          "model": "El Prioritized Product Backlog es la lista de todo el proyecto, ordenada por valor. La maneja el Product Owner y cambia siempre que aparece algo nuevo. El Sprint Backlog es solo lo que se hará en este Sprint, con sus tareas. Lo maneja el Scrum Team, porque es su compromiso. El segundo sale del primero: el equipo toma las historias de arriba hasta donde su velocity le alcanza.",
+          "explanation": "Si la pregunta dice \"solo lo de estas semanas\", es Sprint Backlog."
+        }
+      ]
+    },
+    {
+      "id": "4.flash",
+      "title": "Flashcards del Módulo 4",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿Cuántos procesos tiene cada fase?",
+          "a": "6 + 6 + 3 + 2 + 2 = 19."
+        },
+        {
+          "q": "Fase 1",
+          "a": "Initiate: visión, personas y backlog."
+        },
+        {
+          "q": "Fase 2",
+          "a": "Plan and Estimate: historias, compromiso y tareas."
+        },
+        {
+          "q": "Project Vision Statement",
+          "a": "Qué necesidad de negocio se resuelve. No dice cómo."
+        },
+        {
+          "q": "Epic",
+          "a": "Historia grande y borrosa que luego se parte."
+        },
+        {
+          "q": "¿Dónde se definen los Done Criteria?",
+          "a": "En Create Prioritized Product Backlog."
+        },
+        {
+          "q": "¿Dónde se define la duración del Sprint?",
+          "a": "En Conduct Release Planning."
+        },
+        {
+          "q": "Formato de User Story",
+          "a": "Como [quién], quiero [qué], para [beneficio]."
+        },
+        {
+          "q": "Story points",
+          "a": "Tamaño relativo de una historia, no horas."
+        },
+        {
+          "q": "Planning Poker",
+          "a": "Cartas al mismo tiempo, se discuten diferencias y se repite."
+        },
+        {
+          "q": "Velocity",
+          "a": "Puntos que el equipo termina por Sprint."
+        },
+        {
+          "q": "¿Qué proceso de planeación es opcional?",
+          "a": "Estimate Tasks."
+        },
+        {
+          "q": "¿De qué proceso sale el Sprint Backlog?",
+          "a": "De Commit User Stories; se detalla en Update Sprint Backlog."
+        },
+        {
+          "q": "Nombre viejo de Refine Prioritized Product Backlog",
+          "a": "Groom Prioritized Product Backlog."
+        }
+      ]
+    }
+  ]
+}

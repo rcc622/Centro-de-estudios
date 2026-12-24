@@ -1,0 +1,539 @@
+{
+  "id": "m3",
+  "title": "Módulo 3 — Los aspectos: negocio, calidad, cambio y riesgo",
+  "sections": {
+    "b1": {
+      "ico": "💰",
+      "title": "Bloque 1",
+      "sub": "Business Justification"
+    },
+    "b2": {
+      "ico": "✅",
+      "title": "Bloque 2",
+      "sub": "Quality"
+    },
+    "b3": {
+      "ico": "🔄",
+      "title": "Bloque 3",
+      "sub": "Change y Risk"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Business Justification: ¿vale la pena?",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Los 5 aspectos",
+          "body": "Los <strong>aspectos</strong> son lo que cuidas de principio a fin del proyecto. Son cinco: <strong>Organization</strong> (los roles, que ya viste), <strong>Business Justification</strong>, <strong>Quality</strong>, <strong>Change</strong> y <strong>Risk</strong>. A diferencia de los principios, estos sí se adaptan a tu proyecto."
+        },
+        {
+          "type": "concept",
+          "h": "La pregunta de fondo",
+          "body": "<strong>Business Justification</strong> (justificación de negocio) responde a \"¿por qué hace falta este proyecto?\". Se revisa <strong>antes de empezar</strong> y se vuelve a revisar <strong>durante todo el proyecto</strong>. El principal responsable es el Product Owner. Si a media obra la razón deja de existir, lo sano es cambiar el rumbo o parar. Una papelera que iba a automatizar una línea de sobres tendría que revisar su proyecto si su cliente principal deja de comprar sobres."
+        },
+        {
+          "type": "concept",
+          "h": "Value-driven delivery",
+          "body": "<strong>Value-driven delivery</strong> (entrega guiada por valor) quiere decir dar resultados pronto y seguido, no apostar todo al final. Ningún proyecto garantiza éxito, así que cada entrega temprana reduce la apuesta y demuestra a los interesados que vale la pena seguir."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las cuentas básicas del negocio",
+          "rows": [
+            [
+              "ROI (Return on Investment)",
+              "Ganancia neta entre el costo. Si inviertes $100,000 MXN y te quedan $25,000 MXN de ganancia, el ROI es 25%."
+            ],
+            [
+              "NPV (Net Present Value)",
+              "Cuánto vale hoy un dinero que llegará después."
+            ],
+            [
+              "IRR (Internal Rate of Return)",
+              "La tasa a la que lo que entra y lo que sale valen lo mismo. En general, más alta es mejor."
+            ]
+          ]
+        },
+        {
+          "type": "kvtable",
+          "h": "Formas de priorizar",
+          "rows": [
+            [
+              "MoSCoW",
+              "Must, Should, Could, Won't have"
+            ],
+            [
+              "Monopoly Money",
+              "El cliente recibe dinero de juguete por el total del presupuesto y lo gasta en lo que más quiere"
+            ],
+            [
+              "100-Point Method",
+              "El cliente reparte 100 puntos"
+            ],
+            [
+              "Paired Comparison",
+              "Comparas de dos en dos y gana una"
+            ],
+            [
+              "Kano Analysis",
+              "Clasifica por gusto del cliente: exciters, satisfiers, dissatisfiers, indifferent"
+            ],
+            [
+              "Simple Schemes",
+              "Etiquetas alta, media, baja. Fácil, pero todo acaba en \"alta\""
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuándo se revisa la justificación de negocio?",
+          "options": [
+            "Solo al final, para calcular el retorno real",
+            "Antes de empezar y a lo largo del proyecto",
+            "Solo antes de empezar, para liberar el presupuesto",
+            "Únicamente si el sponsor pide cancelar"
+          ],
+          "correct": 1,
+          "explanation": "Se valida al inicio y se vuelve a verificar durante todo el proyecto, porque las condiciones cambian.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un hotel le da a su cliente 100 puntos para repartir entre las funciones que quiere. ¿Qué técnica usa?",
+          "options": [
+            "Monopoly Money",
+            "Kano Analysis",
+            "100-Point Method",
+            "Paired Comparison"
+          ],
+          "correct": 2,
+          "explanation": "Repartir puntos es 100-Point. Con dinero de juguete por el monto del presupuesto sería Monopoly Money.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Quality: cuándo algo está terminado",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es calidad en Scrum",
+          "body": "<strong>Quality</strong> es que el entregable cumpla los <strong>Acceptance Criteria</strong> (criterios de aceptación) y dé el valor que el cliente espera. No es \"que quede bonito\" ni \"que tenga de todo\". La calidad se trabaja dentro del Sprint: el mismo equipo construye, prueba y documenta. Así los errores salen pronto y no al final."
+        },
+        {
+          "type": "concept",
+          "h": "Acceptance Criteria contra Done Criteria",
+          "body": "Los <strong>Acceptance Criteria</strong> son <strong>propios de cada User Story</strong>. En un cine, para \"comprar boletos\" sería: \"el asiento queda apartado 5 minutos\". Los <strong>Done Criteria</strong> (criterios de terminado) son <strong>los mismos para todas las historias</strong>: \"probado en celular, documentado y revisado por otra persona\". Una historia está <strong>Done</strong> solo si cumple <strong>los dos</strong>."
+        },
+        {
+          "type": "concept",
+          "h": "Todo o nada",
+          "body": "Una historia que cumple 9 de 10 criterios no está al 90%: está <strong>sin terminar</strong>. No se da por hecha a medias. Regresa al <strong>Prioritized Product Backlog</strong> y se vuelve a priorizar. Parece duro, pero evita el clásico proyecto que lleva tres meses \"casi listo\"."
+        },
+        {
+          "type": "concept",
+          "h": "Technical debt y PDCA",
+          "body": "<strong>Technical debt</strong> (deuda técnica) es el trabajo que el equipo deja para después o hace a medias para ir más rápido. Se acumula y luego se paga más caro. Para mejorar de forma continua se usa el ciclo <strong>PDCA</strong> (Plan-Do-Check-Act: planear, hacer, revisar, actuar) de Deming y Shewhart. Se parece mucho a un Sprint: planeas, haces, revisas y mejoras."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "¿Cuál es igual para todas las historias? → <strong>Done Criteria</strong>. ¿Cuál es específico de una historia? → <strong>Acceptance Criteria</strong>."
+        },
+        {
+          "type": "mcq",
+          "q": "\"Toda historia debe probarse en Android y iPhone.\" ¿Qué es?",
+          "options": [
+            "Acceptance Criteria",
+            "User Story",
+            "Business requirement",
+            "Done Criteria"
+          ],
+          "correct": 3,
+          "explanation": "Aplica a todas las historias por igual, entonces es Done Criteria.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una historia cumple 4 de sus 5 criterios de aceptación. ¿Qué hace el Product Owner?",
+          "options": [
+            "Alarga el Sprint hasta que cumpla el quinto",
+            "La acepta al 80% y suma esa parte al avance",
+            "La rechaza y vuelve a priorizarla en el backlog",
+            "La acepta con una nota sobre lo que falta"
+          ],
+          "correct": 2,
+          "explanation": "No hay aceptación parcial, y el Sprint no se estira.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Change: el cambio es bienvenido",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Por qué Scrum acepta el cambio",
+          "body": "Los clientes cambian de opinión a lo largo del proyecto, y es normal: es casi imposible definir todo desde el día uno. Scrum lo asume. Con Sprints cortos y retroalimentación en cada uno, un cambio de rumbo cuesta semanas y no años. Lo que mantiene el orden es que el cambio entra por un solo lugar: el <strong>Prioritized Product Backlog</strong>."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo entra un cambio",
+          "body": "Toda petición empieza como <strong>Unapproved Change Request</strong> (solicitud de cambio sin aprobar). Cuando alguien con autoridad la acepta, pasa a <strong>Approved Change Request</strong> y se ordena junto con todo lo demás en el backlog, para un Sprint futuro. Los cambios chicos los aprueba el <strong>Product Owner</strong>. Si rebasan su margen, los aprueban los interesados que correspondan, y los de gran impacto, la alta dirección."
+        },
+        {
+          "type": "concept",
+          "h": "¿Y si llega a medio Sprint?",
+          "body": "El Sprint en curso se protege: lo comprometido no se mueve y el cambio espera al siguiente. Imagina que en una tienda de ropa piden \"cambiar el carrito\" el tercer día. Se anota, se prioriza y se ve en dos semanas. Solo un cambio tan grande que deje sin sentido lo que se está haciendo justifica detener el Sprint y planear uno nuevo."
+        },
+        {
+          "type": "mcq",
+          "q": "El cliente de una constructora pide un cambio chico a medio Sprint y el Product Owner lo aprueba. ¿Dónde va?",
+          "options": [
+            "A un documento aparte hasta que cierre el proyecto",
+            "Al Prioritized Product Backlog, para un Sprint futuro",
+            "Al Impediment Log, para que lo vea el Scrum Master",
+            "Al Sprint Backlog actual, porque ya fue aprobado"
+          ],
+          "correct": 1,
+          "explanation": "Aprobado no quiere decir \"hoy\". Entra al backlog y se prioriza; el Sprint en curso no se toca.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Quién suele aprobar un cambio sin impacto importante?",
+          "options": [
+            "El Scrum Master",
+            "La alta dirección",
+            "El Scrum Team",
+            "El Product Owner"
+          ],
+          "correct": 3,
+          "explanation": "Los cambios chicos son suyos. A la alta dirección llegan los de impacto grande.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Risk: lo que podría pasar",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Riesgo no es lo mismo que problema",
+          "body": "Un <strong>risk</strong> (riesgo) es algo <strong>incierto</strong> que podría afectar al proyecto. Un <strong>issue</strong> (problema) <strong>ya está pasando</strong>. \"Quizá el proveedor se atrase\" es riesgo; \"el proveedor no llegó hoy\" es issue. Y ojo: un riesgo también puede ser bueno. Si el efecto probable es positivo se llama <strong>opportunity</strong> (oportunidad); si es negativo, <strong>threat</strong> (amenaza)."
+        },
+        {
+          "type": "kvtable",
+          "h": "Los 5 pasos",
+          "rows": [
+            [
+              "1. Identify",
+              "Encontrar los riesgos desde varios ángulos"
+            ],
+            [
+              "2. Assess",
+              "Medir probabilidad, impacto y qué tan cerca está"
+            ],
+            [
+              "3. Prioritize",
+              "Meterlos al Prioritized Product Backlog según su peso"
+            ],
+            [
+              "4. Mitigate",
+              "Decidir la respuesta"
+            ],
+            [
+              "5. Communicate",
+              "Contarlo a los interesados"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Cómo se mide y cómo se responde",
+          "body": "El peso de un riesgo es <strong>probabilidad × impacto</strong>: el más alto se atiende primero. La respuesta puede ser <strong>proactiva</strong> (bajar la probabilidad o el impacto antes de que pase), <strong>reactiva</strong> (un plan B por si pasa) o <strong>aceptar</strong> (no hacer nada, porque no vale la pena). Un festival al aire libre renta carpas desde antes: proactiva. Tiene apalabrado un salón por si llueve: reactiva."
+        },
+        {
+          "type": "kvtable",
+          "h": "Actitud ante el riesgo y herramientas",
+          "rows": [
+            [
+              "Risk averse",
+              "No quiere riesgo, aunque el premio sea grande"
+            ],
+            [
+              "Risk neutral",
+              "El riesgo no le cambia la decisión"
+            ],
+            [
+              "Risk seeking",
+              "Lo acepta aunque gane poco"
+            ],
+            [
+              "Risk Burndown Chart",
+              "Gráfica de cómo baja el riesgo total"
+            ],
+            [
+              "Risk-Based Spike",
+              "Experimento corto, de 2 a 3 días, para salir de una duda"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Scrum baja el riesgo solo por cómo trabaja: ciclos cortos, entregas frecuentes y el cliente viendo el avance. Si una opción dice eso, casi siempre es la buena."
+        },
+        {
+          "type": "mcq",
+          "q": "El generador de un evento se descompuso hace una hora. ¿Qué es?",
+          "options": [
+            "Una opportunity",
+            "Un issue",
+            "Una threat",
+            "Un risk"
+          ],
+          "correct": 1,
+          "explanation": "Ya pasó, así que no hay incertidumbre: es un issue. Threat y opportunity son tipos de riesgo.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Riesgo A: probabilidad 0.8, impacto 2. Riesgo B: probabilidad 0.3, impacto 9. ¿Cuál va primero?",
+          "options": [
+            "Van juntos, porque los dos son amenazas",
+            "A, porque su impacto se siente antes",
+            "A, porque es el más probable de los dos",
+            "B, porque 2.7 es mayor que 1.6"
+          ],
+          "correct": 3,
+          "explanation": "Se multiplica: A = 1.6 y B = 2.7. La probabilidad sola engaña.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "3.caso",
+      "title": "Caso a resolver · El festival gastronómico",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Tres semanas para abrir",
+          "body": "Una empresa de eventos en Oaxaca prepara la app de un festival. El cliente pide sumar pagos con QR a medio Sprint. La historia \"mapa de puestos\" funciona, pero no abre en iPhone, y los Done Criteria piden que abra en ambos teléfonos. Además, la señal de internet del recinto quizá no alcance."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué haces con los pagos con QR?",
+          "options": [
+            "Lo rechazas, porque el alcance ya quedó cerrado",
+            "Lo guardas para cuando termine todo el proyecto",
+            "Lo metes al Sprint porque el cliente lo pidió",
+            "Lo evalúas, y si se aprueba entra al backlog"
+          ],
+          "correct": 3,
+          "explanation": "El cambio es bienvenido, pero entra por el backlog y no por el Sprint en curso.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿El mapa de puestos está Done?",
+          "options": [
+            "Sí, porque ya funciona en Android",
+            "Depende de lo que diga el Scrum Master",
+            "No, le falta un Done Criteria",
+            "Sí, con la falla anotada como mejora"
+          ],
+          "correct": 2,
+          "explanation": "Done exige cumplir los Acceptance Criteria y todos los Done Criteria.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Contratas antes una segunda antena por si la señal no alcanza. ¿Qué respuesta es?",
+          "options": [
+            "Reactiva",
+            "Risk seeking",
+            "Aceptación",
+            "Proactiva"
+          ],
+          "correct": 3,
+          "explanation": "La acción se toma antes para bajar el impacto. Sería reactiva si solo tuvieras un plan B en espera.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.match",
+      "title": "Emparejar los términos que se confunden",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Acceptance Criteria",
+          "Condiciones propias de una sola User Story"
+        ],
+        [
+          "Done Criteria",
+          "Condiciones iguales para todas las historias"
+        ],
+        [
+          "Risk",
+          "Algo incierto que podría pasar"
+        ],
+        [
+          "Issue",
+          "Algo que ya está pasando"
+        ],
+        [
+          "Unapproved Change Request",
+          "Cambio pedido que nadie ha autorizado"
+        ],
+        [
+          "Technical debt",
+          "Trabajo aplazado o a medias que luego se paga"
+        ],
+        [
+          "MoSCoW",
+          "Must, Should, Could, Won't have"
+        ]
+      ]
+    },
+    {
+      "id": "3.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Cuál es la diferencia entre Acceptance Criteria y Done Criteria? Usa un ejemplo.",
+          "hint": "Uno es por historia, el otro es para todas.",
+          "keywords": [
+            "User Story",
+            "todas las historias",
+            "terminada"
+          ],
+          "model": "Los <strong>Acceptance Criteria</strong> son las condiciones propias de una User Story. Los <strong>Done Criteria</strong> son las condiciones que deben cumplir todas las historias por igual. En la app de un cine, \"el asiento queda apartado 5 minutos\" es un criterio de aceptación de comprar boletos. En cambio, \"probado en Android y iPhone\" es un Done Criteria, porque aplica a cualquier historia. Una historia solo está terminada si cumple los dos. Si falta uno, se rechaza completa y regresa al backlog.",
+          "explanation": "Practica al revés: toma una frase y di de cuál de los dos se trata."
+        },
+        {
+          "type": "recall",
+          "q": "Explica cómo entra un cambio a un proyecto Scrum desde que alguien lo pide.",
+          "hint": "Sin aprobar, aprobado, backlog.",
+          "keywords": [
+            "Unapproved",
+            "Product Owner",
+            "Backlog",
+            "Sprint futuro"
+          ],
+          "model": "Cuando alguien pide un cambio, nace como Unapproved Change Request: todavía nadie lo autorizó. Si el impacto es chico, lo aprueba el Product Owner. Si es mayor, deciden los interesados o la alta dirección. Una vez aprobado, entra al Prioritized Product Backlog y se ordena con todo lo demás según su valor. Se trabaja en un Sprint futuro, no en el que está corriendo. Así el equipo conserva el foco y el cliente sabe que su petición sí entró.",
+          "explanation": "La trampa típica es meter el cambio aprobado al Sprint actual."
+        },
+        {
+          "type": "recall",
+          "q": "Describe los cinco pasos para manejar riesgos y cómo decides cuál atender primero.",
+          "hint": "Empieza por identificarlos.",
+          "keywords": [
+            "identificar",
+            "evaluar",
+            "priorizar",
+            "mitigar",
+            "comunicar"
+          ],
+          "model": "El primer paso es identificar los riesgos desde varios puntos de vista. El segundo es evaluar cada uno por su probabilidad, su impacto y qué tan cerca está. El tercero es priorizar, multiplicando probabilidad por impacto, y meterlos al backlog. El cuarto es mitigar: actuar antes, tener un plan B o aceptar el riesgo. El quinto es comunicar todo esto a los interesados. Se atiende primero el de número más alto, no el que da más miedo.",
+          "explanation": "Es un trabajo de todo el proyecto, no solo del arranque."
+        }
+      ]
+    },
+    {
+      "id": "3.flash",
+      "title": "Flashcards del Módulo 3",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Los 5 aspectos",
+          "a": "Organization, Business Justification, Quality, Change, Risk."
+        },
+        {
+          "q": "¿Qué responde Business Justification?",
+          "a": "¿Por qué hace falta este proyecto?"
+        },
+        {
+          "q": "¿Quién responde por la justificación de negocio?",
+          "a": "El Product Owner, sobre todo."
+        },
+        {
+          "q": "Quality en Scrum",
+          "a": "Cumplir los Acceptance Criteria y dar el valor que el cliente espera."
+        },
+        {
+          "q": "Acceptance Criteria",
+          "a": "Específicos de cada User Story."
+        },
+        {
+          "q": "Done Criteria",
+          "a": "Iguales para todas las User Stories."
+        },
+        {
+          "q": "Historia con 9 de 10 criterios",
+          "a": "No está Done. Se rechaza y regresa al backlog."
+        },
+        {
+          "q": "PDCA",
+          "a": "Plan, Do, Check, Act. Mejora continua (Deming y Shewhart)."
+        },
+        {
+          "q": "¿Quién aprueba cambios chicos?",
+          "a": "El Product Owner."
+        },
+        {
+          "q": "Cambio aprobado a medio Sprint",
+          "a": "Va al Prioritized Product Backlog para un Sprint futuro."
+        },
+        {
+          "q": "Risk contra issue",
+          "a": "Risk: podría pasar. Issue: ya está pasando."
+        },
+        {
+          "q": "Los 5 pasos de riesgo",
+          "a": "Identify, Assess, Prioritize, Mitigate, Communicate."
+        },
+        {
+          "q": "Peso de un riesgo",
+          "a": "Probabilidad × impacto."
+        },
+        {
+          "q": "Risk-Based Spike",
+          "a": "Experimento corto (2 a 3 días) para resolver una duda."
+        },
+        {
+          "q": "MoSCoW",
+          "a": "Must, Should, Could, Won't have."
+        }
+      ]
+    }
+  ]
+}

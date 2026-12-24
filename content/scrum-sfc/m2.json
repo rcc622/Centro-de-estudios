@@ -1,0 +1,423 @@
+{
+  "id": "m2",
+  "title": "Módulo 2 — Roles: quién hace qué",
+  "sections": {
+    "b1": {
+      "ico": "👥",
+      "title": "Bloque 1",
+      "sub": "Los 3 roles centrales"
+    },
+    "b2": {
+      "ico": "🤝",
+      "title": "Bloque 2",
+      "sub": "Roles no centrales y proyectos grandes"
+    },
+    "b3": {
+      "ico": "🧠",
+      "title": "Bloque 3",
+      "sub": "Equipo, liderazgo y conflictos"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "Los core roles",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Core y non-core",
+          "body": "Los roles se dividen en dos. Los <strong>core roles</strong> (roles centrales) son obligatorios y responden por cada Sprint y por el proyecto completo: <strong>Product Owner</strong>, <strong>Scrum Master</strong> y <strong>Scrum Team</strong>. Juntos se llaman <strong>Scrum Core Team</strong>. Los <strong>non-core roles</strong> (roles no centrales) participan, pero no son obligatorios ni están en el día a día. Ningún rol central manda sobre los otros dos. No hay jefe de proyecto: ese trabajo se reparte entre los tres."
+        },
+        {
+          "type": "concept",
+          "h": "Product Owner: qué y por qué",
+          "body": "El <strong>Product Owner</strong> (dueño del producto) busca que el proyecto dé el mayor valor de negocio posible. Representa la <strong>Voice of the Customer</strong> (voz del cliente): traduce lo que el cliente necesita a requisitos claros. Mantiene la justificación del proyecto, ordena la lista de pendientes, define los criterios de aceptación y dice si un entregable se acepta o se rechaza. En una cadena de papelerías que arma su tienda en línea, decide que \"pagar con tarjeta\" va antes que \"lista de deseos\"."
+        },
+        {
+          "type": "concept",
+          "h": "Scrum Master: que el equipo pueda trabajar",
+          "body": "El <strong>Scrum Master</strong> es un facilitador, no un jefe. Enseña Scrum, cuida que se siga el proceso y quita <strong>impediments</strong> (impedimentos: cualquier cosa que frena al equipo). No reparte tareas ni aprueba entregables. Si en un laboratorio el equipo lleva dos días sin acceso a un servidor, el Scrum Master es quien consigue ese acceso."
+        },
+        {
+          "type": "concept",
+          "h": "Scrum Team: cómo se hace",
+          "body": "El <strong>Scrum Team</strong> construye los entregables. Entiende lo que pide el Product Owner, estima el esfuerzo, se compromete con lo que cabe en el Sprint y lo hace. Es <strong>cross-functional</strong> (multifuncional): entre todos tienen las habilidades que se necesitan. El tamaño recomendado es de <strong>6 a 10 personas</strong>: suficientes para tener todas las habilidades y pocas para ponerse de acuerdo. Si crece más, se divide en varios equipos."
+        },
+        {
+          "type": "kvtable",
+          "h": "Resumen en una línea",
+          "rows": [
+            [
+              "Product Owner",
+              "<strong>Qué</strong> se hace y en qué orden. Acepta o rechaza."
+            ],
+            [
+              "Scrum Master",
+              "<strong>Que se pueda</strong> trabajar. Facilita y quita impedimentos."
+            ],
+            [
+              "Scrum Team",
+              "<strong>Cómo</strong> se hace. Estima, se compromete y entrega."
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Es fácil colgarle una tarea al rol equivocado. Memoriza estas tres: <strong>estima</strong> el Scrum Team, <strong>acepta</strong> el Product Owner, <strong>quita impedimentos</strong> el Scrum Master."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Quién estima el esfuerzo de las User Stories?",
+          "options": [
+            "El Scrum Team",
+            "El Product Owner",
+            "El sponsor",
+            "El Scrum Master"
+          ],
+          "correct": 0,
+          "explanation": "Estima quien va a hacer el trabajo. El Product Owner aclara dudas y el Scrum Master facilita.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un proveedor de banquetes no puede avanzar porque compras no libera un pago. ¿A quién le toca destrabarlo?",
+          "options": [
+            "Al Scrum Master",
+            "Al Product Owner",
+            "A quien tenga la tarea",
+            "Al Scrum Guidance Body"
+          ],
+          "correct": 0,
+          "explanation": "Un pago detenido que frena al equipo es un impedimento, y quitar impedimentos es del Scrum Master.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Los non-core roles",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Business stakeholders",
+          "body": "<strong>Business stakeholder(s)</strong> (interesados del negocio) es el nombre que agrupa a tres. El <strong>customer</strong> (cliente) es quien compra el producto. El <strong>user</strong> (usuario) es quien lo usa. El <strong>sponsor</strong> (patrocinador) es quien pone el dinero y el respaldo. A veces es la misma persona, pero muchas veces no. En un software para una guardería, el cliente es la dueña, los usuarios son las maestras y el sponsor puede ser un socio inversionista."
+        },
+        {
+          "type": "concept",
+          "h": "Vendors",
+          "body": "Los <strong>vendors</strong> (proveedores) son externos que dan un producto o servicio que tu organización no domina. Una inmobiliaria que hace su plataforma puede contratar a un fotógrafo de drones: es vendor, porque ella no se dedica a eso."
+        },
+        {
+          "type": "concept",
+          "h": "Scrum Guidance Body",
+          "body": "El <strong>Scrum Guidance Body</strong> (SGB, cuerpo de asesoría de Scrum) es <strong>opcional</strong>. Es un conjunto de documentos, de expertos o de ambos, que fija lineamientos de calidad, regulación y seguridad para todos los proyectos Scrum de la organización. Da recomendaciones; no decide por el equipo. En un banco sería el grupo que dice \"toda app debe pasar esta prueba de seguridad\"."
+        },
+        {
+          "type": "concept",
+          "h": "Cuando el proyecto es grande",
+          "body": "Si hay varios Scrum Teams, aparecen dos roles más. El <strong>Chief Product Owner</strong> coordina a los Product Owners y mantiene la prioridad general. El <strong>Chief Scrum Master</strong> coordina a los Scrum Masters y destraba lo que afecta a varios equipos. Se sincronizan en una junta llamada <strong>Scrum of Scrums</strong>, a la que va un representante de cada equipo. Arriba del proyecto está el <strong>program</strong> (programa: proyectos relacionados) y arriba el <strong>portfolio</strong> (portafolio: programas y proyectos)."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "El Scrum Guidance Body es <strong>opcional</strong> y <strong>non-core</strong>. Si una opción dice que aprueba entregables o dirige al equipo, está mal."
+        },
+        {
+          "type": "mcq",
+          "q": "En un proyecto para un hospital, las enfermeras usarán el sistema y la dirección lo paga. ¿Qué son las enfermeras?",
+          "options": [
+            "Sponsors",
+            "Users",
+            "Vendors",
+            "Core roles"
+          ],
+          "correct": 1,
+          "explanation": "Lo usan, entonces son users. Quien da el dinero es el sponsor.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál describe mejor al Scrum Guidance Body?",
+          "options": [
+            "Un rol central que valida cada Sprint terminado",
+            "El comité que asigna tareas a los Scrum Teams",
+            "El grupo de clientes que prueba el producto final",
+            "Un apoyo opcional que da lineamientos a la organización"
+          ],
+          "correct": 3,
+          "explanation": "Es opcional, no es core y orienta con estándares. No valida ni asigna.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Cómo madura un equipo y quién lo lidera",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Las cuatro etapas de un equipo",
+          "body": "Un equipo nuevo no rinde desde el primer día. El modelo de <strong>Tuckman</strong> describe cuatro etapas. <strong>Forming</strong> (formación): todo es amable porque aún no hay problemas. <strong>Storming</strong> (tormenta): chocan ideas y se pelea el mando. <strong>Norming</strong> (normas): se acuerdan reglas y se resuelven diferencias. <strong>Performing</strong> (desempeño): trabajan como uno solo. Los pleitos de la segunda semana no quieren decir que el equipo sea malo; quieren decir que va en Storming."
+        },
+        {
+          "type": "concept",
+          "h": "Supporting Leader",
+          "body": "Hay muchos estilos de liderazgo: el autocrático decide solo, el directivo dice qué y cómo, el que delega reparte algunas decisiones. En Scrum el estilo que encaja es el <strong>Supporting Leader</strong> (líder de apoyo, también conocido como <em>servant leader</em>, líder que sirve). Escucha, comparte el poder y pone primero lo que el equipo necesita. Es el estilo del Scrum Master."
+        },
+        {
+          "type": "concept",
+          "h": "Theory X y Theory Y",
+          "body": "Son dos formas de ver a la gente que trabaja. <strong>Theory X</strong> supone que a las personas no les gusta trabajar y hay que vigilarlas. <strong>Theory Y</strong> supone que se motivan solas y buscan responsabilidad. Scrum se apoya en la Y: sería raro pedirle a un equipo que se organice solo si crees que sin vigilancia no trabaja."
+        },
+        {
+          "type": "kvtable",
+          "h": "Cuatro formas de manejar un conflicto",
+          "rows": [
+            [
+              "Win-Win",
+              "Se habla de frente y se busca consenso. <strong>La recomendada.</strong>"
+            ],
+            [
+              "Lose-Win",
+              "Alguien cede y deja de opinar. Se pierde su aportación."
+            ],
+            [
+              "Lose-Lose",
+              "Cada quien cede un poco y el problema de fondo sigue vivo."
+            ],
+            [
+              "Win-Lose",
+              "Alguien impone su punto. Va contra un equipo autoorganizado."
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "En un equipo de una editorial dos personas chocan y al final parten la diferencia sin resolver la causa. ¿Qué enfoque usaron?",
+          "options": [
+            "Lose-Win",
+            "Win-Win",
+            "Win-Lose",
+            "Lose-Lose"
+          ],
+          "correct": 3,
+          "explanation": "Suena a acuerdo, pero solo dio alivio parcial y el problema sigue. Win-Win exige resolverlo de frente.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "Un equipo nuevo discute por todo en su segunda semana. ¿En qué etapa está?",
+          "options": [
+            "Forming",
+            "Performing",
+            "Norming",
+            "Storming"
+          ],
+          "correct": 3,
+          "explanation": "Storming es la etapa de choques, después de la cortesía inicial de Forming.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.caso",
+      "title": "Caso a resolver · La tienda de muebles",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Todos quieren mandar",
+          "body": "Una fábrica de muebles en Guadalajara hace su tienda en línea con 8 personas. El gerente de TI, nombrado Scrum Master, empezó a repartir tareas cada mañana. La directora comercial, que es la Product Owner, le pide al equipo que terminar una historia tome \"dos días, máximo\". El dueño quiere aprobar él mismo cada entregable."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué debe corregir el Scrum Master?",
+          "options": [
+            "Repartir las tareas una vez por Sprint, no a diario",
+            "Pasarle al dueño la lista de tareas de cada quien",
+            "Pedir permiso a la Product Owner para asignarlas",
+            "Dejar que el equipo tome sus tareas y él facilitar"
+          ],
+          "correct": 3,
+          "explanation": "Repartir tareas va contra Self-organization, sin importar la frecuencia ni quién lo autorice.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué está mal en lo que hace la Product Owner?",
+          "options": [
+            "Ordena los pendientes por valor",
+            "Le explica al equipo qué quiere el cliente",
+            "Le impone la estimación al equipo",
+            "Habla directo con el equipo"
+          ],
+          "correct": 2,
+          "explanation": "La estimación es del Scrum Team. Explicar y priorizar sí le toca, y hablar con el equipo es lo deseable.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Quién acepta o rechaza los entregables?",
+          "options": [
+            "El dueño, porque él puso el dinero del proyecto",
+            "El Scrum Master, para que el proceso sea neutral",
+            "La Product Owner, contra los criterios de aceptación",
+            "El equipo, por mayoría, al terminar cada historia"
+          ],
+          "correct": 2,
+          "explanation": "El dueño es sponsor: opina en el Sprint Review, pero la aceptación formal es de la Product Owner.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.match",
+      "title": "Emparejar rol y responsabilidad",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Product Owner",
+          "Prioriza el backlog y acepta entregables"
+        ],
+        [
+          "Scrum Master",
+          "Facilita el proceso y quita impedimentos"
+        ],
+        [
+          "Scrum Team",
+          "Estima, se compromete y construye"
+        ],
+        [
+          "Sponsor",
+          "Pone recursos y respaldo para el proyecto"
+        ],
+        [
+          "Vendor",
+          "Externo que da algo que la empresa no domina"
+        ],
+        [
+          "Scrum Guidance Body",
+          "Lineamientos opcionales de calidad y seguridad"
+        ],
+        [
+          "Chief Scrum Master",
+          "Coordina y destraba a varios equipos"
+        ]
+      ]
+    },
+    {
+      "id": "2.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explica la diferencia entre Product Owner, Scrum Master y Scrum Team sin usar la palabra \"jefe\".",
+          "hint": "Qué, que se pueda, cómo.",
+          "keywords": [
+            "valor",
+            "impedimentos",
+            "estima",
+            "acepta"
+          ],
+          "model": "Los tres son roles centrales y ninguno manda sobre los otros. El <strong>Product Owner</strong> cuida el valor: decide qué se hace y en qué orden, representa al cliente y acepta o rechaza lo entregado. El <strong>Scrum Master</strong> cuida que el equipo pueda trabajar: facilita las juntas, enseña Scrum y quita impedimentos. El <strong>Scrum Team</strong> decide cómo hacer el trabajo: estima el esfuerzo, se compromete con lo que cabe en el Sprint y construye. Si una opción de examen pone al Scrum Master a asignar tareas, ya sabes que está mal.",
+          "explanation": "Para revisar cualquier pregunta de roles, checa si la tarea está en el rol que le toca."
+        },
+        {
+          "type": "recall",
+          "q": "¿Quiénes son los non-core roles y por qué se llaman así?",
+          "hint": "No están en el día a día.",
+          "keywords": [
+            "stakeholders",
+            "vendors",
+            "Scrum Guidance Body",
+            "opcional"
+          ],
+          "model": "Se llaman non-core porque participan en el proyecto, pero no son obligatorios ni responden por cada Sprint. Los primeros son los business stakeholders: cliente, usuario y sponsor. Los segundos son los vendors, proveedores externos que dan algo que la organización no domina. El tercero es el Scrum Guidance Body, que es opcional y da lineamientos de calidad, regulación y seguridad. Todos influyen: el usuario da retroalimentación y el sponsor da recursos. Pero el resultado de cada Sprint es responsabilidad del Scrum Core Team.",
+          "explanation": "Si te preguntan cuál rol es opcional, es el Scrum Guidance Body."
+        }
+      ]
+    },
+    {
+      "id": "2.flash",
+      "title": "Flashcards del Módulo 2",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Los 3 core roles",
+          "a": "Product Owner, Scrum Master, Scrum Team."
+        },
+        {
+          "q": "¿Quién es la Voice of the Customer?",
+          "a": "El Product Owner."
+        },
+        {
+          "q": "¿Quién estima las User Stories?",
+          "a": "El Scrum Team."
+        },
+        {
+          "q": "¿Quién acepta o rechaza entregables?",
+          "a": "El Product Owner."
+        },
+        {
+          "q": "¿Quién quita impedimentos?",
+          "a": "El Scrum Master."
+        },
+        {
+          "q": "Tamaño recomendado del Scrum Team",
+          "a": "De 6 a 10 personas."
+        },
+        {
+          "q": "Cross-functional",
+          "a": "Entre todos tienen las habilidades que el trabajo pide."
+        },
+        {
+          "q": "Business stakeholders",
+          "a": "Customer (compra), user (usa), sponsor (da recursos)."
+        },
+        {
+          "q": "Scrum Guidance Body",
+          "a": "Opcional. Da lineamientos de calidad, regulación y seguridad."
+        },
+        {
+          "q": "Scrum of Scrums",
+          "a": "Junta de representantes de varios equipos para coordinarse."
+        },
+        {
+          "q": "Etapas de Tuckman",
+          "a": "Forming, Storming, Norming, Performing."
+        },
+        {
+          "q": "Estilo de liderazgo del Scrum Master",
+          "a": "Supporting Leader (servant leader)."
+        },
+        {
+          "q": "Manejo de conflictos recomendado",
+          "a": "Win-Win."
+        },
+        {
+          "q": "Theory Y",
+          "a": "La gente se motiva sola y busca responsabilidad. Encaja con Scrum."
+        }
+      ]
+    }
+  ]
+}

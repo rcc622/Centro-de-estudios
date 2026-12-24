@@ -1,0 +1,95 @@
+{
+  "id": "scrum-sfc",
+  "title": "Scrum Fundamentals Certified",
+  "subtitle": "Examen SFC · 40 preg · 60 min · pasas con 30",
+  "description": "Preparación para el examen gratuito SFC de SCRUMstudy: principios, roles, aspectos y los 19 procesos de Scrum. Explicaciones y preguntas propias, no oficiales.",
+  "icon": "🏉",
+  "color": "#E4572E",
+  "exam_url": "https://www.scrumstudy.com/certification/scrum-fundamentals-certified",
+  "structure": "modules",
+  "units": [
+    {
+      "id": "m1",
+      "title": "Módulo 1 — Qué es Scrum y sus 6 principios",
+      "subtitle": "Qué es Scrum, tradicional vs Scrum, tiempos de las juntas",
+      "coverage": "Principios",
+      "diagnostic": {
+        "file": "m1-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m1-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Módulo 2 — Roles: quién hace qué",
+      "subtitle": "Product Owner, Scrum Master, Scrum Team y los demás",
+      "coverage": "Aspecto Organization",
+      "diagnostic": {
+        "file": "m2-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m2-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Módulo 3 — Los aspectos: negocio, calidad, cambio y riesgo",
+      "subtitle": "Justificación de negocio, calidad, cambio y riesgo",
+      "coverage": "Aspectos",
+      "diagnostic": {
+        "file": "m3-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m3-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Módulo 4 — Arrancar y planear: procesos 1 al 12",
+      "subtitle": "Initiate y Plan and Estimate",
+      "coverage": "Procesos 1 al 12",
+      "diagnostic": {
+        "file": "m4-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m4-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Módulo 5 — Hacer, mostrar y entregar: procesos 13 al 19",
+      "subtitle": "Implement, Review and Retrospect y Release",
+      "coverage": "Procesos 13 al 19",
+      "diagnostic": {
+        "file": "m5-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m5-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "mock",
+      "title": "Simulacro — Scrum Fundamentals (SFC)",
+      "subtitle": "40 preguntas · 60 min · pasas con 30",
+      "coverage": "Mismo formato que el examen · preguntas propias",
+      "kind": "mock-exam"
+    },
+    {
+      "id": "glosario",
+      "title": "Glosario de Scrum",
+      "subtitle": "Tarjetas · 3 bloques de repaso",
+      "coverage": "Repaso rápido antes del examen"
+    }
+  ]
+}

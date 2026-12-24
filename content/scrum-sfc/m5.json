@@ -1,0 +1,438 @@
+{
+  "id": "m5",
+  "title": "Módulo 5 — Hacer, mostrar y entregar: procesos 13 al 19",
+  "sections": {
+    "b1": {
+      "ico": "🔨",
+      "title": "Bloque 1",
+      "sub": "Implement"
+    },
+    "b2": {
+      "ico": "🎬",
+      "title": "Bloque 2",
+      "sub": "Review and Retrospect"
+    },
+    "b3": {
+      "ico": "📦",
+      "title": "Bloque 3",
+      "sub": "Release y mapa de juntas"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "Implement: el equipo construye",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Create Deliverables",
+          "body": "En <strong>Create Deliverables</strong> (proceso 13) el Scrum Team trabaja las tareas y construye los <strong>Sprint Deliverables</strong> (entregables del Sprint). El avance se ve en el <strong>Scrumboard</strong> (tablero), con columnas como <strong>To Do, In Progress, Testing y Done</strong> (por hacer, en proceso, en pruebas, terminado). Lo que estorba se anota en el <strong>Impediment Log</strong> (registro de impedimentos) para que el Scrum Master lo destrabe."
+        },
+        {
+          "type": "concept",
+          "h": "Sprint Burndown Chart",
+          "body": "El <strong>Sprint Burndown Chart</strong> es una gráfica que muestra <strong>cuánto trabajo falta</strong> en el Sprint. La línea debe bajar hasta llegar a cero el último día. Si a la mitad del Sprint sigue arriba, el equipo va tarde y conviene hablarlo ya. Una imprenta que ve la línea plana tres días seguidos sabe que algo está atorado antes de que llegue la fecha."
+        },
+        {
+          "type": "concept",
+          "h": "Conduct Daily Standup",
+          "body": "El <strong>Daily Standup Meeting</strong> (proceso 14) es una junta diaria de <strong>15 minutos</strong>. Cada integrante contesta tres preguntas: <strong>¿qué terminé desde la última junta?, ¿qué haré antes de la siguiente? y ¿qué me está frenando?</strong> No es para rendirle cuentas al jefe ni para resolver problemas a fondo. Es para que el equipo se coordine."
+        },
+        {
+          "type": "concept",
+          "h": "Refine Prioritized Product Backlog",
+          "body": "<strong>Refine Prioritized Product Backlog</strong> (proceso 15) es mantener la lista al día: agregar, quitar, detallar y reordenar. Se hace <strong>todo el tiempo</strong>, no una sola vez, y lo lleva el Product Owner. Aquí entran los cambios aprobados y las historias rechazadas del Sprint anterior."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué muestra el Sprint Burndown Chart?",
+          "options": [
+            "El dinero que se ha gastado",
+            "El trabajo que falta en el Sprint",
+            "Las horas que trabajó cada persona",
+            "Los riesgos que siguen abiertos"
+          ],
+          "correct": 1,
+          "explanation": "Baja conforme se termina trabajo. El de riesgos es el Risk Burndown Chart.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "En el Daily Standup de una cervecería alguien quiere explicar media hora un error. ¿Qué hace el Scrum Master?",
+          "options": [
+            "Anotarlo y verlo después con quien haga falta",
+            "Dejarlo terminar, porque es un impedimento serio",
+            "Mover la junta a otra hora con más tiempo",
+            "Pedirle al Product Owner que decida ahí mismo"
+          ],
+          "correct": 0,
+          "explanation": "En la junta se menciona el bloqueo; se resuelve después. La caja de 15 minutos se respeta.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Review and Retrospect: mostrar y mejorar",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Demonstrate and Validate Sprint",
+          "body": "En <strong>Demonstrate and Validate Sprint</strong> (proceso 16) el equipo enseña lo que hizo. Pasa en el <strong>Sprint Review Meeting</strong>, con el Product Owner y los interesados. El Product Owner revisa cada historia contra sus Acceptance Criteria y los Done Criteria. Sale una de dos: <strong>Accepted Deliverables</strong> (aceptados) o <strong>Rejected Deliverables</strong> (rechazados, que regresan al backlog)."
+        },
+        {
+          "type": "concept",
+          "h": "Retrospect Sprint",
+          "body": "En <strong>Retrospect Sprint</strong> (proceso 17) el equipo y el Scrum Master hablan de <strong>cómo trabajaron</strong>: qué salió bien, qué no y qué van a cambiar. El resultado son los <strong>Agreed Actionable Improvements</strong> (mejoras acordadas y accionables). \"Comunicarnos mejor\" no sirve. \"Avisar en el tablero antes de las 10 si algo se atora\" sí."
+        },
+        {
+          "type": "kvtable",
+          "h": "Review contra Retrospect",
+          "rows": [
+            [
+              "Qué se revisa",
+              "Review: el <strong>producto</strong> · Retrospect: la <strong>forma de trabajar</strong>"
+            ],
+            [
+              "Quién va",
+              "Review: equipo, Product Owner e interesados · Retrospect: equipo y Scrum Master"
+            ],
+            [
+              "Qué sale",
+              "Review: entregables aceptados o rechazados · Retrospect: mejoras acordadas"
+            ],
+            [
+              "Tiempo, Sprint de un mes",
+              "4 horas cada una"
+            ],
+            [
+              "Orden",
+              "Primero Review, luego Retrospect"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Dos dinámicas para la retro",
+          "body": "<strong>Speed Boat</strong> (lancha): se dibuja una lancha y se anotan los motores (lo que empuja) y las anclas (lo que frena). <strong>Explorer, Shopper, Vacationer, Prisoner</strong> (explorador, comprador, vacacionista, prisionero): al empezar, cada quien dice de forma anónima con qué ánimo llega. Si todos son \"prisioneros\", ya sabes por dónde empezar."
+        },
+        {
+          "type": "mcq",
+          "q": "Los socios de una cooperativa ven la función nueva y la Product Owner la aprueba. ¿En qué junta están?",
+          "options": [
+            "Retrospect Sprint Meeting",
+            "Daily Standup Meeting",
+            "Sprint Planning Meeting",
+            "Sprint Review Meeting"
+          ],
+          "correct": 3,
+          "explanation": "Se muestra el producto y se acepta o se rechaza: Sprint Review.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es un buen Agreed Actionable Improvement?",
+          "options": [
+            "Echarle más ganas en el próximo Sprint",
+            "Ser más responsables con las fechas del Sprint",
+            "Probar cada historia el mismo día que se termina",
+            "Mejorar la comunicación entre todo el equipo"
+          ],
+          "correct": 2,
+          "explanation": "Es concreto y se puede revisar. Los demás son buenos deseos.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Release: entregar y cerrar",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Ship Deliverables",
+          "body": "En <strong>Ship Deliverables</strong> (proceso 18) lo aceptado se le entrega al cliente. Queda por escrito en un <strong>Working Deliverables Agreement</strong> (acuerdo de entregables funcionando): el cliente o el sponsor firma que lo recibido cumple. No pasa forzosamente cada Sprint. Una revista digital puede juntar cuatro Sprints aceptados y liberarlos el día de su aniversario."
+        },
+        {
+          "type": "concept",
+          "h": "Retrospect Release",
+          "body": "En <strong>Retrospect Release</strong> (proceso 19) los interesados y el equipo central miran hacia atrás, pero toda la entrega, no solo un Sprint. Guardan lo aprendido para futuros proyectos. Es el último de los 19 procesos."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué junta va con qué proceso",
+          "rows": [
+            [
+              "Project Vision Meeting",
+              "Create Project Vision"
+            ],
+            [
+              "Release Planning Meeting",
+              "Conduct Release Planning"
+            ],
+            [
+              "Sprint Planning Meeting",
+              "Estimar y comprometer historias; identificar y estimar tareas; Sprint Backlog"
+            ],
+            [
+              "Daily Standup Meeting",
+              "Conduct Daily Standup"
+            ],
+            [
+              "Product Backlog Review Meeting",
+              "Refine Prioritized Product Backlog"
+            ],
+            [
+              "Sprint Review Meeting",
+              "Demonstrate and Validate Sprint"
+            ],
+            [
+              "Retrospect Sprint Meeting",
+              "Retrospect Sprint"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "<strong>Retrospect Sprint</strong> es de la fase Review and Retrospect y se repite. <strong>Retrospect Release</strong> es de la fase Release y mira toda la entrega. Los ponen juntos para ver si lees completo."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué documento firma el cliente al recibir la entrega?",
+          "options": [
+            "Project Vision Statement",
+            "Agreed Actionable Improvements",
+            "Working Deliverables Agreement",
+            "Release Planning Schedule"
+          ],
+          "correct": 2,
+          "explanation": "Es la aceptación formal, y sale de Ship Deliverables.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una orquesta terminó y entregó su plataforma. Se reúnen con los patrocinadores a revisar toda la entrega. ¿Qué proceso es?",
+          "options": [
+            "Refine Prioritized Product Backlog",
+            "Retrospect Sprint",
+            "Demonstrate and Validate Sprint",
+            "Retrospect Release"
+          ],
+          "correct": 3,
+          "explanation": "Incluye a los interesados y revisa la entrega completa, no un solo Sprint.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.caso",
+      "title": "Caso a resolver · La cadena de lavanderías",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Último día del Sprint",
+          "body": "Una cadena de lavanderías en Tijuana cierra su Sprint de 2 semanas. Tenía 5 historias: 4 cumplen todo y \"cupones\" falla en una prueba. El gráfico estuvo plano del día 3 al 6, porque nadie tenía acceso al sistema de cobro. El dueño asistirá hoy a la demostración."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué pasa con \"cupones\"?",
+          "options": [
+            "Se acepta, porque las otras cuatro sí cumplen",
+            "Se rechaza y vuelve al Prioritized Product Backlog",
+            "Se termina mañana, con un día extra de Sprint",
+            "Pasa directo al siguiente Sprint, sin priorizarse"
+          ],
+          "correct": 1,
+          "explanation": "No hay aceptación parcial ni tiempo extra, y volver al backlog implica priorizarla de nuevo.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Dónde se debió anotar la falta de acceso al sistema de cobro?",
+          "options": [
+            "En el Project Vision Statement",
+            "En el Impediment Log",
+            "En los Acceptance Criteria",
+            "En el Release Planning Schedule"
+          ],
+          "correct": 1,
+          "explanation": "Es un bloqueo del equipo; el Scrum Master lo registra y lo destraba.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿En qué junta debe el equipo hablar de cómo evitar otros tres días sin acceso?",
+          "options": [
+            "Retrospect Sprint Meeting",
+            "Release Planning Meeting",
+            "Project Vision Meeting",
+            "Sprint Review Meeting"
+          ],
+          "correct": 0,
+          "explanation": "Es una mejora en la forma de trabajar, no del producto.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.order",
+      "title": "Ordenar un Sprint de principio a fin",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda las etapas con ▲▼ y verifica.",
+      "items": [
+        "Sprint Planning Meeting",
+        "Crear entregables con un Daily Standup cada día",
+        "Sprint Review Meeting",
+        "Retrospect Sprint Meeting"
+      ],
+      "explanation": "Planeas, construyes con seguimiento diario, enseñas el producto y al final revisas cómo trabajaron."
+    },
+    {
+      "id": "5.match",
+      "title": "Emparejar herramienta y para qué sirve",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Scrumboard",
+          "Ver las tareas por estado"
+        ],
+        [
+          "Sprint Burndown Chart",
+          "Ver cuánto trabajo falta en el Sprint"
+        ],
+        [
+          "Impediment Log",
+          "Anotar lo que frena al equipo"
+        ],
+        [
+          "Agreed Actionable Improvements",
+          "Mejoras concretas que salen de la retro"
+        ],
+        [
+          "Working Deliverables Agreement",
+          "Aceptación formal del cliente"
+        ],
+        [
+          "Speed Boat",
+          "Dinámica de motores y anclas"
+        ]
+      ]
+    },
+    {
+      "id": "5.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explica la diferencia entre Sprint Review y Retrospect Sprint a alguien que cree que son lo mismo.",
+          "hint": "Una mira el producto, la otra al equipo.",
+          "keywords": [
+            "producto",
+            "forma de trabajar",
+            "interesados",
+            "mejoras"
+          ],
+          "model": "Las dos pasan al final del Sprint, pero miran cosas distintas. El <strong>Sprint Review</strong> revisa el producto: el equipo enseña lo que hizo, asisten los interesados y el Product Owner acepta o rechaza. El <strong>Retrospect Sprint</strong> revisa la forma de trabajar: el equipo y el Scrum Master hablan de qué salió bien y qué no. De la primera salen entregables aceptados o rechazados. De la segunda salen mejoras concretas para el siguiente Sprint. Primero va la Review y luego la retrospectiva.",
+          "explanation": "Busca en la pregunta si hablan del producto o del equipo."
+        },
+        {
+          "type": "recall",
+          "q": "¿Qué pasa en un Daily Standup y qué no debería pasar?",
+          "hint": "Tres preguntas, un límite.",
+          "keywords": [
+            "15 minutos",
+            "terminé",
+            "frenando",
+            "coordinarse"
+          ],
+          "model": "Es una junta diaria de 15 minutos para que el equipo pueda coordinarse. Cada quien contesta tres preguntas: qué terminé desde la última junta, qué haré antes de la siguiente y qué me está frenando. No es para dar cuentas a un jefe ni para resolver problemas a fondo. Si sale un tema largo, se anota y se ve después solo con quienes hacen falta. Tampoco se alarga, aunque el Sprint sea de cuatro semanas.",
+          "explanation": "Si alguien quiere alargar la junta, la respuesta es cerrarla a tiempo y verlo aparte."
+        }
+      ]
+    },
+    {
+      "id": "5.flash",
+      "title": "Flashcards del Módulo 5",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Procesos de Implement",
+          "a": "Create Deliverables, Conduct Daily Standup, Refine Prioritized Product Backlog."
+        },
+        {
+          "q": "Procesos de Review and Retrospect",
+          "a": "Demonstrate and Validate Sprint, Retrospect Sprint."
+        },
+        {
+          "q": "Procesos de Release",
+          "a": "Ship Deliverables, Retrospect Release."
+        },
+        {
+          "q": "Columnas del Scrumboard",
+          "a": "To Do, In Progress, Testing, Done."
+        },
+        {
+          "q": "Sprint Burndown Chart",
+          "a": "Muestra cuánto trabajo falta en el Sprint."
+        },
+        {
+          "q": "Las 3 preguntas diarias",
+          "a": "Qué terminé, qué haré, qué me frena."
+        },
+        {
+          "q": "Impediment Log",
+          "a": "Registro de lo que frena al equipo."
+        },
+        {
+          "q": "Sprint Review",
+          "a": "Revisa el producto. Van interesados y Product Owner."
+        },
+        {
+          "q": "Retrospect Sprint",
+          "a": "Revisa cómo se trabajó. Equipo y Scrum Master."
+        },
+        {
+          "q": "Resultado de la retro",
+          "a": "Agreed Actionable Improvements."
+        },
+        {
+          "q": "Rejected Deliverables",
+          "a": "Regresan al Prioritized Product Backlog."
+        },
+        {
+          "q": "Working Deliverables Agreement",
+          "a": "Aceptación formal del cliente en Ship Deliverables."
+        },
+        {
+          "q": "Último proceso de Scrum",
+          "a": "Retrospect Release."
+        },
+        {
+          "q": "Orden al cerrar un Sprint",
+          "a": "Primero Sprint Review, luego Retrospect Sprint."
+        }
+      ]
+    }
+  ]
+}
