@@ -100,6 +100,204 @@
       ]
     },
     {
+      "id": "4.mapa",
+      "title": "La ruta de los 19 procesos",
+      "type": "roadmap",
+      "section": "b1",
+      "intro": "Son 5 fases y 19 procesos. Recorre la ruta de arriba abajo y toca una estación para ver qué pasa ahí. Las tres fases de en medio se repiten en cada Sprint.",
+      "loopLabel": "Estas 3 fases se repiten en cada Sprint",
+      "stages": [
+        {
+          "title": "1. Initiate",
+          "when": "Al arrancar el proyecto",
+          "color": "#5B3CC4",
+          "say": "Fase uno, Initiate. Aquí arranca el proyecto y se hace al principio. Primero la visión, luego las personas, y al final la lista de pendientes y el calendario de entregas.",
+          "stops": [
+            {
+              "n": "Create Project Vision",
+              "es": "Crear la visión del proyecto",
+              "d": "Se escribe en pocas líneas qué necesidad resuelve el proyecto y se nombra al Product Owner.",
+              "pista": "nace la declaración que dice para qué existe el proyecto"
+            },
+            {
+              "n": "Identify Scrum Master and Business Stakeholder(s)",
+              "es": "Elegir al Scrum Master y a los interesados",
+              "d": "Se elige quién facilita el proceso y quiénes compran, usan o patrocinan el producto.",
+              "pista": "se elige a quien facilita y a los interesados del negocio"
+            },
+            {
+              "n": "Form Scrum Team",
+              "es": "Armar el equipo",
+              "d": "Se junta al equipo que va a construir, con todas las habilidades que hacen falta.",
+              "pista": "se junta a quienes van a construir"
+            },
+            {
+              "n": "Develop Epic(s)",
+              "es": "Escribir las historias grandes",
+              "d": "La visión se baja a historias grandes y todavía borrosas, llamadas épicas.",
+              "pista": "la visión se convierte en historias grandes y borrosas",
+              "confunde": [
+                "Create User Stories"
+              ]
+            },
+            {
+              "n": "Create Prioritized Product Backlog",
+              "es": "Crear la lista priorizada",
+              "d": "Se arma la lista ordenada de todo lo que el proyecto podría hacer. Aquí se definen los Done Criteria.",
+              "pista": "sale la lista ordenada y se definen los Done Criteria",
+              "confunde": [
+                "Refine Prioritized Product Backlog"
+              ]
+            },
+            {
+              "n": "Conduct Release Planning",
+              "es": "Planear las entregas",
+              "d": "Se arma el calendario de entregas y se fija la duración del Sprint.",
+              "pista": "se fija la duración del Sprint y el calendario de entregas"
+            }
+          ]
+        },
+        {
+          "title": "2. Plan and Estimate",
+          "when": "Al empezar cada Sprint",
+          "color": "#156AD8",
+          "loop": true,
+          "say": "Fase dos, Plan and Estimate. Primero las historias: se crean, se estiman y el equipo se compromete. Después las tareas: se identifican, se estiman y pasan al Sprint Backlog.",
+          "stops": [
+            {
+              "n": "Create User Stories",
+              "es": "Escribir las historias de usuario",
+              "d": "Se escribe «Como quién, quiero qué, para qué», cada una con sus Acceptance Criteria.",
+              "pista": "se escribe «Como quién, quiero qué, para qué»",
+              "confunde": [
+                "Develop Epic(s)"
+              ]
+            },
+            {
+              "n": "Estimate User Stories",
+              "es": "Estimar las historias",
+              "d": "El equipo compara tamaños con puntos de historia. No son horas.",
+              "pista": "el equipo pone puntos para comparar tamaños"
+            },
+            {
+              "n": "Commit User Stories",
+              "es": "Comprometer las historias",
+              "d": "El equipo elige cuántas historias puede terminar. De aquí sale el Sprint Backlog.",
+              "pista": "el equipo dice cuántas historias sí puede terminar"
+            },
+            {
+              "n": "Identify Tasks",
+              "es": "Identificar las tareas",
+              "d": "Cada historia comprometida se parte en tareas concretas y sale la Task List. En apuntes viejos aparece como Create Tasks.",
+              "pista": "cada historia se parte en trabajo concreto"
+            },
+            {
+              "n": "Estimate Tasks",
+              "es": "Estimar las tareas",
+              "d": "Se calcula el esfuerzo de cada tarea. Este proceso es opcional.",
+              "pista": "se calcula el esfuerzo de lo que salió de partir la historia; es opcional"
+            },
+            {
+              "n": "Update Sprint Backlog",
+              "es": "Actualizar el Sprint Backlog",
+              "d": "Las tareas y sus estimaciones pasan a la lista del Sprint.",
+              "pista": "todo lo anterior pasa a la lista de este Sprint",
+              "confunde": [
+                "Refine Prioritized Product Backlog"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "3. Implement",
+          "when": "Durante el Sprint",
+          "color": "#1D6B4A",
+          "loop": true,
+          "say": "Fase tres, Implement. El equipo construye, se coordina en una junta diaria de quince minutos, y el Product Owner mantiene la lista al día.",
+          "stops": [
+            {
+              "n": "Create Deliverables",
+              "es": "Construir los entregables",
+              "d": "El equipo trabaja las tareas. El avance se ve en el Scrumboard.",
+              "pista": "el equipo construye y mueve tarjetas en el tablero",
+              "confunde": [
+                "Ship Deliverables"
+              ]
+            },
+            {
+              "n": "Conduct Daily Standup",
+              "es": "Hacer la junta diaria",
+              "d": "Quince minutos: qué terminé, qué sigue y qué me frena.",
+              "pista": "quince minutos y tres preguntas"
+            },
+            {
+              "n": "Refine Prioritized Product Backlog",
+              "es": "Mantener la lista al día",
+              "d": "Se agrega, quita, detalla y reordena. Lo lleva el Product Owner y se hace todo el tiempo.",
+              "pista": "se agrega, quita y reordena lo pendiente, todo el tiempo",
+              "confunde": [
+                "Create Prioritized Product Backlog"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "4. Review and Retrospect",
+          "when": "Al cerrar cada Sprint",
+          "color": "#A33A0A",
+          "loop": true,
+          "say": "Fase cuatro, Review and Retrospect. Primero se muestra el producto, y el Product Owner acepta o rechaza. Después el equipo revisa cómo trabajó. Y el ciclo vuelve a empezar.",
+          "stops": [
+            {
+              "n": "Demonstrate and Validate Sprint",
+              "es": "Mostrar y validar",
+              "d": "El equipo enseña lo que hizo. El Product Owner acepta o rechaza cada historia.",
+              "pista": "el Product Owner acepta o rechaza"
+            },
+            {
+              "n": "Retrospect Sprint",
+              "es": "Revisar cómo se trabajó",
+              "d": "El equipo y el Scrum Master acuerdan mejoras concretas para el siguiente Sprint.",
+              "pista": "se acuerdan mejoras para el siguiente Sprint",
+              "confunde": [
+                "Retrospect Release"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5. Release",
+          "when": "Cuando toca entregar",
+          "color": "#8C1D4F",
+          "say": "Fase cinco, Release. Lo aceptado se le entrega al cliente, y al final se revisa toda la entrega, no solo un Sprint. No pasa en cada Sprint: pasa cuando toca entregar.",
+          "stops": [
+            {
+              "n": "Ship Deliverables",
+              "es": "Entregar al cliente",
+              "d": "Lo aceptado se entrega y se firma el Working Deliverables Agreement.",
+              "pista": "el cliente recibe y firma",
+              "confunde": [
+                "Create Deliverables"
+              ]
+            },
+            {
+              "n": "Retrospect Release",
+              "es": "Revisar toda la entrega",
+              "d": "Se mira hacia atrás la entrega completa y se guarda lo aprendido. Es el último proceso.",
+              "pista": "se mira hacia atrás la entrega completa",
+              "confunde": [
+                "Retrospect Sprint"
+              ]
+            }
+          ]
+        }
+      ],
+      "explain": {
+        "q": "Dilo con tus palabras: ¿por qué Release está fuera del ciclo?",
+        "a": "Porque no todos los Sprints terminan en una entrega al cliente. Un equipo puede juntar varios Sprints aceptados y liberarlos juntos cuando conviene. Las fases 2, 3 y 4 sí pasan en cada Sprint; Initiate pasa al arrancar."
+      }
+    },
+    {
       "id": "4.2",
       "title": "Initiate: del sueño a la lista",
       "section": "b1",

@@ -577,6 +577,29 @@ Tipo de **lección completa** (no card individual). Usar cuando el contenido fue
 - El usuario debe aprender qué resultado aplica según condiciones múltiples.
 - Ej: bid strategy según costos+valor, attribution según industria+tipo de evento, troubleshooting según síntoma.
 
+#### `roadmap` — mapa de ruta: ver el proceso y llenarlo de memoria (full-lesson)
+
+Para contenido que es un **proceso en etapas con orden** (fases de Scrum, embudo, trámite de CFE). Dos momentos: (1) *míralo completo*, con la ruta a la vista y un recorrido narrado con la voz del sistema; (2) *llénalo de memoria*, estación por estación, con pistas que se pueden quitar. Equivocarse **no cuesta corazones**: marca la estación para repetirla.
+
+```json
+{
+  "id": "4.mapa", "title": "La ruta de los 19 procesos", "type": "roadmap", "section": "b1",
+  "intro": "Qué estás viendo, en 2 o 3 frases.",
+  "loopLabel": "Estas 3 fases se repiten en cada Sprint",
+  "stages": [
+    { "title": "1. Initiate", "when": "Al arrancar el proyecto", "color": "#5B3CC4", "loop": false,
+      "say": "Lo que dice la voz. 2 a 4 frases, sin leer la lista completa.",
+      "stops": [
+        { "n": "Create Project Vision", "es": "Crear la visión", "d": "Qué pasa aquí.",
+          "pista": "qué sale de aquí, sin decir el nombre", "confunde": ["Otro proceso parecido"] }
+      ] }
+  ],
+  "explain": { "q": "Pregunta para decirlo con tus palabras", "a": "Respuesta modelo" }
+}
+```
+- `loop: true` en etapas seguidas las encierra en un ciclo. `color` lleva texto blanco encima: contraste mínimo 4.5:1.
+- `confunde` mete ese nombre como distractor. La `pista` nunca repite palabras del nombre.
+
 ### Campo `section` — bloques del sendero (OBLIGATORIO al agregar lecciones)
 
 `renderPath` agrupa las burbujas del sendero con `lesson.section || 'A'`. Los archivos de unidad declaran un objeto `sections` (ej. `b1`, `b2`, `b3`… `bz`) y **cada lección lleva su propio `section`**.
