@@ -1,0 +1,730 @@
+{
+  "id": "mock2",
+  "title": "Simulacro 2 — Meta Media Planning 400-101",
+  "kind": "mock-exam",
+  "passingScore": 80,
+  "timeLimit": 6300,
+  "source": "Preguntas originales, repartidas según el temario oficial (22/38/24/16)",
+  "questions": [
+    {
+      "q": "Una inmobiliaria gastó $40,000 MXN en cada conjunto. A: 500 leads y 25 ventas. B: 320 leads y 48 ventas. Su meta son ventas. ¿Qué recomiendas?",
+      "options": [
+        "Dar más peso a B, que logra ventas a menor costo",
+        "Pausar los dos, porque el costo por lead es distinto",
+        "Repartir igual, porque el gasto total fue el mismo",
+        "Dar más peso a A, que logra leads a un costo menor"
+      ],
+      "correct": 0,
+      "explanation": "A cuesta $80 por lead, pero $1,600 por venta. B cuesta $125 por lead y solo $833 por venta. Si la meta es vender, gana B. Premiar los leads más baratos es la trampa: optimiza una métrica intermedia.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una papelería envía cada compra por el Píxel y también por la API de conversiones, y los reportes muestran el doble de ventas. ¿Qué falta?",
+      "options": [
+        "Verificar de nuevo el dominio del sitio web",
+        "Deduplicar con el mismo nombre e ID de evento",
+        "Apagar la API de conversiones de inmediato",
+        "Cambiar la configuración de atribución a un día"
+      ],
+      "correct": 1,
+      "explanation": "Usar las dos fuentes es lo recomendado, pero cada compra debe llegar con el mismo nombre de evento y el mismo ID para que Meta cuente una sola. Apagar la API perdería señal; la ventana de atribución y el dominio no causan duplicados.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una florería tiene un presupuesto diario de $1,000 MXN. El viernes se gastaron $1,650 MXN y la dueña cree que es un error de cobro. ¿Qué le dices?",
+      "options": [
+        "Es normal: el presupuesto diario se duplica todos los fines de semana",
+        "Es un error: el presupuesto diario es un tope que nunca se rebasa",
+        "Es un error: hay que pasar la campaña al tipo de compra Reserva",
+        "Es normal: un buen día puede gastar hasta 75% más y luego compensa"
+      ],
+      "correct": 3,
+      "explanation": "El presupuesto diario es un promedio. La guía oficial de febrero de 2026 dice que en días con mejores oportunidades puede gastar hasta 75% más: aquí, hasta $1,750 MXN. En otros días gasta menos para respetar el promedio de la semana.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una plataforma de cursos estrena imagen y quiere que la mayor cantidad posible de personas recuerde haber visto el anuncio. ¿Qué combinación usas?",
+      "options": [
+        "Interacción con maximizar las respuestas a eventos publicados",
+        "Clientes potenciales con maximizar los formularios enviados",
+        "Reconocimiento con maximizar el aumento del recuerdo del anuncio",
+        "Tráfico con maximizar los clics en el enlace de cada anuncio activo"
+      ],
+      "correct": 2,
+      "explanation": "El recuerdo del anuncio (ad recall lift) es un objetivo de rendimiento propio de Reconocimiento (Awareness). Los demás optimizan acciones: clic, formulario o respuesta.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un anunciante tiene muchos clientes en California y activa el uso limitado de datos (Limited Data Use). ¿Qué efecto debes prever en el plan?",
+      "options": [
+        "El rechazo de todos los anuncios de esa cuenta",
+        "Menos datos para optimizar y medir a esas personas",
+        "La prohibición total de anunciarse en todo el estado",
+        "Un aumento automático de la frecuencia semanal"
+      ],
+      "correct": 1,
+      "explanation": "Limited Data Use ayuda a cumplir la ley de California (CCPA): Meta limita el uso de los datos de esas personas. Se puede seguir pautando, pero con menos señal para optimizar y medir.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una relojería ya vende suficientes piezas, pero casi todas son de la línea barata. Quiere que el mismo presupuesto traiga compras de monto más alto. ¿Qué eliges?",
+      "options": [
+        "Ventas, maximizando el valor de las conversiones",
+        "Tráfico, maximizando las visitas al sitio web",
+        "Ventas, maximizando el número total de conversiones",
+        "Interacción, maximizando los comentarios"
+      ],
+      "correct": 0,
+      "explanation": "Maximizar el valor le pide al sistema buscar a quien probablemente gaste más, y necesita que el evento de compra lleve su monto. Maximizar el número trae más compras sin importar su tamaño, que es justo el problema actual.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "En el Administrador de eventos, el evento Lead de una inmobiliaria llega por servidor pero con baja calidad de coincidencia (event match quality). ¿Qué acción la mejora?",
+      "options": [
+        "Mandar el mismo evento varias veces para que pese más en la entrega",
+        "Quitar el Píxel y dejar que la API trabaje sola",
+        "Mandar más datos del cliente cifrados, como correo y teléfono",
+        "Subir el presupuesto diario del conjunto de anuncios"
+      ],
+      "correct": 2,
+      "explanation": "La calidad de coincidencia mide qué tan bien Meta relaciona el evento con una persona. Sube con más parámetros del cliente, siempre con hash. Repetir el evento infla el conteo; el presupuesto no toca la calidad de la señal.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una pyme de velas gasta muy poco para cumplir los mínimos de un estudio de lift, pero quiere aprender qué público le funciona mejor. ¿Qué propones?",
+      "options": [
+        "Un Brand Lift con una sola pregunta",
+        "Un Conversion Lift con la mitad de los días",
+        "Un modelo de marketing mix anual",
+        "Una prueba A/B entre los dos públicos"
+      ],
+      "correct": 3,
+      "explanation": "Los estudios de lift piden gasto y conversiones mínimas. La prueba A/B no exige fuente de datos ni esos mínimos, y responde la pregunta que tiene la pyme: cuál de dos opciones rinde mejor. Elegir según las limitaciones es parte del examen.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un cliente insiste en anunciarse solo en el Feed de Facebook «porque ahí lo veo yo». Su costo por resultado es alto y el alcance es bajo. ¿Qué recomiendas?",
+      "options": [
+        "Subir la puja solo en ese Feed",
+        "Cambiar a presupuesto total",
+        "Agregar un segundo Feed de Facebook",
+        "Activar las ubicaciones Advantage+"
+      ],
+      "correct": 3,
+      "explanation": "Más ubicaciones dan más oportunidades de encontrar resultados baratos, y las ubicaciones Advantage+ son la opción recomendada por defecto. Limitarse a una superficie por gusto personal encarece la campaña.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una fintech quiere medir aperturas de cuenta dentro de su app móvil para planear su siguiente campaña. ¿Qué fuente de datos necesita como base?",
+      "options": [
+        "El SDK de Facebook con eventos de la app",
+        "Un catálogo conectado a la cuenta",
+        "El Píxel de Meta instalado en su página de inicio",
+        "Un público similar de sus clientes"
+      ],
+      "correct": 0,
+      "explanation": "Las acciones dentro de una app se miden con el SDK de Facebook y sus App Events. El Píxel vive en sitios web. El público similar y el catálogo se usan para segmentar y mostrar productos, no para medir.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "En un estudio de aumento de conversiones (Conversion Lift) con dos grupos del mismo tamaño, el de prueba compró 1,200 veces y el de control 900. ¿Cuántas compras fueron incrementales?",
+      "options": [
+        "900",
+        "1,200",
+        "300",
+        "2,100"
+      ],
+      "correct": 2,
+      "explanation": "Las incrementales son las que no habrían ocurrido sin los anuncios: 1,200 − 900 = 300. Las otras 900 habrían pasado de todos modos, como demuestra el grupo de control.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una marca de bloqueador solar grabará un solo video para Stories y Reels de Instagram y Facebook. ¿En qué proporción lo pides?",
+      "options": [
+        "1.91:1, horizontal para la columna derecha",
+        "9:16, vertical de pantalla completa",
+        "1:1, cuadrado para el Feed de imágenes",
+        "16:9, horizontal de pantalla completa"
+      ],
+      "correct": 1,
+      "explanation": "Stories y Reels se ven en vertical a pantalla completa, que es 9:16. El 16:9 es para anuncios in-stream, el 1.91:1 para la columna derecha y el 1:1 para imágenes en Feed.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Un consultorio dental quiere hacer un público similar con su lista de 60 pacientes de México. ¿Cuál es el problema?",
+      "options": [
+        "La fuente necesita al menos 100 personas de un mismo país",
+        "La fuente necesita al menos 200,000 personas en total",
+        "Los públicos similares solo aceptan datos del Píxel",
+        "Las listas de clientes no sirven como fuente de públicos similares"
+      ],
+      "correct": 0,
+      "explanation": "El mínimo es de 100 personas de un solo país, y lo recomendable es tener 1,000 o más. Las listas de clientes sí sirven. Los 200,000 son el tamaño de público que pide Reserva, no la fuente de un similar.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una cervecería artesanal quiere usar público Advantage+ (Advantage+ audience), pero por ley no puede mostrar sus anuncios a menores de edad. ¿Qué haces?",
+      "options": [
+        "Descartarlo, porque no admite ningún límite estricto",
+        "Usarlo y poner la edad mínima como sugerencia de público",
+        "Descartarlo, porque no funciona con productos físicos",
+        "Usarlo y fijar la edad mínima en los controles de público"
+      ],
+      "correct": 3,
+      "explanation": "El público Advantage+ separa dos cosas: las sugerencias, que el sistema puede rebasar, y los controles, que son límites estrictos (edad mínima, lugar, idioma y exclusiones). La edad legal va en los controles.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un gimnasio optimiza a inscripciones con un costo histórico de $220 MXN por inscripción. Tiene $15,000 MXN por semana y quiere repartirlos en 3 conjuntos de anuncios. ¿Qué recomiendas?",
+      "options": [
+        "Mantener los 3 y duplicar los anuncios de cada uno",
+        "Consolidar en un solo conjunto de anuncios",
+        "Subir a 5 conjuntos para probar más públicos",
+        "Repartir el gasto en partes iguales"
+      ],
+      "correct": 1,
+      "explanation": "Cada conjunto necesita unos 50 resultados por semana para salir de la fase de aprendizaje: 50 × $220 = $11,000 MXN. Con $5,000 cada uno lograrían unos 22 y se quedarían en aprendizaje limitado. Uno solo con $15,000 alcanza unos 68.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una tienda de decoración solo tiene fotos fijas y poco tiempo para producir. Quiere que cada persona vea la versión que mejor le funcione. ¿Qué usas?",
+      "options": [
+        "Límite de puja por cada anuncio",
+        "Presupuesto de la campaña Advantage+",
+        "Advantage+ creative (contenido Advantage+)",
+        "Compra por Reserva con secuencia"
+      ],
+      "correct": 2,
+      "explanation": "Advantage+ creative genera y ajusta versiones del anuncio (brillo, texto, música, recortes) y muestra a cada persona la que tiene más probabilidad de funcionarle. El presupuesto Advantage+ reparte dinero, no cambia el contenido.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una joyería optimiza a compras, pero solo registra 8 por semana y el conjunto de anuncios no sale de la fase de aprendizaje. El presupuesto no puede subir. ¿Qué recomiendas?",
+      "options": [
+        "Dividir el público en más conjuntos de anuncios con menos gasto",
+        "Optimizar por un evento más frecuente, como inicio de pago",
+        "Editar los anuncios cada día hasta que mejore el costo",
+        "Fijar un límite de puja muy bajo para cuidar el gasto"
+      ],
+      "correct": 1,
+      "explanation": "Con 8 eventos el sistema no junta señal (la referencia es de unos 50 por semana). Un evento cercano a la compra pero más frecuente le da volumen. Dividir públicos y poner una puja muy baja la reduce más, y cada edición importante reinicia el aprendizaje.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una tienda mexicana vende en línea a clientes que viven en España y Francia. No tiene oficinas en Europa. ¿Le aplica el GDPR?",
+      "options": [
+        "Sí, pero solo si vende productos de salud",
+        "No, porque la empresa está registrada solo en México",
+        "No, porque solo aplica a tiendas con sucursal física",
+        "Sí, porque trata datos de personas que están en la UE"
+      ],
+      "correct": 3,
+      "explanation": "El GDPR protege a las personas que están en la Unión Europea, sin importar dónde esté la empresa. Pide un estándar alto de consentimiento y puede reducir la señal disponible para los anuncios.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Tres conjuntos de anuncios de una zapatería apuntan a públicos muy parecidos y ninguno gasta su presupuesto completo. ¿Cuál es la mejor solución?",
+      "options": [
+        "Acotar cada público con más intereses",
+        "Bajar el presupuesto de los tres por igual",
+        "Unirlos en uno con un presupuesto mayor",
+        "Duplicarlos para competir en más subastas a la vez"
+      ],
+      "correct": 2,
+      "explanation": "Es superposición de públicos (audience overlap): el sistema evita que un mismo anunciante sature a las mismas personas, y los conjuntos no gastan. Consolidar junta la señal y el presupuesto. Duplicar o acotar más empeora el problema.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un blog de recetas usa el objetivo de Tráfico y paga por muchos clics, pero la mitad de la gente se va antes de que cargue la página. ¿Qué objetivo de rendimiento (performance goal) recomiendas?",
+      "options": [
+        "Maximizar las visitas a la página de destino",
+        "Maximizar las reproducciones de 2 segundos",
+        "Maximizar el número de clics en el enlace",
+        "Maximizar el alcance único de cada día"
+      ],
+      "correct": 0,
+      "explanation": "«Visitas a la página de destino» cuenta a quien espera a que cargue; «clics en el enlace» cuenta el toque aunque la persona se salga. Además conviene revisar la velocidad del sitio.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una empresa de Estados Unidos publica vacantes y quiere usar un público guardado que filtra por edad y sexo. ¿Qué debe prever el planner?",
+      "options": [
+        "Es categoría especial de empleo y ese público se ajustará",
+        "Es contenido prohibido y no se puede anunciar en ningún país",
+        "Es categoría especial solo si ofrece trabajo remoto",
+        "Es contenido libre y puede segmentar como quiera"
+      ],
+      "correct": 0,
+      "explanation": "Los anuncios de empleo, vivienda y crédito son categorías de anuncios especiales: tienen opciones de público limitadas para evitar discriminación, y un público guardado se adapta a esas reglas. Hay que declararlo al crear la campaña.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un museo hizo una campaña de Reconocimiento para anunciar su reapertura. Su director la quiere calificar por el costo por clic. ¿Qué métrica le propones?",
+      "options": [
+        "Tasa de conversión del formulario de contacto",
+        "Costo por compra y retorno sobre el gasto en anuncios (ROAS)",
+        "Alcance y aumento estimado del recuerdo del anuncio",
+        "Número de comentarios en la última publicación"
+      ],
+      "correct": 2,
+      "explanation": "La métrica sigue al objetivo. Si se buscó que la gente se enterara, se mide a cuántos llegó y cuántos lo recuerdan. El costo por clic castiga a una campaña que nunca optimizó para clics.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Un cliente cambió la configuración de atribución de «7 días después del clic» a «1 día después del clic». Sus conversiones reportadas bajaron 30%, pero sus ventas en caja siguen igual. ¿Qué le explicas?",
+      "options": [
+        "El Píxel dejó de registrar las compras del sitio",
+        "El público se saturó justo el día del cambio",
+        "Los anuncios dejaron de funcionar justo esa semana",
+        "Cambió la forma de contar, no el rendimiento real"
+      ],
+      "correct": 3,
+      "explanation": "La configuración de atribución define qué conversiones se le asignan a un anuncio. Con una ventana más corta se cuentan menos, aunque el negocio venda lo mismo. Por eso no se comparan periodos con ventanas distintas.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una clínica de fisioterapia en Puebla te manda este brief: «queremos más likes, porque la agenda de citas está a la mitad». ¿Cuál es el business goal (objetivo de negocio) que debe guiar el plan?",
+      "options": [
+        "Aumentar los likes que recibe cada publicación",
+        "Llenar la agenda con más citas confirmadas",
+        "Conseguir más seguidores en la página",
+        "Subir las impresiones de los anuncios"
+      ],
+      "correct": 1,
+      "explanation": "El brief mezcla un síntoma (likes) con el problema real (agenda a la mitad). El planner traduce la petición al resultado que mueve el negocio: citas. Likes, seguidores e impresiones son métricas de vanidad: pueden subir sin que se llene una sola hora de consulta.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una marca de café comparó dos anuncios. El segundo tenía otra imagen, otro público y otro objetivo, y ganó por mucho. ¿Qué concluyes?",
+      "options": [
+        "El objetivo nuevo causó la mejora en toda la cuenta",
+        "El público nuevo causó la mejora y debe ampliarse ya",
+        "La imagen nueva causó la mejora y debe usarse en todas las campañas",
+        "No se sabe qué causó la mejora, porque cambiaron tres cosas"
+      ],
+      "correct": 3,
+      "explanation": "Para atribuir el resultado a una causa hay que cambiar una variable a la vez. Con tres cambios juntos solo sabes que esa combinación funcionó, no por qué.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Dos anunciantes compiten por la misma persona. El primero puja más, pero su anuncio recibe muchas quejas; el segundo puja menos y su anuncio es relevante. ¿Quién puede ganar la subasta?",
+      "options": [
+        "El primero, porque la calidad solo afecta los reportes",
+        "Ninguno, porque ambos quedan fuera de la subasta",
+        "El segundo, si su valor total es más alto",
+        "El primero, porque siempre gana la puja mayor"
+      ],
+      "correct": 2,
+      "explanation": "Gana el valor total: puja, tasas de acción estimadas y calidad del anuncio. Las opiniones negativas bajan la calidad, así que una puja mayor puede perder contra un anuncio más relevante.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una mueblería en línea quiere vender $900,000 MXN en un mes. Su ticket promedio es de $1,500 MXN y acepta pagar hasta $180 MXN por compra. ¿Qué presupuesto mínimo estimas en Subasta (Auction)?",
+      "options": [
+        "$162,000 MXN",
+        "$108,000 MXN",
+        "$60,000 MXN",
+        "$270,000 MXN"
+      ],
+      "correct": 1,
+      "explanation": "Primero los pedidos: 900,000 ÷ 1,500 = 600 compras. Luego el presupuesto: 600 × $180 = $108,000 MXN. Es una estimación: en Subasta el costo real se mueve con la competencia y la fase de aprendizaje.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un concierto independiente quiere el mayor alcance posible y no le preocupa aparecer junto a contenido un poco subido de tono, siempre que cumpla las políticas. ¿Qué filtro de inventario eliges?",
+      "options": [
+        "Inventario expandido (expanded)",
+        "Lista de editores bloqueados",
+        "Inventario limitado (limited)",
+        "Inventario moderado (moderate)"
+      ],
+      "correct": 0,
+      "explanation": "El expandido muestra anuncios en todo el contenido que cumple las políticas de monetización y da el máximo alcance. El moderado y el limitado excluyen contenido sensible, bajan el alcance y pueden subir el costo.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Un ecommerce fija un objetivo de ROAS de 8 cuando su histórico es de 3.5. A los cinco días la campaña casi no gasta. ¿Qué explica mejor la situación?",
+      "options": [
+        "El presupuesto diario es más alto de lo permitido",
+        "El catálogo tiene demasiados productos para una sola campaña",
+        "El objetivo es inalcanzable y el sistema frena la entrega",
+        "El público amplio impide salir de la revisión"
+      ],
+      "correct": 2,
+      "explanation": "Si el sistema no encuentra compras que cumplan el ROAS pedido, deja de entrar a subastas y el presupuesto no se gasta. Hay que acercar el objetivo a lo que la cuenta ya logró, o usar valor más alto si importa más gastar todo el presupuesto.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una vinoteca de Querétaro quiere comprar por Reserva y su público, muy acotado, es de 120,000 personas. ¿Qué le explicas?",
+      "options": [
+        "Debe usar el objetivo de Ventas para que Reserva lo acepte",
+        "Puede reservar si activa la entrega acelerada en la campaña",
+        "Puede reservar sin cambios, porque Reserva acepta públicos de cualquier tamaño",
+        "Debe ampliar el público, porque Reserva pide 200,000 como mínimo"
+      ],
+      "correct": 3,
+      "explanation": "La guía oficial fija un público de al menos 200,000 personas para Reserva. Si el público no puede crecer, el camino es Subasta. Además, Reserva solo admite Reconocimiento e Interacción, nunca Ventas.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una línea de cruceros quiere saber si sus anuncios mejoraron la opinión que la gente tiene de la marca. ¿Qué solución de medición usas?",
+      "options": [
+        "Mejora de la marca (Brand Lift)",
+        "Atribución de interacción múltiple",
+        "Reporte de costo por resultado semanal",
+        "Aumento de conversiones (Conversion Lift)"
+      ],
+      "correct": 0,
+      "explanation": "La opinión (favorabilidad) se mide con encuestas a un grupo que pudo ver los anuncios y otro que no: eso es Brand Lift. Conversion Lift mide acciones como compras.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "¿Cuál de estos textos para un servicio de finanzas personales cumple con las Normas de publicidad?",
+      "options": [
+        "«¿Sigues en quiebra? Nosotros te rescatamos»",
+        "«Organiza tus gastos con un plan mes a mes»",
+        "«Sabemos que debes tres tarjetas de crédito»",
+        "«Duplica tu sueldo en 7 días, garantizado»"
+      ],
+      "correct": 1,
+      "explanation": "El primero habla del servicio. El segundo y el tercero afirman la situación económica de quien lo lee, que es un atributo personal. El cuarto promete un resultado irreal en un plazo específico, también prohibido.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una app de entregas quiere medir con Conversion Lift cuántos pedidos nuevos causan sus anuncios. ¿Qué fuente de datos es indispensable?",
+      "options": [
+        "El Píxel de Meta",
+        "Una lista de seguidores",
+        "Un catálogo de productos",
+        "El SDK de Facebook"
+      ],
+      "correct": 3,
+      "explanation": "Para Conversion Lift, el SDK es obligatorio en apps y el Píxel en sitios web; la API de conversiones se recomienda en ambos casos. El catálogo y los seguidores no registran pedidos.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una agencia te enseña un video de 45 segundos en horizontal, sin subtítulos y con el logo hasta el final. Es para celular. ¿Qué cambio es prioritario?",
+      "options": [
+        "Alargarlo, para explicar mejor cada beneficio del producto",
+        "Acortarlo, hacerlo vertical y mostrar la marca al inicio",
+        "Quitarle el audio, porque nadie lo escucha en el celular",
+        "Dejarlo igual y subir el presupuesto de la campaña"
+      ],
+      "correct": 1,
+      "explanation": "Las buenas prácticas para celular son: corto, vertical, con la marca en los primeros 3 segundos y con audio más subtítulos. No se quita el audio: se diseña para que funcione con o sin sonido.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una marca de galletas quiere comparar varios escenarios de presupuesto, alcance y frecuencia para una campaña de Reserva y compartirlos con su director antes de comprar. ¿Qué herramienta usas?",
+      "options": [
+        "Administrador de eventos",
+        "Biblioteca de anuncios",
+        "Campaign Planner",
+        "Centro de seguridad de la marca"
+      ],
+      "correct": 2,
+      "explanation": "Campaign Planner crea versiones de un plan de Reserva (hasta 6), las compara y las comparte con gente del mismo portafolio comercial. El Administrador de eventos es para señal y la Biblioteca de anuncios para ver anuncios publicados.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una app de meditación tiene un público similar de 1% que rinde bien, pero ya se agotó. Quiere llegar a más gente aunque se parezca un poco menos a sus clientes. ¿Qué haces?",
+      "options": [
+        "Ampliar el público similar hacia 5% o 10%",
+        "Reducir la fuente a las 100 personas más leales",
+        "Cambiar a un público personalizado de clientes",
+        "Excluir el país donde tiene más usuarios"
+      ],
+      "correct": 0,
+      "explanation": "La escala va de 1% (más parecido, más chico) a 10% (más alcance, menos parecido). Reducir la fuente no da más alcance, y un público de clientes son personas que ya tiene.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un reporte muestra 10,000 clics en el enlace, pero solo 4,000 visitas a la página de destino. ¿Qué revisas primero?",
+      "options": [
+        "El texto principal de los anuncios",
+        "La velocidad de carga del sitio en celular",
+        "La estrategia de puja de la campaña",
+        "El tamaño del público de cada conjunto"
+      ],
+      "correct": 1,
+      "explanation": "La gente sí toca el anuncio, pero 6 de cada 10 se van antes de que cargue la página. El problema está entre el clic y la carga: la velocidad del sitio, o un Píxel mal instalado. Público, puja y texto ya hicieron su parte.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una marca de juguetes no quiere que sus anuncios salgan dentro de transmisiones en vivo. ¿Qué control aplicas?",
+      "options": [
+        "Lista de públicos personalizados",
+        "Frecuencia objetivo semanal",
+        "Exclusión por tema político",
+        "Exclusión por tipo de contenido"
+      ],
+      "correct": 3,
+      "explanation": "Las exclusiones por tipo de contenido (content type exclusions) permiten evitar videos en vivo, contenido para adultos o videos de editores que no están en monetización. Las exclusiones por tema filtran asuntos, como política o videojuegos.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una marca de cereal compra por Reserva y pide que cada persona vea el anuncio, en promedio, unas 2 veces por semana. ¿Qué control de frecuencia usas?",
+      "options": [
+        "Entrega acelerada (accelerated delivery)",
+        "Límite de puja (bid cap)",
+        "Frecuencia objetivo (target frequency)",
+        "Límite de frecuencia (frequency cap)"
+      ],
+      "correct": 2,
+      "explanation": "La frecuencia objetivo busca un promedio semanal. El límite de frecuencia pone un máximo de veces en un periodo, no un promedio que alcanzar. La puja y la entrega acelerada son conceptos de Subasta.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Al terminar la campaña, el cliente pide una lista de los sitios y videos donde sí se mostraron sus anuncios. ¿Qué herramienta usas?",
+      "options": [
+        "Los informes de entrega (delivery reports)",
+        "El filtro de inventario en modo limitado",
+        "La lista de editores asociados del día",
+        "Las exclusiones por tema de la campaña"
+      ],
+      "correct": 0,
+      "explanation": "Los informes de entrega muestran dónde aparecieron los anuncios. La lista de editores (publisher list) dice dónde podrían aparecer, antes de lanzar. El filtro y las exclusiones previenen, no reportan.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una cadena de cafeterías debe gastar exactamente $30,000 MXN en Mérida y $30,000 MXN en Tijuana, aunque una ciudad rinda mejor. ¿Cómo configuras el presupuesto?",
+      "options": [
+        "Por conjunto de anuncios, con las dos ciudades en uno",
+        "A nivel campaña con Advantage+, con las dos ciudades juntas",
+        "Advantage+ de campaña, con entrega acelerada",
+        "Por conjunto de anuncios, uno para cada ciudad"
+      ],
+      "correct": 3,
+      "explanation": "Cuando hay que controlar cuánto recibe cada público, el presupuesto va en cada conjunto. El presupuesto de la campaña Advantage+ mueve el dinero hacia el que rinde mejor, que es justo lo que la cadena no puede permitir.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un banco tiene prohibido por contrato aparecer en apps y sitios de terceros. ¿Qué estrategia de ubicaciones propones?",
+      "options": [
+        "Ubicaciones manuales sin Audience Network",
+        "Ubicaciones Advantage+ con entrega acelerada",
+        "Ubicaciones Advantage+ con más presupuesto",
+        "Ubicaciones manuales solo en Audience Network"
+      ],
+      "correct": 0,
+      "explanation": "Es uno de los casos en que las ubicaciones manuales se justifican: excluir una superficie por seguridad de marca o contrato. Audience Network es la red de apps y sitios externos. Conviene dejar activas varias de las demás.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Con el histórico de una tienda de té: CPM de $50 MXN, CTR de 1.25% y 4% de los visitantes compra. Si inviertes $80,000 MXN, ¿cuántas compras y a qué costo esperas?",
+      "options": [
+        "1,600 compras a $50 MXN cada una",
+        "800 compras a $100 MXN cada una",
+        "2,000 compras a $40 MXN cada una",
+        "400 compras a $200 MXN cada una"
+      ],
+      "correct": 1,
+      "explanation": "Baja por el embudo: 80,000 ÷ 50 × 1,000 = 1,600,000 impresiones; × 1.25% = 20,000 clics; × 4% = 800 compras. Costo por compra = 80,000 ÷ 800 = $100 MXN. Así se pronostica el rendimiento a partir del histórico, que es justo lo que pide esta sección.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una tienda de suplementos gana 25% de margen sobre cada venta, antes de publicidad. ¿Cuál es el ROAS mínimo para no perder dinero con sus anuncios?",
+      "options": [
+        "0.25",
+        "1.25",
+        "4.0",
+        "2.5"
+      ],
+      "correct": 2,
+      "explanation": "El punto de equilibrio es 1 ÷ margen: 1 ÷ 0.25 = 4. Por cada peso de publicidad necesita $4 de venta para que el margen ($1) pague el anuncio. Con un ROAS de 2.5 vende, pero pierde dinero en cada pedido.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un anuncio tuvo 240,000 impresiones y 3,600 clics. ¿Cuál es su CTR?",
+      "options": [
+        "6.7%",
+        "15%",
+        "1.5%",
+        "0.15%"
+      ],
+      "correct": 2,
+      "explanation": "CTR = clics ÷ impresiones × 100 = 3,600 ÷ 240,000 × 100 = 1.5%. Es una de las fórmulas básicas que la guía oficial pide manejar.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una persona limitó en su cuenta la actividad que las empresas comparten con Meta fuera de sus apps. El anunciante usa la API de conversiones. ¿Qué pasa con esos datos?",
+      "options": [
+        "La elección de la persona también aplica a lo que envía la API",
+        "La persona deja de ver anuncios en todas las apps",
+        "La elección solo aplica a los datos que manda el Píxel",
+        "La API ignora esa elección, porque los datos salen del servidor"
+      ],
+      "correct": 0,
+      "explanation": "La API de conversiones respeta los controles de privacidad de la persona. No es un atajo para saltarse sus decisiones. La persona sigue viendo anuncios, solo que con menos datos de su actividad externa.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una mueblería con 40 productos quiere que la gente los explore y compre desde el celular a partir de un video de portada. ¿Qué formato encaja?",
+      "options": [
+        "Presentación (slideshow)",
+        "Imagen única (single image ad)",
+        "Encuesta en Stories (poll)",
+        "Colección (collection)"
+      ],
+      "correct": 3,
+      "explanation": "El formato Colección pone una portada en imagen o video con productos debajo (hasta 50) y abre una experiencia para explorarlos en el celular. La Presentación sirve para contar una historia ligera con imágenes, útil con conexiones lentas.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una marca de agua mineral planea 4 semanas en Reserva (Reservation). Público de 2,000,000 de personas, alcance deseado de 60%, frecuencia de 1.5 por semana y CPM de $40 MXN. ¿Qué presupuesto estimas?",
+      "options": [
+        "$480,000 MXN",
+        "$288,000 MXN",
+        "$192,000 MXN",
+        "$72,000 MXN"
+      ],
+      "correct": 1,
+      "explanation": "Impresiones = 2,000,000 × 0.60 × 1.5 × 4 semanas = 7,200,000. Presupuesto = 7,200,000 ÷ 1,000 × $40 = $288,000 MXN. $72,000 olvida multiplicar por las 4 semanas; $480,000 olvida el 60% de alcance; $192,000 olvida la frecuencia de 1.5.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una tienda de mascotas quiere que su costo por compra ronde los $90 MXN y no tiene a nadie que ajuste pujas cada semana. ¿Qué estrategia de puja recomiendas?",
+      "options": [
+        "Valor más alto",
+        "Límite de puja",
+        "Objetivo de costo por resultado",
+        "Volumen más alto"
+      ],
+      "correct": 2,
+      "explanation": "El objetivo de costo por resultado (cost per result goal) trabaja con un costo promedio y ajusta las pujas solo. El límite de puja topa cada subasta, no el costo que ves en el reporte, y pide ajustes frecuentes. Las otras dos no controlan el costo.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un anuncio se aprobó y llevaba dos días activo. De pronto aparece como rechazado después de que mucha gente lo ocultó. ¿Qué pasó?",
+      "options": [
+        "Se acabó el presupuesto y el sistema lo marca de ese modo",
+        "Volvió a revisión por opiniones negativas y se rechazó",
+        "Cambió la puja y el anuncio perdió la subasta",
+        "Terminó la fase de aprendizaje y pide otra edición"
+      ],
+      "correct": 1,
+      "explanation": "La aprobación no es definitiva: un anuncio puede revisarse otra vez y rechazarse mientras se entrega, por ejemplo si muchas personas lo ocultan o lo marcan como spam. Se puede editar o apelar.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un hospital de Texas quiere mandar a Meta, por la API de conversiones, el diagnóstico de cada paciente para optimizar su campaña. ¿Qué respondes?",
+      "options": [
+        "No se puede: la información de salud no se comparte con Meta",
+        "No se puede: la API solo recibe eventos del sitio web",
+        "Se puede, si el presupuesto está a nivel campaña",
+        "Se puede, siempre que los diagnósticos se manden con hash"
+      ],
+      "correct": 0,
+      "explanation": "La ley HIPAA protege la información médica identificable en Estados Unidos, y la guía oficial es tajante: no se comparte información de salud en las tecnologías de Meta. El hash no la vuelve permitida.<br/><em>Sección: Seguridad y privacidad · 16% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una tienda 100% en línea quiere repartir el crédito de cada venta entre buscador, correo, influencers y Meta. ¿Qué enfoque responde esa pregunta?",
+      "options": [
+        "Estudio de Brand Lift con encuestas a dos grupos",
+        "Reporte de alcance y frecuencia",
+        "Prueba A/B de dos públicos",
+        "Atribución de interacción múltiple (multi-touch)"
+      ],
+      "correct": 3,
+      "explanation": "La atribución multi-touch reparte el crédito entre los puntos de contacto del recorrido digital. Su límite: reparte crédito, no prueba causa, y pierde precisión cuando hay menos cookies e identificadores.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una telefónica quiere una campaña de Reconocimiento que excluya a sus clientes actuales, cargados como público personalizado. ¿Qué tipo de compra necesitas?",
+      "options": [
+        "Subasta, porque Reserva no permite excluir públicos personalizados",
+        "Cualquiera de las dos, porque la exclusión funciona igual",
+        "Reserva, porque es la única que permite excluir públicos de clientes",
+        "Reserva, siempre que se active la entrega en secuencia"
+      ],
+      "correct": 0,
+      "explanation": "En Reserva no puedes excluir públicos personalizados ni a quienes ya vieron o respondieron a tus anuncios. En Subasta sí. Es un detalle que decide el tipo de compra aunque el objetivo permita los dos.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Una universidad quiere que los aspirantes le escriban por WhatsApp para resolver dudas antes de su examen de admisión. ¿Qué configuración encaja mejor?",
+      "options": [
+        "Reconocimiento, con el alcance máximo como meta de rendimiento",
+        "Ventas, con el catálogo de carreras como fuente",
+        "Promoción de la app, con instalaciones como resultado",
+        "Interacción, con la conversación por mensajes como destino"
+      ],
+      "correct": 3,
+      "explanation": "Lo que se busca es iniciar conversaciones: objetivo de Interacción (Engagement) con las apps de mensajes como lugar de la conversión. Reconocimiento optimiza alcance, la universidad no promueve una app y todavía no hay una venta que optimizar.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una dulcería quiere saber cuál de dos videos le consigue compras más baratas, sin que las mismas personas vean los dos. ¿Qué usas?",
+      "options": [
+        "Un estudio de Brand Lift",
+        "Un informe de entrega",
+        "Una prueba A/B",
+        "Un modelo de marketing mix"
+      ],
+      "correct": 2,
+      "explanation": "La prueba A/B divide al público en grupos al azar que no se cruzan y cambia una sola variable. Brand Lift mide percepción con encuestas, y el marketing mix compara canales completos.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una campaña gastó $9,000 MXN y tuvo 300,000 impresiones. ¿Cuál fue su CPM?",
+      "options": [
+        "$300 MXN",
+        "$30 MXN",
+        "$33 MXN",
+        "$3 MXN"
+      ],
+      "correct": 1,
+      "explanation": "CPM = gasto ÷ impresiones × 1,000 = 9,000 ÷ 300,000 × 1,000 = $30 MXN por cada mil impresiones.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Un cliente nuevo te pide «una campaña en Meta para el próximo lunes» y no da más datos. ¿Qué preguntas primero?",
+      "options": [
+        "Qué cuentas de la competencia le parecen más atractivas",
+        "Qué formatos de anuncio le gustan más a su equipo de diseño interno",
+        "Qué resultado de negocio busca y cómo sabrá que funcionó",
+        "Qué ubicaciones usó la última vez que hizo publicidad"
+      ],
+      "correct": 2,
+      "explanation": "Todo el plan cuelga del objetivo de negocio y de su métrica de éxito: de ahí salen objetivo de campaña, señal, presupuesto y medición. Los formatos, la competencia y las ubicaciones se deciden después.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una refresquera invierte en TV, radio, espectaculares y Meta. Quiere decidir el reparto del próximo año tomando en cuenta temporada y precios, sin usar datos de personas. ¿Qué recomiendas?",
+      "options": [
+        "Modelo de marketing mix (MMM)",
+        "Atribución de interacción múltiple",
+        "Conversion Lift de una campaña",
+        "Prueba A/B entre dos anuncios"
+      ],
+      "correct": 0,
+      "explanation": "El MMM usa estadística con datos agregados de todos los canales y suma factores externos, como temporada y precios. La atribución de interacción múltiple depende de seguir a personas en digital y no ve la TV ni la radio.<br/><em>Sección: Reportes y medición · 24% del examen.</em>",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un hotel boutique cierra 70% de sus reservaciones por teléfono y en recepción. Hoy solo tiene el Píxel de Meta (Meta Pixel). ¿Qué debe resolver antes de planear una campaña optimizada a reservaciones?",
+      "options": [
+        "Cambiar el objetivo de la campaña a Reconocimiento",
+        "Enviar las reservaciones offline con la API de conversiones",
+        "Agregar un segundo Píxel de respaldo en la misma página web",
+        "Instalar el SDK de Facebook en su sitio web"
+      ],
+      "correct": 1,
+      "explanation": "El Píxel solo ve lo que pasa en el navegador, así que 70% del resultado queda invisible. La API de conversiones (Conversions API) manda eventos desde el servidor o el CRM, incluidos los de teléfono y mostrador. El SDK es para apps, no para sitios web.<br/><em>Sección: Objetivos de negocio · 22% del examen.</em>",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una aseguradora quiere volver a hablarles a quienes abrieron su formulario instantáneo en Instagram pero no lo enviaron. ¿Qué público creas?",
+      "options": [
+        "Público similar de los clientes actuales",
+        "Segmentación detallada por intereses",
+        "Público personalizado del sitio web",
+        "Público personalizado de interacción"
+      ],
+      "correct": 3,
+      "explanation": "Abrir un formulario instantáneo ocurre dentro de las tecnologías de Meta, así que se captura con un público de interacción (engagement custom audience). El del sitio web depende del Píxel y de visitas a la página.<br/><em>Sección: Planear la campaña · 38% del examen.</em>",
+      "difficulty": "medium"
+    }
+  ]
+}

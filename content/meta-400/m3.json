@@ -129,7 +129,7 @@
         {
           "type": "warn",
           "label": "TRAMPA",
-          "body": "El presupuesto diario no garantiza el gasto exacto cada día: Meta puede gastar hasta ~25% más en días de alta oportunidad y compensar en días bajos. El promedio se respeta a lo largo del periodo."
+          "body": "El presupuesto diario no garantiza el gasto exacto cada día: Meta puede gastar hasta ~75% más en días de alta oportunidad y compensar en días bajos. El promedio se respeta a lo largo del periodo. (Guía oficial, febrero 2026; en material anterior verás 25%.)"
         },
         {
           "type": "mcq",
@@ -224,7 +224,7 @@
             "100"
           ],
           "correct": 0,
-          "explanation": "El presupuesto diario no garantiza gasto exacto cada día: variación de hasta ~25% día a día, respetando el promedio del periodo."
+          "explanation": "El presupuesto diario no garantiza gasto exacto cada día: variación de hasta ~75% día a día, respetando el promedio del periodo."
         }
       ]
     },
@@ -289,7 +289,7 @@
         { "q": "Presupuesto total (lifetime budget)", "a": "Monto total del periodo; necesario para ad scheduling y Reserva." },
         { "q": "Advantage+ presupuesto de campaña (CBO)", "a": "Presupuesto a nivel campaña; Meta lo reparte entre conjuntos de anuncios según oportunidad." },
         { "q": "Ad set budget (ABO)", "a": "Presupuesto fijo por conjunto de anuncios; reparto manual (control granular)." },
-        { "q": "¿El presupuesto diario gasta exacto cada día?", "a": "No; puede variar (~25%) día a día, respetando el promedio del periodo." },
+        { "q": "¿El presupuesto diario gasta exacto cada día?", "a": "No; puede variar (~75%) día a día, respetando el promedio del periodo." },
         { "q": "¿Qué presupuesto exige el ad scheduling?", "a": "Presupuesto total." }
       ]
     },
@@ -526,7 +526,7 @@
         {
           "type": "concept",
           "h": "En Reserva el precio está pactado",
-          "body": "El tipo de compra <strong>Reserva</strong> (Reservation) es lo opuesto a Subasta (Auction): aquí el precio se conoce y se aparta por adelantado, igual que cuando reservas un salón de eventos a precio cerrado meses antes de la fiesta. El costo se expresa en <strong>CPM</strong> (Cost Per Mille, costo por cada mil impresiones; \"mille\" es mil en latín) y en Reserva ese CPM es <strong>fijo</strong>: ya está cotizado antes de lanzar. Por eso aquí no estimas, <em>calculas</em> el presupuesto con precisión. Como el precio no se mueve, el plan completo es predecible desde el día cero, lo cual es justo lo que necesitas cuando un cliente firma un monto cerrado y exige garantías de entrega."
+          "body": "El tipo de compra <strong>Reserva</strong> (Reservation) es lo opuesto a Subasta (Auction): aquí el precio se conoce y se aparta por adelantado, igual que cuando reservas un salón de eventos a precio cerrado meses antes de la fiesta. El costo se expresa en <strong>CPM</strong> (Cost Per Mille, costo por cada mil impresiones; \"mille\" es mil en latín) y en Reserva ese CPM es <strong>fijo</strong>: ya está cotizado antes de lanzar. Por eso aquí no estimas, <em>calculas</em> el presupuesto con precisión. Como el precio no se mueve, el plan completo es predecible desde el día cero, lo cual es justo lo que necesitas cuando un cliente firma un monto cerrado y exige una entrega predecible."
         },
         {
           "type": "concept",
@@ -541,7 +541,7 @@
         {
           "type": "concept",
           "h": "Ejemplo: planear un lanzamiento con Reserva",
-          "body": "Una <strong>marca de tenis deportivos, RunPro</strong>, lanza un modelo nuevo y la dirección aprobó un presupuesto cerrado pidiendo alcance garantizado: quiere llegar a 400,000 personas con una frequency de 3, y la agencia le cotizó un CPM fijo de $5 USD. El cálculo: impresiones = 400,000 × 3 = 1,200,000; presupuesto = 1,200,000 × $5 ÷ 1000 = $6,000 USD. Como el CPM es fijo, ese número es exacto y garantizado, no una estimación que pueda brincar como pasaría en Subasta."
+          "body": "Una <strong>marca de tenis deportivos, RunPro</strong>, lanza un modelo nuevo y la dirección aprobó un presupuesto cerrado pidiendo un alcance predecible: quiere llegar a 400,000 personas con una frequency de 3, y la agencia le cotizó un CPM fijo de $5 USD. El cálculo: impresiones = 400,000 × 3 = 1,200,000; presupuesto = 1,200,000 × $5 ÷ 1000 = $6,000 USD. Como el CPM es fijo, ese presupuesto no brinca como pasaría en Subasta. El alcance sí es una estimación: la guía oficial aclara que no está 100% garantizado, y solo pagas lo entregado."
         },
         {
           "type": "concept",
@@ -561,7 +561,7 @@
         {
           "type": "tip",
           "label": "VENTAJA DE PLANEACIÓN",
-          "body": "Reserva permite cotizar el plan completo antes de gastar: ideal cuando el cliente firma un presupuesto cerrado y exige garantías de entrega (lanzamientos, campañas de marca con fecha)."
+          "body": "Reserva permite cotizar el plan completo antes de gastar: ideal cuando el cliente firma un presupuesto cerrado y exige una entrega predecible (lanzamientos, campañas de marca con fecha)."
         },
         {
           "type": "warn",
@@ -663,11 +663,11 @@
           "type": "scenario",
           "label": "CASO A RESOLVER",
           "h": "Lanzamiento de marca de una embotelladora regional",
-          "body": "Una embotelladora del norte de México lanza una bebida nueva. Dirección aprobó un <strong>presupuesto cerrado</strong> y exige <strong>alcance garantizado</strong>: 800,000 personas con frequency 3. La agencia cotiza un <strong>CPM fijo de $5 USD</strong> para el periodo de la campaña."
+          "body": "Una embotelladora del norte de México lanza una bebida nueva. Dirección aprobó un <strong>presupuesto cerrado</strong> y exige <strong>alcance predecible</strong>: 800,000 personas con frequency 3. La agencia cotiza un <strong>CPM fijo de $5 USD</strong> para el periodo de la campaña."
         },
         {
           "type": "mcq",
-          "q": "¿Qué tipo de compra encaja con presupuesto cerrado + alcance garantizado + CPM fijo?",
+          "q": "¿Qué tipo de compra encaja con presupuesto cerrado + alcance predecible + CPM fijo?",
           "options": [
             "Subasta (Auction) con Volumen más alto (Highest Volume)",
             "Reserva (Reservation)",
@@ -675,7 +675,7 @@
             "Subasta con Objetivo de costo por resultado (Cost per Result Goal)"
           ],
           "correct": 1,
-          "explanation": "Alcance garantizado + presupuesto cerrado + CPM fijo = Reserva. La Subasta no garantiza entrega y su costo es variable.",
+          "explanation": "Alcance predecible + presupuesto cerrado + CPM fijo = Reserva. La Subasta no garantiza entrega y su costo es variable.",
           "difficulty": "medium"
         },
         {
@@ -729,7 +729,7 @@
           "type": "scenario",
           "label": "CASO INTEGRADOR",
           "h": "Retailer mexicano · lanzamiento de marca",
-          "body": "Cliente de retail quiere un lanzamiento de marca con <strong>alcance garantizado</strong> de 1M de personas y frequency controlada, presupuesto cerrado aprobado por dirección. Después quiere una segunda etapa de ventas con CPA tope."
+          "body": "Cliente de retail quiere un lanzamiento de marca con <strong>alcance predecible</strong> de 1M de personas y frequency controlada, presupuesto cerrado aprobado por dirección. Después quiere una segunda etapa de ventas con CPA tope."
         },
         {
           "type": "mcq",
@@ -741,7 +741,7 @@
             "Reserva pero con objetivo de la campaña Ventas (Sales)"
           ],
           "correct": 1,
-          "explanation": "Alcance garantizado + presupuesto cerrado + control de frequency = Reserva, con presupuesto derivado de reach × frequency × CPM. La Subasta no garantiza entrega; Reserva no soporta Ventas.",
+          "explanation": "Alcance predecible + presupuesto cerrado + control de frequency = Reserva, con presupuesto derivado de reach × frequency × CPM. La Subasta no garantiza entrega; Reserva no soporta Ventas.",
           "difficulty": "medium"
         },
         {
@@ -800,7 +800,7 @@
         ["Presupuesto en Reserva (Reservation)", "Impresiones planeadas × CPM ÷ 1000"],
         ["Impresiones", "Reach × frequency"],
         ["Fase de aprendizaje (learning phase)", "~50 eventos de optimización en ~7 días por conjunto de anuncios"],
-        ["Variación de presupuesto diario", "Hasta ~25% día a día, respetando el promedio"],
+        ["Variación de presupuesto diario", "Hasta ~75% día a día, respetando el promedio"],
         ["Costo en Subasta", "Variable; se estima, no se garantiza"],
         ["Costo en Reserva", "CPM fijo, conocido por adelantado"]
       ]
@@ -905,9 +905,9 @@
         {
           "type": "mcq",
           "q": "¿El presupuesto diario gasta exacto cada día?",
-          "options": ["Sí, siempre", "No, varía ~25% respetando el promedio", "Solo en Reserva", "Solo con CBO"],
+          "options": ["Sí, siempre", "No, varía ~75% respetando el promedio", "Solo en Reserva", "Solo con CBO"],
           "correct": 1,
-          "explanation": "Variación de hasta ~25% día a día."
+          "explanation": "Variación de hasta ~75% día a día."
         },
         {
           "type": "mcq",
@@ -1020,7 +1020,7 @@
         },
         {
           "q": "¿El presupuesto diario gasta exacto cada día?",
-          "options": ["Sí", "No, ~25% de variación"],
+          "options": ["Sí", "No, ~75% de variación"],
           "correct": 1,
           "explanation": "Respeta el promedio del periodo, no el día exacto."
         },
@@ -1080,7 +1080,7 @@
             "ad scheduling",
             "Reserva"
           ],
-          "model": "El <strong>daily budget</strong> (presupuesto diario) es la cantidad promedio que le dices a Meta que gaste por día; lo eliges en campañas continuas sin fecha de fin clara, lo que en marketing se llama <strong>always-on</strong> (siempre encendida). El <strong>lifetime budget</strong> (presupuesto total) es un monto único para todo el periodo: le dices a Meta cuánto hay del principio al fin y el sistema reparte ese dinero a lo largo de las fechas, gastando más en los días de mejor oportunidad. El presupuesto total es obligatorio en dos casos concretos: para el <strong>ad scheduling</strong> o <strong>dayparting</strong> (programar la entrega solo en ciertos días y horarios) y para las campañas de Reserva. Hay un detalle que el examen aprovecha: el presupuesto diario es un promedio, no una cifra clavada, y Meta puede gastar hasta alrededor de 25% más en un día de alta oportunidad y compensarlo en los días bajos. Imagina una clínica veterinaria que quiere estar siempre presente con 200 pesos al día: ese es presupuesto diario. En cambio, una campaña de vacunación del 1 al 15 con monto ya aprobado y solo de lunes a viernes por la mañana necesita presupuesto total.",
+          "model": "El <strong>daily budget</strong> (presupuesto diario) es la cantidad promedio que le dices a Meta que gaste por día; lo eliges en campañas continuas sin fecha de fin clara, lo que en marketing se llama <strong>always-on</strong> (siempre encendida). El <strong>lifetime budget</strong> (presupuesto total) es un monto único para todo el periodo: le dices a Meta cuánto hay del principio al fin y el sistema reparte ese dinero a lo largo de las fechas, gastando más en los días de mejor oportunidad. El presupuesto total es obligatorio en dos casos concretos: para el <strong>ad scheduling</strong> o <strong>dayparting</strong> (programar la entrega solo en ciertos días y horarios) y para las campañas de Reserva. Hay un detalle que el examen aprovecha: el presupuesto diario es un promedio, no una cifra clavada, y Meta puede gastar hasta alrededor de 75% más en un día de alta oportunidad y compensarlo en los días bajos. Imagina una clínica veterinaria que quiere estar siempre presente con 200 pesos al día: ese es presupuesto diario. En cambio, una campaña de vacunación del 1 al 15 con monto ya aprobado y solo de lunes a viernes por la mañana necesita presupuesto total.",
           "explanation": "Cuando el enunciado menciona horarios, fechas cerradas o Reserva, la respuesta es presupuesto total; el distractor es asegurar que el diario sirve igual."
         },
         {
@@ -1121,7 +1121,7 @@
             "impresiones",
             "CPM fijo"
           ],
-          "model": "En Reserva el precio ya está cotizado antes de lanzar, así que no estimas: calculas con precisión. Empiezas con dos insumos: el <strong>reach</strong> (alcance: cuántas personas únicas quieres que vean el anuncio, contando a cada persona una sola vez sin importar cuántas veces lo vea) y la <strong>frequency</strong> (frecuencia: cuántas veces en promedio quieres que cada una lo vea en el periodo). Multiplicándolos obtienes las impresiones, que es lo que realmente se compra: reach por frequency igual a impresiones. Después conviertes esas impresiones a dinero usando el <strong>CPM</strong> (Cost Per Mille: costo por cada mil impresiones), dividiendo entre mil, así que impresiones por CPM entre 1000 igual a presupuesto. Imagina una marca de agua mineral que quiere llegar a 400,000 personas con frecuencia 3 y le cotizaron un CPM fijo de 5 dólares: son 1,200,000 impresiones y 6,000 dólares exactos, no aproximados. La trampa clásica del examen es querer usar aquí la fórmula de Subasta (resultados por costo por resultado): en Reserva no estimas conversiones, partes siempre de impresiones.",
+          "model": "En Reserva el precio ya está cotizado antes de lanzar, así que no estimas: calculas con precisión. Empiezas con dos insumos: el <strong>reach</strong> (alcance: cuántas personas únicas quieres que vean el anuncio, contando a cada persona una sola vez sin importar cuántas veces lo vea) y la <strong>frequency</strong> (frecuencia: cuántas veces en promedio quieres que cada una lo vea en el periodo). Multiplicándolos obtienes las impresiones, que es lo que realmente se compra: reach por frequency igual a impresiones. Después conviertes esas impresiones a dinero usando el <strong>CPM</strong> (Cost Per Mille: costo por cada mil impresiones), dividiendo entre mil, así que impresiones por CPM entre 1000 igual a presupuesto. Imagina una marca de agua mineral que quiere llegar a 400,000 personas con frecuencia 3 y le cotizaron un CPM fijo de 5 dólares: son 1,200,000 impresiones y 6,000 dólares de presupuesto. La trampa clásica del examen es querer usar aquí la fórmula de Subasta (resultados por costo por resultado): en Reserva no estimas conversiones, partes siempre de impresiones.",
           "explanation": "En el examen estos cálculos vienen con números redondos, y equivocarse casi siempre es olvidar dividir entre mil o mezclar las dos fórmulas."
         }
       ]
@@ -1136,7 +1136,7 @@
         { "q": "Presupuesto total (lifetime budget)", "a": "Monto total del periodo; necesario para ad scheduling y Reserva." },
         { "q": "Advantage+ presupuesto de campaña (CBO)", "a": "Presupuesto a nivel campaña; Meta lo reparte entre conjuntos de anuncios según oportunidad." },
         { "q": "Ad set budget (ABO)", "a": "Presupuesto fijo por conjunto de anuncios; reparto manual." },
-        { "q": "¿El presupuesto diario gasta exacto cada día?", "a": "No; puede variar (~25%) día a día, respetando el promedio del periodo." },
+        { "q": "¿El presupuesto diario gasta exacto cada día?", "a": "No; puede variar (~75%) día a día, respetando el promedio del periodo." },
         { "q": "¿Qué presupuesto exige el ad scheduling?", "a": "Presupuesto total." },
         { "q": "Estimar presupuesto en Subasta (Auction)", "a": "Resultados objetivo × costo por resultado esperado." },
         { "q": "¿De dónde sale el costo por resultado esperado?", "a": "Del histórico de la cuenta o de un benchmark de industria." },
@@ -1153,7 +1153,7 @@
         { "q": "Ventas con CPA tope", "a": "Subasta (Ventas), presupuesto = ventas objetivo × CPA esperado, puja Objetivo de costo por resultado." },
         { "q": "¿Cuándo CBO sobre ABO?", "a": "Varios conjuntos de anuncios y quieres eficiencia sin micromanagear el reparto." },
         { "q": "¿La estimación de Subasta es garantía?", "a": "No; es un punto de partida, el costo real fluctúa con la subasta." },
-        { "q": "Variación de presupuesto diario", "a": "Hasta ~25% día a día, respetando el promedio del periodo." }
+        { "q": "Variación de presupuesto diario", "a": "Hasta ~75% día a día, respetando el promedio del periodo." }
       ]
     }
   ]

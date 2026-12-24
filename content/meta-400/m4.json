@@ -104,21 +104,21 @@
         {
           "type": "concept",
           "h": "La audiencia original sigue ahí",
-          "body": "La <strong>audiencia original</strong> (la segmentación manual de toda la vida) no desapareció: define el público con control estricto y el sistema respeta ese límite al pie de la letra. La usas cuando no te puedes dar el lujo de que el algoritmo expanda por su cuenta: sectores con <strong>restricciones legales</strong> (por ejemplo, productos financieros o de salud que solo pueden anunciarse a ciertos perfiles por ley), restricciones de marca, o públicos muy acotados que no deben crecer. La diferencia clave para el examen: en la original, lo que defines es un muro que no se cruza; en Advantage+, es una sugerencia que el sistema puede rebasar. Por ejemplo, una aseguradora llamada Norteña Seguros, que por regulación no puede mostrar cierto producto a menores de edad, necesita audiencia original para garantizar ese límite, no Advantage+."
+          "body": "La <strong>audiencia original</strong> (la segmentación manual de toda la vida) no desapareció: define el público con control estricto y el sistema respeta ese límite al pie de la letra. La usas cuando no te puedes dar el lujo de que el algoritmo expanda por su cuenta: restricciones de marca, pruebas controladas o públicos muy acotados por interés o perfil que no deben crecer. La diferencia clave para el examen: en la original, todo lo que defines es un muro; en Advantage+ hay dos cajones. Las <strong>sugerencias</strong> (intereses, sexo, públicos similares) se pueden rebasar. Los <strong>controles de público</strong> (audience controls) son límites estrictos: edad mínima, lugar, idioma y exclusión de públicos personalizados. Por ejemplo, una aseguradora llamada Norteña Seguros, que por regulación no puede mostrar cierto producto a menores de edad, puede usar Advantage+ si fija la edad mínima en los controles. Si además debe quedarse solo en un perfil muy específico, usa la audiencia original."
         },
         {
           "type": "concept",
           "h": "Dónde se elige esto en Ads Manager",
-          "body": "Esta decisión se configura al armar el conjunto de anuncios. En <strong>Administrador de anuncios</strong> (Ads Manager), entra a tu campaña, abre el <strong>Conjunto de anuncios</strong> (ad set) y baja a la sección <em>Audience</em> (Audiencia). Ahí Meta te muestra primero el Advantage+ público como opción por defecto; verás un campo de <em>Audience suggestions</em> (sugerencias de audiencia) para agregar tus señales. Si necesitas el control estricto, eliges la opción de cambiar a audiencia original (suele aparecer como <em>Switch to original audience options</em>) y ahí defines edad, ubicación, intereses y exclusiones como límites duros."
+          "body": "Esta decisión se configura al armar el conjunto de anuncios. En <strong>Administrador de anuncios</strong> (Ads Manager), entra a tu campaña, abre el <strong>Conjunto de anuncios</strong> (ad set) y baja a la sección <em>Audience</em> (Audiencia). Ahí Meta te muestra primero el Advantage+ público como opción por defecto; verás un campo de <em>Audience suggestions</em> (sugerencias de audiencia) para agregar tus señales, y aparte los <em>Audience controls</em> (controles de público) para los límites que no se rebasan: edad mínima, lugar, idioma y exclusiones. Si necesitas que todo el público sea estricto, eliges la opción de cambiar a audiencia original (suele aparecer como <em>Switch to original audience options</em>) y ahí defines edad, ubicación, intereses y exclusiones como límites duros."
         },
         {
           "type": "kvtable",
           "h": "Advantage+ Audience vs audiencia original",
           "rows": [
-            ["Advantage+ Audience", "Señales como sugerencia; Meta expande para encontrar conversiones"],
+            ["Advantage+ Audience", "Señales como sugerencia que se puede rebasar; controles (edad mínima, lugar, idioma, exclusiones) como límite estricto"],
             ["Audiencia original", "Targeting definido por el planner; control estricto"],
             ["Cuándo Advantage+", "Maximizar resultados, prospección, señal de conversión disponible"],
-            ["Cuándo original", "Restricciones legales/marca, públicos muy acotados"]
+            ["Cuándo original", "Público que debe quedarse en un perfil o interés exacto; pruebas controladas"]
           ]
         },
         {
@@ -129,11 +129,11 @@
         {
           "type": "warn",
           "label": "TRAMPA",
-          "body": "Creer que en Advantage+ Audience las señales son un <strong>límite duro</strong>. No lo son: priorizan, pero el sistema puede expandir. Si necesitas un límite real, usa audiencia original."
+          "body": "Creer que en Advantage+ Audience las señales son un <strong>límite duro</strong>. No lo son: priorizan, pero el sistema puede expandir. Lo que sí es límite duro son los <strong>controles de público</strong>: edad mínima, lugar, idioma y exclusiones."
         },
         {
           "type": "mcq",
-          "q": "Un anunciante de un sector regulado debe NO mostrar anuncios fuera de un público estrictamente definido por ley. ¿Qué eliges?",
+          "q": "Un anunciante debe quedarse exactamente en un perfil de intereses aprobado por su cliente, sin que el sistema lo amplíe. ¿Qué eliges?",
           "options": [
             "Advantage+ Audience, que es el default",
             "Audiencia original con targeting definido",
@@ -141,7 +141,7 @@
             "Detailed targeting expansion activado"
           ],
           "correct": 1,
-          "explanation": "Cuando hay un límite legal duro, necesitas control estricto: audiencia original con targeting definido. Advantage+ Audience trata las señales como sugerencias y puede expandir fuera del público.",
+          "explanation": "Los intereses en Advantage+ Audience son sugerencias y el sistema puede salirse de ellos. Si el perfil no puede crecer, va la audiencia original. Si el límite fuera solo de edad mínima, lugar o idioma, bastarían los controles de público de Advantage+.",
           "difficulty": "medium"
         },
         {
@@ -154,7 +154,7 @@
             "Lookalike 10% sin seed"
           ],
           "correct": 1,
-          "explanation": "Con señal y sin límites legales, Advantage+ Audience es el punto de partida recomendado por Meta.",
+          "explanation": "Con señal de conversión, Advantage+ Audience es el punto de partida recomendado por Meta.",
           "difficulty": "easy"
         }
       ]
@@ -175,11 +175,11 @@
             "detailed targeting"
           ],
           "correct": 0,
-          "explanation": "Advantage+ Audience: das señales y el sistema busca a quien convierte, sin límites duros."
+          "explanation": "Advantage+ Audience: das señales y el sistema busca a quien convierte. Los límites estrictos van en los controles de público."
         },
         {
           "type": "fill",
-          "q": "Cuando hay restricciones legales o de marca y necesitas control estricto, usas la audiencia ___.",
+          "q": "Cuando el público debe quedarse en un interés o perfil exacto, usas la audiencia ___.",
           "options": [
             "original",
             "Advantage+",
@@ -205,20 +205,20 @@
           "type": "mcq",
           "q": "¿Cuándo conviene Advantage+ Audience?",
           "options": [
-            "Cuando hay un límite legal duro de público",
+            "Cuando no se puede salir de un interés exacto",
             "Para maximizar resultados y prospectar con señal de conversión disponible",
             "Solo en campañas de Awareness",
             "Cuando el público debe ser muy acotado por marca"
           ],
           "correct": 1,
-          "explanation": "Advantage+ Audience sirve para maximizar resultados y prospección cuando hay señal de conversión; los límites legales/marca piden audiencia original."
+          "explanation": "Advantage+ Audience sirve para maximizar resultados y prospección cuando hay señal de conversión; si el perfil no puede crecer, va la audiencia original."
         },
         {
           "type": "fill",
-          "q": "Si necesitas un límite real de público (no una sugerencia), usas audiencia ___.",
+          "q": "Para que un interés sea límite y no sugerencia, usas audiencia ___.",
           "options": ["original", "Advantage+", "lookalike", "broad"],
           "correct": 0,
-          "explanation": "Solo la audiencia original impone un límite duro de targeting."
+          "explanation": "En Advantage+ los intereses son sugerencias. Ahí solo son límite los controles: edad mínima, lugar, idioma y exclusiones."
         }
       ]
     },
@@ -232,7 +232,7 @@
           "type": "scenario",
           "label": "CASO A RESOLVER",
           "h": "Despacho contable B2B en Monterrey",
-          "body": "Un despacho contable que vende servicios a PyMEs quiere generar más prospectos. Tiene Pixel con eventos de Lead y nada de restricciones legales sobre a quién mostrar anuncios. El socio te pregunta con qué tipo de audiencia arrancar."
+          "body": "Un despacho contable que vende servicios a PyMEs quiere generar más prospectos. Tiene Pixel con eventos de Lead y ningún perfil que deba quedarse exacto. El socio te pregunta con qué tipo de audiencia arrancar."
         },
         {
           "type": "mcq",
@@ -244,7 +244,7 @@
             "Lookalike 10% sin seed"
           ],
           "correct": 1,
-          "explanation": "Sin restricciones legales y con señal de conversión (Lead), Advantage+ Audience es el default recomendado: las señales priorizan y el sistema busca a quien convierte."
+          "explanation": "Con señal de conversión (Lead) y sin un perfil que deba quedarse exacto, Advantage+ Audience es el default recomendado: las señales priorizan y el sistema busca a quien convierte."
         },
         {
           "type": "mcq",
@@ -260,7 +260,7 @@
         },
         {
           "type": "mcq",
-          "q": "Si más adelante el despacho atiende un sector regulado que prohíbe impactar fuera de cierto público, ¿qué harías?",
+          "q": "Si más adelante un cliente exige quedarse solo en un perfil de intereses exacto, ¿qué harías?",
           "options": [
             "Seguir con Advantage+ Audience igual",
             "Cambiar a audiencia original con targeting definido para control estricto",
@@ -268,7 +268,7 @@
             "Quitar el Pixel"
           ],
           "correct": 1,
-          "explanation": "Un límite legal duro exige control estricto: audiencia original con targeting definido, porque Advantage+ Audience puede expandir fuera del público."
+          "explanation": "Un perfil que no puede crecer exige audiencia original, porque Advantage+ Audience trata los intereses como sugerencia. Para edad mínima, lugar o idioma bastan sus controles de público."
         }
       ]
     },
@@ -278,11 +278,11 @@
       "section": "b1",
       "type": "flashcards",
       "cards": [
-        { "q": "Advantage+ Audience", "a": "Default recomendado: das señales como sugerencia y Meta busca a quien convierte, sin límites duros." },
-        { "q": "¿Cuándo audiencia original (manual)?", "a": "Cuando hay restricciones legales/marca o se necesita control estricto del público." },
+        { "q": "Advantage+ Audience", "a": "Default recomendado: das señales como sugerencia y Meta busca a quien convierte. Los límites estrictos van en los controles de público." },
+        { "q": "¿Cuándo audiencia original (manual)?", "a": "Cuando el público debe quedarse en un perfil exacto o en una prueba controlada." },
         { "q": "En Advantage+ Audience, ¿las custom audiences son límite?", "a": "No; funcionan como sugerencias que priorizan, no como límite rígido." },
         { "q": "¿Cuándo conviene Advantage+ Audience?", "a": "Para maximizar resultados, prospección y cuando hay señal de conversión disponible." },
-        { "q": "¿Qué impone un límite real de público?", "a": "Solo la audiencia original (manual)." }
+        { "q": "¿Qué impone un límite real de público?", "a": "La audiencia original y, en Advantage+, los controles: edad mínima, lugar, idioma y exclusiones." }
       ]
     },
     {
@@ -972,10 +972,10 @@
         },
         {
           "type": "fill",
-          "q": "Con restricciones legales duras se usa la audiencia ___.",
+          "q": "Si el público no puede salir de un perfil de intereses exacto, se usa la audiencia ___.",
           "options": ["original", "Advantage+", "lookalike", "broad"],
           "correct": 0,
-          "explanation": "Solo la audiencia original impone un límite real."
+          "explanation": "En Advantage+ los intereses son sugerencias; solo sus controles de público son límite estricto."
         },
         {
           "type": "fill",
@@ -1022,7 +1022,7 @@
       "cards": [
         {
           "type": "mcq",
-          "q": "Sin restricciones legales y con señal de conversión, ¿con qué audiencia arrancas?",
+          "q": "Con señal de conversión y sin un perfil que deba quedarse exacto, ¿con qué audiencia arrancas?",
           "options": [
             "Audiencia original muy cerrada",
             "Advantage+ Audience dándole señales como sugerencia",
@@ -1030,26 +1030,26 @@
             "Solo remarketing"
           ],
           "correct": 1,
-          "explanation": "Advantage+ Audience es el default recomendado cuando hay señal y no hay límites legales."
+          "explanation": "Advantage+ Audience es el default recomendado cuando hay señal de conversión."
         },
         {
           "type": "mcq",
           "q": "¿Cuándo audiencia original?",
           "options": [
             "Siempre",
-            "Con restricciones legales/marca o control estricto",
+            "Con un perfil exacto que no puede crecer",
             "Nunca",
             "Solo en Awareness"
           ],
           "correct": 1,
-          "explanation": "Cuando se necesita un límite duro de público."
+          "explanation": "Para edad mínima, lugar o idioma bastan los controles de público de Advantage+."
         },
         {
           "type": "mcq",
           "q": "En Advantage+ Audience las señales que agregas son:",
           "options": ["Límites rígidos", "Sugerencias que priorizan", "Ignoradas", "Solo para reporting"],
           "correct": 1,
-          "explanation": "Priorizan; el sistema puede expandir."
+          "explanation": "Priorizan; el sistema puede expandir. Los límites duros van en los controles de público."
         },
         {
           "type": "mcq",
@@ -1157,13 +1157,13 @@
           "q": "¿Advantage+ Audience es el default recomendado?",
           "options": ["Sí", "No"],
           "correct": 0,
-          "explanation": "Sí, cuando hay señal y sin límites legales."
+          "explanation": "Sí, cuando hay señal de conversión."
         },
         {
           "q": "¿Las señales en Advantage+ Audience son un límite duro?",
           "options": ["Sí", "No, son sugerencias"],
           "correct": 1,
-          "explanation": "Priorizan; el sistema puede expandir."
+          "explanation": "Priorizan; el sistema puede expandir. Los límites duros van en los controles de público."
         },
         {
           "q": "¿Sobre-segmentar mejora la optimización?",
@@ -1227,8 +1227,8 @@
             "límite duro",
             "expandir"
           ],
-          "model": "Durante años planear significaba decirle a Meta exactamente a quién mostrar el anuncio, y el sistema se quedaba dentro de ese muro. Hoy el punto de partida recomendado es el <strong>Advantage+ Audience</strong> (público Advantage+), donde tú aportas señales (públicos personalizados o intereses) y el sistema las toma como sugerencia para arrancar la búsqueda, con permiso de expandir más allá si encuentra conversiones afuera. La audiencia original no desapareció: ahí lo que defines es un límite duro que el sistema respeta al pie de la letra. La diferencia que el examen persigue es exactamente esa: en Advantage+ las señales priorizan pero no encierran, y en la original sí encierran. Por eso la audiencia original sigue siendo la respuesta correcta cuando hay restricciones legales o de marca, por ejemplo un laboratorio farmacéutico que por regulación solo puede anunciar cierto producto a un perfil específico y no puede permitir que el sistema se salga de ahí. Si no existe esa restricción y el negocio tiene buena señal de conversión, Advantage+ es el default.",
-          "explanation": "Cuando el enunciado dice que por ley o por marca el anuncio NO puede salirse de un público definido, la respuesta es audiencia original, aunque Advantage+ sea el default recomendado."
+          "model": "Durante años planear significaba decirle a Meta exactamente a quién mostrar el anuncio, y el sistema se quedaba dentro de ese muro. Hoy el punto de partida recomendado es el <strong>Advantage+ Audience</strong> (público Advantage+), donde tú aportas señales (públicos personalizados o intereses) y el sistema las toma como sugerencia para arrancar la búsqueda, con permiso de expandir más allá si encuentra conversiones afuera. La audiencia original no desapareció: ahí lo que defines es un límite duro que el sistema respeta al pie de la letra. La diferencia que el examen persigue es exactamente esa: en Advantage+ las señales priorizan pero no encierran, y en la original sí encierran. Ojo: Advantage+ también tiene controles de público, que sí son estrictos: edad mínima, lugar, idioma y exclusiones. Por eso una marca de tequila puede usarlo con la edad legal en los controles. La audiencia original se queda para cuando todo el perfil debe ser exacto, por ejemplo una prueba que solo puede mostrarse a personas con un interés definido. Si no existe esa restricción y el negocio tiene buena señal de conversión, Advantage+ es el default.",
+          "explanation": "Fíjate qué tipo de límite trae el caso. Edad mínima, lugar, idioma o exclusiones: controles de público en Advantage+. Un perfil o interés exacto que no puede crecer: audiencia original."
         },
         {
           "type": "recall",
@@ -1280,8 +1280,8 @@
       "section": "bz",
       "type": "flashcards",
       "cards": [
-        { "q": "Advantage+ Audience", "a": "Default recomendado: das señales como sugerencia y Meta busca a quien convierte, sin límites duros." },
-        { "q": "¿Cuándo audiencia original (manual)?", "a": "Cuando hay restricciones legales/marca o se necesita control estricto del público." },
+        { "q": "Advantage+ Audience", "a": "Default recomendado: das señales como sugerencia y Meta busca a quien convierte. Los límites estrictos van en los controles de público." },
+        { "q": "¿Cuándo audiencia original (manual)?", "a": "Cuando el público debe quedarse en un perfil exacto o en una prueba controlada." },
         { "q": "En Advantage+ Audience, ¿las custom audiences son límite?", "a": "No; funcionan como sugerencias que priorizan, no como límite rígido." },
         { "q": "¿Cuándo conviene Advantage+ Audience?", "a": "Para maximizar resultados, prospección y cuando hay señal de conversión disponible." },
         { "q": "Detailed targeting", "a": "Acota por intereses, comportamientos y demográficos; útil para audiencias frías sin señal propia." },

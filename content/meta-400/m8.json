@@ -1,0 +1,956 @@
+{
+  "id": "m8",
+  "title": "Módulo 8 — Refuerzo: lo que más pesa y faltaba",
+  "sections": {
+    "b1": {
+      "ico": "🎯",
+      "title": "Bloque 1",
+      "sub": "Brief, pronóstico y señal · 22% del examen"
+    },
+    "b2": {
+      "ico": "🧭",
+      "title": "Bloque 2",
+      "sub": "Límites, traslapes y entrega"
+    },
+    "b3": {
+      "ico": "📏",
+      "title": "Bloque 3",
+      "sub": "Elegir la medición · 24% del examen"
+    },
+    "b4": {
+      "ico": "🛡️",
+      "title": "Bloque 4",
+      "sub": "Privacidad, marca y políticas · 16% del examen"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre",
+      "sub": "Emparejar y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "Explica · Leer un brief y justificar el plan",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "El examen empieza en el brief",
+          "body": "El <strong>brief</strong> (el resumen de lo que pide el cliente) casi nunca dice las cosas en orden. Mezcla lo que el cliente quiere, lo que cree que necesita y lo que le preocupa. Tu trabajo como media planner es separar esas tres capas antes de abrir el Administrador de anuncios. La primera sección del examen, «Evaluar los objetivos comerciales», vale 22% y empieza justo por ahí: leer un brief, armar un plan y poder defenderlo. Imagina una cadena de lavanderías que te escribe «queremos hacernos virales». Lo que en realidad le duele es que las máquinas están vacías entre semana."
+        },
+        {
+          "type": "concept",
+          "h": "Las cinco piezas que debes encontrar",
+          "body": "Cuando leas un caso, busca cinco datos. <strong>1. Business goal</strong> (objetivo de negocio): qué número del negocio debe moverse. <strong>2. Métrica de éxito</strong>: cómo se sabrá que funcionó. <strong>3. Público</strong>: a quién y dónde. <strong>4. Límites</strong>: presupuesto, fechas, reglas legales o de marca. <strong>5. Señal</strong>: qué datos tiene el cliente para medir y optimizar. Si falta la primera, no hay plan que recomendar, así que es lo primero que se pregunta. Muchas preguntas del examen se resuelven con solo notar cuál de las cinco decide el caso."
+        },
+        {
+          "type": "concept",
+          "h": "Justificar es unir cada decisión con el brief",
+          "body": "Una recomendación sin razón suena a gusto personal. Para justificar, une cada decisión con una pieza del brief usando la frase «elijo esto <strong>porque</strong> el brief dice esto». En la lavandería: elijo el objetivo de Interacción con mensajes porque quiere que la gente pregunte por el servicio a domicilio; elijo un radio de pocos kilómetros porque nadie cruza la ciudad para lavar; mido el costo por conversación y los pedidos entre semana porque ese es el hueco del negocio. Si no puedes completar el «porque», esa decisión sobra o le falta un dato."
+        },
+        {
+          "type": "kvtable",
+          "h": "Del brief a la decisión",
+          "rows": [
+            [
+              "«Queremos ser virales»",
+              "Pregunta qué número del negocio debe subir"
+            ],
+            [
+              "Fecha y presupuesto cerrados",
+              "Considera presupuesto total o Reserva"
+            ],
+            [
+              "«No puede salir junto a política»",
+              "Controles de seguridad de la marca"
+            ],
+            [
+              "Ventas por teléfono o en tienda",
+              "API de conversiones con eventos offline"
+            ],
+            [
+              "«El año pasado nos fue mal»",
+              "Pide el reporte antes de proponer"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA",
+          "body": "El caso trae un dato llamativo que no decide nada (likes, seguidores, el gusto del dueño) y otro discreto que sí (un límite legal, un presupuesto cerrado). Lee el caso dos veces y subraya el límite."
+        },
+        {
+          "type": "mcq",
+          "q": "Un viñedo escribe: «Queremos más seguidores. Las visitas guiadas de los jueves van casi vacías. Tenemos $25,000 MXN para octubre». ¿Qué decide el plan?",
+          "options": [
+            "Las visitas guiadas vacías de los jueves",
+            "El gusto del dueño por las fotos del viñedo",
+            "El número de anuncios que se pueden producir",
+            "El deseo de tener más seguidores en redes"
+          ],
+          "correct": 0,
+          "explanation": "El hueco del negocio son los jueves vacíos: ese es el business goal. Los seguidores son un medio, no un resultado. El presupuesto de octubre es un límite que acota el plan, pero no define a dónde apuntar.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál de estas frases justifica mejor una recomendación ante el cliente?",
+          "options": [
+            "Elijo Reserva porque es la opción que usan las marcas grandes",
+            "Elijo Reserva porque así lo hicimos con nuestro último cliente",
+            "Elijo Reserva porque es la más nueva dentro de la plataforma",
+            "Elijo Reserva porque necesitas un costo cerrado antes de octubre"
+          ],
+          "correct": 3,
+          "explanation": "Una buena justificación une la decisión con una necesidad del brief: aquí, conocer el costo antes de lanzar. Lo que hacen otros o lo que ya hiciste no prueba que le convenga a este cliente.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Explica · Pronosticar resultados con números",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Pronosticar es bajar por el embudo",
+          "body": "El examen te puede dar un plan o un reporte viejo y pedirte el <strong>rendimiento esperado</strong>. No hace falta adivinar: se baja escalón por escalón. Con el gasto y el CPM (costo por mil impresiones) sacas las impresiones. Con el CTR (porcentaje de clics) sacas los clics. Con la tasa de conversión sacas los resultados. Al final divides el gasto entre los resultados y obtienes el costo por resultado. Es una estimación, no una promesa, porque en Subasta el precio cambia con la competencia."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las fórmulas que debes saber de memoria",
+          "rows": [
+            [
+              "Impresiones",
+              "gasto ÷ CPM × 1,000"
+            ],
+            [
+              "Clics",
+              "impresiones × CTR"
+            ],
+            [
+              "Resultados",
+              "visitas × tasa de conversión"
+            ],
+            [
+              "Costo por resultado",
+              "gasto ÷ resultados"
+            ],
+            [
+              "ROAS",
+              "ingresos ÷ gasto en anuncios"
+            ],
+            [
+              "ROAS de equilibrio",
+              "1 ÷ margen"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Ejemplo: una tienda de bicicletas",
+          "body": "Una tienda de bicicletas en Guadalajara quiere saber qué esperar de $50,000 MXN. Su histórico: CPM de $40 MXN, CTR de 1% y 2% de los visitantes compra. Impresiones: 50,000 ÷ 40 × 1,000 = 1,250,000. Clics: 1% de eso son 12,500. Compras: 2% de los clics son 250. Costo por compra: 50,000 ÷ 250 = <strong>$200 MXN</strong>. Si la tienda gana $900 por bicicleta, el plan se sostiene; si gana $150, hay que cambiar algo antes de gastar un peso."
+        },
+        {
+          "type": "concept",
+          "h": "¿Alcanza el presupuesto para aprender?",
+          "body": "Un pronóstico también revisa si el presupuesto deja salir de la <strong>fase de aprendizaje</strong> (learning phase), el periodo en que el sistema todavía prueba a quién entregar. La referencia es de unos 50 resultados por semana en cada conjunto de anuncios. Multiplica 50 por el costo por resultado y tendrás el mínimo semanal por conjunto. Con un costo de $200 MXN son $10,000 MXN por semana. Si la tienda reparte $12,500 semanales en tres conjuntos, ninguno llega: conviene uno solo."
+        },
+        {
+          "type": "warn",
+          "label": "DATO QUE CAMBIÓ",
+          "body": "El presupuesto diario es un promedio. La guía oficial vigente (febrero de 2026) dice que en un buen día puede gastar <strong>hasta 75% más</strong>. En material anterior verás 25%: para este examen, quédate con 75%."
+        },
+        {
+          "type": "fill",
+          "q": "Con $20,000 MXN de gasto y un CPM de $50 MXN se compran ___ impresiones.",
+          "options": [
+            "40,000",
+            "4,000",
+            "400,000",
+            "1,000,000"
+          ],
+          "correct": 2,
+          "explanation": "20,000 ÷ 50 × 1,000 = 400,000 impresiones."
+        },
+        {
+          "type": "mcq",
+          "q": "Una editorial vende libros con 20% de margen. ¿Qué ROAS necesita para no perder dinero con sus anuncios?",
+          "options": [
+            "0.2",
+            "5.0",
+            "20",
+            "2.0"
+          ],
+          "correct": 1,
+          "explanation": "ROAS de equilibrio = 1 ÷ margen = 1 ÷ 0.20 = 5. Por cada peso de anuncio necesita vender $5 para que la ganancia de $1 lo cubra.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Costo por registro de $80 MXN y presupuesto de $9,000 MXN por semana. ¿Cuántos conjuntos de anuncios pueden salir de la fase de aprendizaje?",
+          "options": [
+            "5",
+            "1",
+            "3",
+            "2"
+          ],
+          "correct": 3,
+          "explanation": "Cada conjunto necesita unos 50 × $80 = $4,000 MXN por semana. 9,000 ÷ 4,000 = 2.25, así que alcanza para 2.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "Explica · ¿Está lista la señal?",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La señal va antes que el plan",
+          "body": "La <strong>señal</strong> son los datos sobre lo que hacen tus clientes: compras, registros, llamadas. Meta la usa para decidir a quién mostrar el anuncio y para reportarte qué pasó. El temario oficial pide «evaluar la preparación de la estrategia de señales como requisito previo», o sea, revisarla antes de planear. Si planeas una campaña de Ventas sin señal de compra, el sistema optimiza a ciegas. Es como contratar a un repartidor sin decirle cuáles entregas salieron bien."
+        },
+        {
+          "type": "concept",
+          "h": "Qué fuente cubre cada lugar",
+          "body": "Hay tres fuentes. El <strong>Píxel de Meta</strong> es un código en el sitio web y depende del navegador, así que pierde datos con bloqueadores y con las restricciones de los celulares. El <strong>SDK de Facebook</strong> mide lo que pasa dentro de una app. La <strong>API de conversiones</strong> (Conversions API) manda los eventos desde el servidor o el CRM del negocio, y cubre web, app, tienda física, teléfono y mensajes. En un sitio web, lo recomendable es usar Píxel y API juntos. Una veterinaria que agenda por teléfono, por ejemplo, necesita la API para que esas citas cuenten."
+        },
+        {
+          "type": "kvtable",
+          "h": "Revisión rápida de señal",
+          "rows": [
+            [
+              "¿Llega el evento que importa?",
+              "Si vendes, debe llegar Compra con su monto"
+            ],
+            [
+              "¿Hay volumen?",
+              "Unos 50 por semana en cada conjunto"
+            ],
+            [
+              "¿Se cuenta una sola vez?",
+              "Mismo nombre e ID de evento en Píxel y API"
+            ],
+            [
+              "¿Se reconoce a la persona?",
+              "Más datos del cliente con hash = mejor coincidencia"
+            ],
+            [
+              "¿El dominio está verificado?",
+              "Necesario para controlar los eventos del sitio"
+            ],
+            [
+              "¿Hay consentimiento?",
+              "Sin permiso, esos datos no se usan"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Si falta señal, hay salida",
+          "body": "No tener señal perfecta no cancela el plan, pero sí lo cambia. Si hay pocas compras, optimiza por un evento anterior y más frecuente, como inicio de pago. Si no hay sitio web, usa formularios instantáneos o mensajes, que ocurren dentro de Meta y no necesitan Píxel. Y si el objetivo es Reconocimiento, no necesitas fuente de datos para optimizar. Una panadería que apenas abre puede arrancar con mensajes mientras instala su Píxel."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA",
+          "body": "«La API de conversiones sirve para saltarse los permisos de la gente». Falso: respeta las mismas decisiones de privacidad. Es más estable que el Píxel, no más permisiva."
+        },
+        {
+          "type": "mcq",
+          "q": "Una funeraria cierra todos sus contratos por teléfono y quiere optimizar a contratos firmados. ¿Qué necesita?",
+          "options": [
+            "Mandar esos contratos con la API de conversiones",
+            "Conectar un catálogo de sus servicios",
+            "Instalar el Píxel en su página de inicio",
+            "Crear un público similar de sus visitantes"
+          ],
+          "correct": 0,
+          "explanation": "El contrato ocurre fuera del sitio web, así que solo la API de conversiones puede llevar ese evento desde el CRM. El Píxel vería visitas, no contratos.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un sitio usa Píxel y API sin deduplicar. ¿Qué riesgo trae para el plan?",
+          "options": [
+            "El rechazo de los anuncios por parte de la revisión",
+            "El bloqueo del tipo de compra por Subasta",
+            "Resultados inflados y un costo por compra falso",
+            "La pérdida de todos los públicos personalizados"
+          ],
+          "correct": 2,
+          "explanation": "Cada compra se cuenta dos veces: parece que vendes el doble a la mitad del costo. Con ese dato falso subirías el presupuesto de algo que no rinde así.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Explica · Sugerencia, control y límite",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Advantage+ también tiene límites duros",
+          "body": "El <strong>público Advantage+</strong> (Advantage+ audience) deja que la IA busque más allá de lo que tú defines. Pero separa dos cosas que el examen mezcla a propósito. Las <strong>sugerencias de público</strong> (edad, sexo, intereses, públicos similares) orientan y se pueden rebasar. Los <strong>controles de público</strong> son límites estrictos que no se rebasan: edad mínima, lugar, idioma y exclusión de públicos personalizados. Una marca de tequila puede usar Advantage+ sin problema si pone la edad legal en los controles y no en las sugerencias."
+        },
+        {
+          "type": "kvtable",
+          "h": "Sugerencia o control",
+          "rows": [
+            [
+              "Edad mínima legal",
+              "Control: no se rebasa"
+            ],
+            [
+              "Ciudad donde hay servicio",
+              "Control: no se rebasa"
+            ],
+            [
+              "Excluir clientes actuales",
+              "Control: no se rebasa"
+            ],
+            [
+              "Interés en ciclismo",
+              "Sugerencia: se puede rebasar"
+            ],
+            [
+              "Público similar de compradores",
+              "Sugerencia: se puede rebasar"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Superposición de públicos",
+          "body": "La <strong>superposición de públicos</strong> (audience overlap) ocurre cuando varios conjuntos de anuncios tuyos apuntan a las mismas personas. La subasta evita que un mismo anunciante sature a alguien, así que algunos conjuntos dejan de gastar. El síntoma típico del examen: «dos conjuntos no gastan su presupuesto y los públicos se parecen». La solución es unirlos en uno con más presupuesto, o excluir de uno a los que ya están en el otro. Un poco de superposición no hace daño; mucha, sí."
+        },
+        {
+          "type": "concept",
+          "h": "Reserva: predecible, no garantizada",
+          "body": "En <strong>Reserva</strong> (Reservation) pagas un CPM fijo y planeas alcance y frecuencia por adelantado. Pero la guía oficial aclara que el alcance <strong>no está 100% garantizado</strong>: es una estimación, y solo pagas por lo entregado. También trae requisitos: público de al menos 200,000 personas, solo Reconocimiento e Interacción, y no permite excluir públicos personalizados. Para controlar la repetición hay dos opciones: la frecuencia objetivo busca un promedio por semana, y el límite de frecuencia pone un máximo por periodo."
+        },
+        {
+          "type": "warn",
+          "label": "PALABRA CLAVE",
+          "body": "Si el caso dice «costo cerrado», «predecible» o «en cierto orden», piensa en Reserva. Si dice «excluir a mis clientes» o el público es de menos de 200,000, Reserva queda descartada."
+        },
+        {
+          "type": "fill",
+          "q": "La edad mínima legal en el público Advantage+ se fija en los ___ de público.",
+          "options": [
+            "intereses",
+            "controles",
+            "reportes",
+            "sugerencias"
+          ],
+          "correct": 1,
+          "explanation": "Los controles son límites estrictos; las sugerencias se pueden rebasar."
+        },
+        {
+          "type": "mcq",
+          "q": "Una marca de vino compra por Reserva y pide que nadie vea el anuncio más de 3 veces en 7 días. ¿Qué configuras?",
+          "options": [
+            "Frecuencia objetivo de 3 por semana",
+            "Límite de puja de 3 pesos por día",
+            "Límite de frecuencia de 3 en 7 días",
+            "Presupuesto diario dividido entre 3"
+          ],
+          "correct": 2,
+          "explanation": "«No más de» es un máximo: límite de frecuencia. La frecuencia objetivo busca un promedio, así que algunas personas podrían verlo más veces.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "Dos conjuntos de anuncios de una óptica tienen casi el mismo público y no gastan todo. ¿Qué haces?",
+          "options": [
+            "Subir la puja solo en el segundo",
+            "Unirlos en uno con el presupuesto sumado",
+            "Cambiar el color de los anuncios",
+            "Agregar un tercero con el mismo público"
+          ],
+          "correct": 1,
+          "explanation": "Es superposición de públicos. Consolidar junta señal y presupuesto. Un tercer conjunto igual la empeora.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "title": "Explica · Medir con limitaciones",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Cada método contesta una pregunta",
+          "body": "Antes de elegir, pregúntate qué quiere saber el cliente. ¿Cuál de dos opciones rinde mejor? Prueba A/B. ¿Cambió lo que la gente piensa o recuerda? Brand Lift. ¿Cuántas ventas causaron los anuncios? Conversion Lift. ¿Cómo repartir el crédito en el recorrido digital? Atribución de interacción múltiple. ¿Cómo repartir el presupuesto entre todos los canales, incluidos TV y radio? Modelo de marketing mix."
+        },
+        {
+          "type": "concept",
+          "h": "El caso siempre trae un «pero»",
+          "body": "El temario oficial pide elegir la medición «en función de los objetivos comerciales <strong>y las limitaciones de los anunciantes</strong>». Por eso el examen no pregunta solo cuál método es mejor, sino cuál se puede usar. Las limitaciones más comunes son cuatro: poco presupuesto, falta de fuente de datos, canales que no son digitales y pérdida de señal por privacidad. Cada una descarta algún método. Una tienda de plantas con $5,000 MXN al mes no cumple los mínimos de un estudio de lift, así que se le propone una prueba A/B."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué necesita cada método",
+          "rows": [
+            [
+              "Prueba A/B",
+              "No exige fuente de datos; cambia una sola variable"
+            ],
+            [
+              "Brand Lift",
+              "No exige fuente; se recomienda la API de conversiones"
+            ],
+            [
+              "Conversion Lift",
+              "Píxel en web, SDK en app, y gasto mínimo"
+            ],
+            [
+              "Atribución de interacción múltiple",
+              "Sufre si faltan cookies e identificadores"
+            ],
+            [
+              "Modelo de marketing mix",
+              "Datos agregados de todos los canales; respeta la privacidad"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Leer la incrementalidad",
+          "body": "La <strong>incrementalidad</strong> son los resultados que no habrían pasado sin los anuncios. En un estudio de lift se compara un grupo de prueba, que puede ver los anuncios, con uno de control, que no. Si los grupos son del mismo tamaño y compraron 750 y 600 veces, las incrementales son 150. Las otras 600 no se le deben a la campaña, aunque el reporte normal se las cuente. Por eso una marca muy conocida puede tener un ROAS precioso en el reporte y poca venta incremental."
+        },
+        {
+          "type": "concept",
+          "h": "Cuando cambia el conteo, no el negocio",
+          "body": "La <strong>configuración de atribución</strong> define en qué plazo se le asigna una conversión a un anuncio, por ejemplo 7 días después del clic. Si pasas a 1 día, el reporte muestra menos conversiones, aunque la caja venda lo mismo. Antes de concluir que algo empeoró, revisa si alguien cambió ese ajuste. Y nunca compares dos periodos con configuraciones distintas: estarías comparando reglas, no resultados."
+        },
+        {
+          "type": "tip",
+          "label": "ATAJO PARA EL EXAMEN",
+          "body": "Lee qué quiere saber el cliente, luego busca su «pero» (dinero, datos, canales o privacidad) y descarta los métodos que no lo aguantan. Suele quedar uno."
+        },
+        {
+          "type": "mcq",
+          "q": "Una cadena de cines pierde señal por cambios de privacidad y quiere saber qué canales aportan a sus ventas, incluidos espectaculares. ¿Qué método aguanta mejor?",
+          "options": [
+            "Prueba A/B de dos imágenes",
+            "Atribución de interacción múltiple",
+            "Reporte de clics por anuncio",
+            "Modelo de marketing mix"
+          ],
+          "correct": 3,
+          "explanation": "El modelo de marketing mix usa datos agregados, no sigue a personas, e incluye canales no digitales. La atribución de interacción múltiple depende de identificadores y no ve los espectaculares.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "En dos grupos iguales, el de prueba tuvo 420 registros y el de control 350. ¿Cuántos registros son incrementales?",
+          "options": [
+            "70",
+            "770",
+            "350",
+            "420"
+          ],
+          "correct": 0,
+          "explanation": "420 − 350 = 70. Los 350 del control muestran lo que habría pasado sin anuncios.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.6",
+      "title": "Casos a resolver · ¿Con qué lo mido?",
+      "section": "b3",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Cinco clientes, cinco preguntas",
+          "body": "Antes de elegir, pregúntate qué quiere saber el cliente. ¿Si los anuncios <strong>causaron</strong> un cambio? Va un lift. ¿Cuál de dos opciones <strong>rinde mejor</strong>? Va una prueba A/B. ¿Cómo <strong>repartir</strong> crédito o presupuesto? Va atribución si todo es digital, o MMM si entran también TV y radio."
+        },
+        {
+          "type": "mcq",
+          "q": "Una aerolínea quiere saber si su campaña mejoró la opinión que la gente tiene de ella. ¿Con qué lo mides?",
+          "options": [
+            "Atribución de interacción múltiple",
+            "Prueba A/B entre dos creativos",
+            "Brand Lift (Mejora de la marca)",
+            "Conversion Lift (Aumento de conversiones)"
+          ],
+          "correct": 2,
+          "explanation": "Pregunta si los anuncios causaron un cambio en lo que la gente piensa. Eso lo mide Brand Lift, con encuestas.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una tienda de tenis quiere saber cuántas ventas no habrían ocurrido sin sus anuncios.",
+          "options": [
+            "Conversion Lift (Aumento de conversiones)",
+            "Informe de frecuencia y alcance",
+            "Brand Lift (Mejora de la marca)",
+            "Modelo de marketing mix (MMM)"
+          ],
+          "correct": 0,
+          "explanation": "Ventas que no habrían ocurrido son ventas incrementales. Conversion Lift compara a quien pudo ver los anuncios con un grupo de control.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una escuela de cocina duda entre dos videos y quiere usar el que consigue registros más baratos.",
+          "options": [
+            "Brand Lift",
+            "Conversion Lift",
+            "Modelo MMM",
+            "Prueba A/B"
+          ],
+          "correct": 3,
+          "explanation": "Comparar dos versiones cambiando una sola cosa es una prueba A/B. No dice si hubo ventas incrementales, solo cuál rinde mejor.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un banco invierte en TV, radio y digital, y arma el presupuesto del próximo año.",
+          "options": [
+            "Prueba A/B de presupuesto",
+            "Modelo de marketing mix (MMM)",
+            "Conversion Lift por campaña",
+            "Atribución de interacción múltiple"
+          ],
+          "correct": 1,
+          "explanation": "Solo el MMM incluye canales fuera de línea y trabaja con datos históricos agregados, así que sirve para repartir el presupuesto anual.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "Una tienda en línea quiere repartir el crédito de cada venta entre buscador, correo y Meta.",
+          "options": [
+            "Brand Lift (Mejora de la marca)",
+            "Atribución de interacción múltiple",
+            "Atribución del último clic",
+            "Modelo de marketing mix (MMM)"
+          ],
+          "correct": 1,
+          "explanation": "Quiere dar crédito a varios puntos digitales del recorrido. El último clic se lo daría todo a uno solo, y el MMM no trabaja venta por venta.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.7",
+      "title": "Explica · Las cuatro leyes y el control de la gente",
+      "section": "b4",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Por qué te importan leyes de otros países",
+          "body": "Tus anuncios pueden llegar a personas de cualquier parte, y varias leyes protegen <strong>a la persona, no a la empresa</strong>. Por eso una empresa mexicana puede tener que cumplir una ley europea. La guía oficial menciona cuatro y el examen pide reconocer a quién protege cada una y qué le hace al plan. No tienes que ser abogado: basta con saber dónde aplica, qué pide y qué señal te quita. Este tema es parte de la sección «seguridad, integridad y privacidad», que vale 16%."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las cuatro leyes",
+          "rows": [
+            [
+              "GDPR · Unión Europea",
+              "Protege a quien está en la UE; consentimiento alto para personalizar"
+            ],
+            [
+              "LGPD · Brasil",
+              "Consentimiento explícito y derechos sobre los datos"
+            ],
+            [
+              "CCPA · California",
+              "Saber, borrar y negarse a la venta de sus datos"
+            ],
+            [
+              "HIPAA · Estados Unidos",
+              "Datos de salud: no se comparten con Meta"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Qué le pasa al plan",
+          "body": "El efecto común de estas leyes es la <strong>pérdida de señal</strong>: si la gente no da permiso, hay menos datos para optimizar, armar públicos y medir. En California, el <strong>uso limitado de datos</strong> (Limited Data Use) hace que Meta restrinja lo que usa de esas personas. El planner lo prevé: públicos algo más amplios, medición con datos agregados y la API de conversiones bien configurada. Una marca de ropa que se expande a España no cancela su campaña, pero sí espera menos precisión en sus reportes."
+        },
+        {
+          "type": "concept",
+          "h": "Los controles que tiene la gente",
+          "body": "Cada persona también decide por su cuenta. Puede revisar y desconectar la <strong>actividad fuera de Facebook</strong> (la que las empresas comparten con Meta), ajustar sus preferencias de anuncios y ver por qué le salió un anuncio. Si desconecta esa actividad, su decisión vale igual para lo que mandas por el Píxel y por la API de conversiones. Las empresas pierden precisión, y así debe ser: el control es de la persona."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA",
+          "body": "«Si mando el dato con hash, ya puedo compartir lo que sea». El hash protege correos y teléfonos en el camino, pero no vuelve permitida la información de salud ni sustituye el consentimiento."
+        },
+        {
+          "type": "mcq",
+          "q": "Una agencia de viajes de Cancún quiere anunciar tours a gente que vive en São Paulo. ¿Qué ley debe revisar?",
+          "options": [
+            "HIPAA",
+            "CCPA",
+            "LGPD",
+            "COPPA"
+          ],
+          "correct": 2,
+          "explanation": "La LGPD protege a las personas en Brasil, sin importar que la agencia sea mexicana. HIPAA es de salud en Estados Unidos y CCPA es de California.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es un derecho que la CCPA le da a quien vive en California?",
+          "options": [
+            "Elegir la frecuencia con la que ve una marca",
+            "Aprobar cada anuncio antes de que se publique",
+            "Recibir un pago por cada anuncio que ve",
+            "Negarse a que se venda su información personal"
+          ],
+          "correct": 3,
+          "explanation": "La CCPA da derecho a saber qué información recopila un negocio, a pedir que la borre y a negarse a que la venda. No regula la frecuencia ni aprueba anuncios.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.8",
+      "title": "Explica · Los controles de marca, uno por uno",
+      "section": "b4",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Dos momentos: antes y después",
+          "body": "Los controles de seguridad de la marca se entienden mejor por momento. <strong>Antes de lanzar</strong> decides junto a qué contenido puedes salir: filtro de inventario, listas de editores bloqueados, exclusiones por tema y exclusiones por tipo de contenido. También puedes revisar la lista de editores asociados, para saber dónde podrías aparecer. <strong>Después de lanzar</strong> revisas los informes de entrega, que dicen dónde apareciste. Todo vive en el Centro de seguridad y adecuación de la marca (Brand Safety and Suitability Center)."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué pide el cliente y qué usas",
+          "rows": [
+            [
+              "«Nada de contenido delicado»",
+              "Filtro de inventario: expandido, moderado o limitado"
+            ],
+            [
+              "«No en esa página ni en esa app»",
+              "Lista de editores bloqueados"
+            ],
+            [
+              "«Nada junto a política o videojuegos»",
+              "Exclusiones por tema"
+            ],
+            [
+              "«No en videos en vivo»",
+              "Exclusiones por tipo de contenido"
+            ],
+            [
+              "«¿Dónde podríamos salir?»",
+              "Lista de editores asociados"
+            ],
+            [
+              "«¿Dónde salimos?»",
+              "Informes de entrega"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Todo control tiene un precio",
+          "body": "Cada control que activas quita lugares donde mostrar el anuncio. El <strong>inventario limitado</strong> es el más estricto: baja el alcance y puede subir los costos. El <strong>expandido</strong> da el mayor alcance dentro de las políticas de monetización. El moderado queda en medio. Tu trabajo es explicar ese intercambio, no activar todo por miedo. Una marca de pañales quizá acepte pagar más por el limitado; un festival de rock, no."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA",
+          "body": "Confundir tema con tipo. <strong>Tema</strong> es de qué habla el contenido (política, religión, videojuegos). <strong>Tipo</strong> es qué clase de contenido es (en vivo, para adultos, de editores sin monetización)."
+        },
+        {
+          "type": "mcq",
+          "q": "Una marca de té no quiere aparecer en tres sitios de noticias específicos. ¿Qué usas?",
+          "options": [
+            "Lista de editores bloqueados",
+            "Exclusión por tipo de contenido",
+            "Inventario moderado",
+            "Informe de entrega"
+          ],
+          "correct": 0,
+          "explanation": "Cuando hay nombres concretos (páginas, cuentas, sitios o apps) se usan listas de editores bloqueados. El filtro trabaja por nivel de contenido, no por sitio.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un cliente activó inventario limitado, exclusiones y listas de bloqueo, y ahora su costo subió y casi no entrega. ¿Qué le explicas?",
+          "options": [
+            "El Píxel dejó de reconocer a su público",
+            "La revisión rechazó en silencio sus anuncios",
+            "Cada control redujo los lugares disponibles",
+            "El presupuesto pasó de diario a total"
+          ],
+          "correct": 2,
+          "explanation": "Más restricciones significan menos inventario, menos alcance y mayor costo. Se revisa cuáles responden a un riesgo real y se quitan las demás.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.9",
+      "title": "Explica · Prohibido, restringido y categoría especial",
+      "section": "b4",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Tres cajones distintos",
+          "body": "Las <strong>Normas de publicidad</strong> (Advertising Standards) separan el contenido en cajones. <strong>Prohibido</strong>: no se puede anunciar nunca, como discriminar, prometer resultados irreales o afirmar atributos personales. <strong>Restringido</strong>: se puede, con condiciones, como alcohol, servicios financieros, apuestas o criptomonedas. <strong>Categoría especial</strong>: vivienda, empleo, crédito y temas sociales, elecciones o política, que llevan reglas extra de público o de autorización. Antes de planear, pregúntate en qué cajón cae el producto."
+        },
+        {
+          "type": "kvtable",
+          "h": "Condiciones que preguntan",
+          "rows": [
+            [
+              "Alcohol",
+              "Ley local y nunca a menores de 18"
+            ],
+            [
+              "Servicios financieros",
+              "18 o más; no pedir datos financieros en el anuncio; mostrar comisiones"
+            ],
+            [
+              "Apuestas en línea",
+              "Permiso previo por escrito y 18 o más"
+            ],
+            [
+              "Comercio de criptomonedas",
+              "Requisitos de elegibilidad; noticias y educación no piden permiso"
+            ],
+            [
+              "Vivienda, empleo, crédito",
+              "Opciones de público limitadas"
+            ],
+            [
+              "Política y temas sociales",
+              "Autorización y aviso «Pagado por»"
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "El atributo personal, en la práctica",
+          "body": "Un <strong>atributo personal</strong> es algo privado de quien ve el anuncio: su salud, su dinero, su religión, su edad. El anuncio no puede dar a entender que lo conoces. La prueba es sencilla: si la frase le dice a la persona cómo es o qué le pasa, está mal; si habla del producto, está bien. «¿Harto de tu acné?» se rechaza. «Limpiador con ácido salicílico para uso diario» se aprueba. Mismo producto, distinta redacción."
+        },
+        {
+          "type": "concept",
+          "h": "La revisión no termina al aprobar",
+          "body": "La mayoría de los anuncios se revisa en 24 horas, casi siempre con tecnología automática. Pero un anuncio aprobado puede volver a revisarse mientras corre, por ejemplo si mucha gente lo oculta. Si lo rechazan, tienes dos caminos: <strong>editarlo</strong>, y entonces inicia otra revisión, o <strong>apelar</strong> si crees que fue un error. En el plan, deja un colchón de días antes de una fecha fija, como un concierto o el Buen Fin."
+        },
+        {
+          "type": "fill",
+          "q": "Un anuncio de vacantes de trabajo cae en la categoría ___.",
+          "options": [
+            "libre",
+            "especial",
+            "prohibida",
+            "restringida por edad"
+          ],
+          "correct": 1,
+          "explanation": "Empleo es categoría especial, junto con vivienda, crédito y temas sociales o política."
+        },
+        {
+          "type": "mcq",
+          "q": "Un casino en línea quiere anunciarse. ¿Qué necesita antes de lanzar?",
+          "options": [
+            "Solo un filtro de inventario limitado",
+            "Un público similar de sus jugadores",
+            "Una compra por Reserva de 4 semanas",
+            "Permiso previo por escrito de Meta"
+          ],
+          "correct": 3,
+          "explanation": "Las apuestas en línea son contenido restringido: piden permiso previo por escrito, cumplir la ley local y no llegar a menores de 18.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una inmobiliaria de Texas quiere promover casas y segmentar por edad y sexo. ¿Qué le dices?",
+          "options": [
+            "Es categoría especial y esas opciones se limitan",
+            "Puede hacerlo si el público es de 200,000",
+            "Es contenido prohibido y no puede anunciar casas",
+            "Puede hacerlo si usa ubicaciones Advantage+"
+          ],
+          "correct": 0,
+          "explanation": "Vivienda es categoría especial: las opciones de público se limitan para evitar discriminación. Sí puede anunciar casas, con esas reglas.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "8.match",
+      "title": "Emparejar lo que más se confunde",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Tap el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Control de público",
+          "Límite estricto que Advantage+ no rebasa"
+        ],
+        [
+          "Sugerencia de público",
+          "Orienta a Advantage+, pero se puede rebasar"
+        ],
+        [
+          "Frecuencia objetivo",
+          "Promedio semanal de veces que se ve el anuncio"
+        ],
+        [
+          "Límite de frecuencia",
+          "Máximo de veces en un periodo"
+        ],
+        [
+          "Lista de editores asociados",
+          "Dónde podrían salir tus anuncios"
+        ],
+        [
+          "Informes de entrega",
+          "Dónde salieron tus anuncios"
+        ],
+        [
+          "Exclusión por tema",
+          "De qué habla el contenido: política, religión"
+        ],
+        [
+          "Exclusión por tipo",
+          "Qué clase de contenido es: en vivo, adultos"
+        ],
+        [
+          "GDPR",
+          "Protege a quien está en la Unión Europea"
+        ],
+        [
+          "Superposición de públicos",
+          "Tus conjuntos apuntan a la misma gente y no gastan"
+        ]
+      ]
+    },
+    {
+      "id": "8.flash",
+      "title": "Flashcards del Módulo 8",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿Cuánto vale cada sección del examen 400-101?",
+          "a": "Planear la campaña 38% · Reportes y medición 24% · Objetivos de negocio 22% · Seguridad y privacidad 16%."
+        },
+        {
+          "q": "¿Cuántas preguntas trae, en cuánto tiempo y con qué puntaje se aprueba?",
+          "a": "60 preguntas, 105 minutos, 700 de 1,000 puntos."
+        },
+        {
+          "q": "Primer dato que buscas en un brief",
+          "a": "El business goal: qué número del negocio debe moverse."
+        },
+        {
+          "q": "Fórmula: impresiones a partir del gasto",
+          "a": "Gasto ÷ CPM × 1,000."
+        },
+        {
+          "q": "Fórmula: ROAS de equilibrio",
+          "a": "1 ÷ margen. Con 25% de margen, 4."
+        },
+        {
+          "q": "Fórmula: presupuesto en Reserva",
+          "a": "Público × % de alcance × frecuencia semanal × semanas × CPM ÷ 1,000."
+        },
+        {
+          "q": "¿Cuánto puede rebasar un día el presupuesto diario?",
+          "a": "Hasta 75%, según la guía oficial de febrero de 2026. Luego compensa."
+        },
+        {
+          "q": "Presupuesto semanal mínimo por conjunto para aprender",
+          "a": "Unos 50 resultados × el costo por resultado."
+        },
+        {
+          "q": "¿Qué es deduplicar eventos?",
+          "a": "Mandar el mismo nombre e ID por Píxel y API para que la compra cuente una vez."
+        },
+        {
+          "q": "¿Cómo sube la calidad de coincidencia de un evento?",
+          "a": "Con más datos del cliente, siempre con hash."
+        },
+        {
+          "q": "Hay pocas compras para optimizar. ¿Qué haces?",
+          "a": "Optimizar por un evento anterior y más frecuente, como inicio de pago."
+        },
+        {
+          "q": "Controles de público en Advantage+",
+          "a": "Edad mínima, lugar, idioma y exclusión de públicos personalizados. No se rebasan."
+        },
+        {
+          "q": "¿Reserva garantiza el alcance?",
+          "a": "No al 100%. Es predecible, el CPM es fijo y solo pagas lo entregado."
+        },
+        {
+          "q": "Requisitos de Reserva",
+          "a": "200,000 personas o más, solo Reconocimiento e Interacción, sin excluir públicos personalizados."
+        },
+        {
+          "q": "Síntoma de superposición de públicos",
+          "a": "Conjuntos con públicos parecidos que no gastan su presupuesto."
+        },
+        {
+          "q": "¿Con qué estrategia de puja funciona la entrega acelerada?",
+          "a": "Solo con límite de puja (bid cap)."
+        },
+        {
+          "q": "Brand Lift vs Conversion Lift",
+          "a": "Brand Lift mide percepción con encuestas. Conversion Lift mide acciones, como compras."
+        },
+        {
+          "q": "Atribución de interacción múltiple vs MMM",
+          "a": "La primera reparte crédito en el recorrido digital. El MMM ve todos los canales con datos agregados."
+        },
+        {
+          "q": "Fuente obligatoria en Conversion Lift",
+          "a": "Píxel en sitios web, SDK en apps. La API de conversiones es recomendada."
+        },
+        {
+          "q": "GDPR, LGPD, CCPA, HIPAA",
+          "a": "Unión Europea, Brasil, California, y salud en Estados Unidos."
+        },
+        {
+          "q": "¿Qué es Limited Data Use?",
+          "a": "Uso limitado de datos de personas en California, para cumplir la CCPA."
+        },
+        {
+          "q": "¿El hash permite compartir datos de salud?",
+          "a": "No. La información de salud no se comparte con Meta."
+        },
+        {
+          "q": "Inventario expandido, moderado, limitado",
+          "a": "De más alcance a más restricción. El limitado baja alcance y puede subir el costo."
+        },
+        {
+          "q": "Tema vs tipo de contenido",
+          "a": "Tema: de qué habla (política). Tipo: qué clase es (en vivo, adultos)."
+        },
+        {
+          "q": "Categorías de anuncios especiales",
+          "a": "Vivienda, empleo, crédito, y temas sociales, elecciones o política."
+        },
+        {
+          "q": "¿Un anuncio aprobado puede rechazarse después?",
+          "a": "Sí, por ejemplo si mucha gente lo oculta. Se edita o se apela."
+        }
+      ]
+    }
+  ]
+}

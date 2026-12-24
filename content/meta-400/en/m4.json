@@ -104,21 +104,21 @@
         {
           "type": "concept",
           "h": "The original audience is still there",
-          "body": "The <strong>original audience</strong> (the classic manual targeting) did not disappear: it defines the audience with strict control and the system respects that limit to the letter. You use it when you can't afford to let the algorithm expand on its own: sectors with <strong>legal restrictions</strong> (for example, financial or health products that can only be advertised to certain profiles by law), brand restrictions, or very narrow audiences that must not grow. The key difference for the exam: in the original audience, what you define is a wall that isn't crossed; in Advantage+, it's a suggestion the system can go beyond. For example, an insurer called Norteña Seguros, which by regulation cannot show a certain product to minors, needs the original audience to guarantee that limit, not Advantage+."
+          "body": "The <strong>original audience</strong> (the classic manual targeting) did not disappear: it defines the audience with strict control and the system respects that limit to the letter. You use it when you can't afford to let the algorithm expand on its own: brand restrictions, controlled tests, or very narrow audiences by interest or profile that must not grow. The key difference for the exam: in the original audience, everything you define is a wall; in Advantage+ there are two drawers. <strong>Suggestions</strong> (interests, gender, lookalikes) can be exceeded. <strong>Audience controls</strong> are hard limits: minimum age, location, language and custom audience exclusions. For example, an insurer called Norteña Seguros, which by regulation cannot show a certain product to minors, can use Advantage+ if it sets the minimum age in the controls. If it must also stay inside one very specific profile, it uses the original audience."
         },
         {
           "type": "concept",
           "h": "Where this is chosen in Ads Manager",
-          "body": "This decision is configured when building the ad set. In <strong>Ads Manager</strong>, go into your campaign, open the <strong>ad set</strong> and scroll down to the <em>Audience</em> section. There Meta shows you the Advantage+ Audience first as the default option; you'll see an <em>Audience suggestions</em> field to add your signals. If you need strict control, you choose the option to switch to the original audience (it usually appears as <em>Switch to original audience options</em>) and there you define age, location, interests, and exclusions as hard limits."
+          "body": "This decision is configured when building the ad set. In <strong>Ads Manager</strong>, go into your campaign, open the <strong>ad set</strong> and scroll down to the <em>Audience</em> section. There Meta shows you the Advantage+ Audience first as the default option; you'll see an <em>Audience suggestions</em> field to add your signals, plus the <em>Audience controls</em> for the limits that are never exceeded: minimum age, location, language and exclusions. If you need the whole audience to be strict, you choose the option to switch to the original audience (it usually appears as <em>Switch to original audience options</em>) and there you define age, location, interests, and exclusions as hard limits."
         },
         {
           "type": "kvtable",
           "h": "Advantage+ Audience vs original audience",
           "rows": [
-            ["Advantage+ Audience", "Signals as a suggestion; Meta expands to find conversions"],
+            ["Advantage+ Audience", "Signals as a suggestion that can be exceeded; controls (minimum age, location, language, exclusions) as a hard limit"],
             ["Original audience", "Targeting defined by the planner; strict control"],
             ["When Advantage+", "Maximize results, prospecting, conversion signal available"],
-            ["When original", "Legal/brand restrictions, very narrow audiences"]
+            ["When original", "Audience that must stay in one exact profile or interest; controlled tests"]
           ]
         },
         {
@@ -129,11 +129,11 @@
         {
           "type": "warn",
           "label": "COMMON TRAP",
-          "body": "Believing that in Advantage+ Audience the signals are a <strong>hard limit</strong>. They are not: they prioritize, but the system can expand. If you need a real limit, use the original audience."
+          "body": "Believing that in Advantage+ Audience the signals are a <strong>hard limit</strong>. They are not: they prioritize, but the system can expand. What does act as a hard limit are the <strong>audience controls</strong>: minimum age, location, language and exclusions."
         },
         {
           "type": "mcq",
-          "q": "An advertiser in a regulated sector must NOT show ads outside an audience strictly defined by law. What do you choose?",
+          "q": "An advertiser must stay exactly inside an interest profile approved by its client, with no expansion by the system. What do you choose?",
           "options": [
             "Advantage+ Audience, which is the default",
             "Original audience with defined targeting",
@@ -141,7 +141,7 @@
             "Detailed targeting expansion enabled"
           ],
           "correct": 1,
-          "explanation": "When there's a hard legal limit, you need strict control: original audience with defined targeting. Advantage+ Audience treats signals as suggestions and can expand outside the audience.",
+          "explanation": "Interests in Advantage+ Audience are suggestions and the system can step outside them. If the profile can't grow, use the original audience. If the limit were only minimum age, location or language, Advantage+ audience controls would be enough.",
           "difficulty": "medium"
         },
         {
@@ -154,7 +154,7 @@
             "Lookalike 10% with no seed"
           ],
           "correct": 1,
-          "explanation": "With signal and no legal limits, Advantage+ Audience is Meta's recommended starting point.",
+          "explanation": "With a conversion signal, Advantage+ Audience is Meta's recommended starting point.",
           "difficulty": "easy"
         }
       ]
@@ -175,11 +175,11 @@
             "detailed targeting"
           ],
           "correct": 0,
-          "explanation": "Advantage+ Audience: you provide signals and the system finds who converts, without hard limits."
+          "explanation": "Advantage+ Audience: you provide signals and the system finds who converts. Hard limits go in the audience controls."
         },
         {
           "type": "fill",
-          "q": "When there are legal or brand restrictions and you need strict control, you use the ___ audience.",
+          "q": "When the audience must stay inside one exact interest or profile, you use the ___ audience.",
           "options": [
             "original",
             "Advantage+",
@@ -205,20 +205,20 @@
           "type": "mcq",
           "q": "When is Advantage+ Audience a good fit?",
           "options": [
-            "When there's a hard legal limit on the audience",
+            "When you can't step outside one exact interest",
             "To maximize results and prospect with a conversion signal available",
             "Only in Awareness campaigns",
             "When the audience must be very narrow by brand"
           ],
           "correct": 1,
-          "explanation": "Advantage+ Audience serves to maximize results and prospect when there's a conversion signal; legal/brand limits call for the original audience."
+          "explanation": "Advantage+ Audience serves to maximize results and prospect when there's a conversion signal; a profile that must not grow calls for the original audience."
         },
         {
           "type": "fill",
-          "q": "If you need a real audience limit (not a suggestion), you use the ___ audience.",
+          "q": "For an interest to be a limit and not a suggestion, you use the ___ audience.",
           "options": ["original", "Advantage+", "lookalike", "broad"],
           "correct": 0,
-          "explanation": "Only the original audience imposes a hard targeting limit."
+          "explanation": "In Advantage+ interests are suggestions; only its audience controls (minimum age, location, language, exclusions) are a hard limit."
         }
       ]
     },
@@ -232,7 +232,7 @@
           "type": "scenario",
           "label": "CASE TO SOLVE",
           "h": "B2B accounting firm in Monterrey",
-          "body": "An accounting firm that sells services to SMBs wants to generate more leads. It has a Pixel with Lead events and no legal restrictions on who to show ads to. The partner asks you which type of audience to start with."
+          "body": "An accounting firm that sells services to SMBs wants to generate more leads. It has a Pixel with Lead events and no profile that must stay exact. The partner asks you which type of audience to start with."
         },
         {
           "type": "mcq",
@@ -244,7 +244,7 @@
             "Lookalike 10% with no seed"
           ],
           "correct": 1,
-          "explanation": "With no legal restrictions and a conversion signal (Lead), Advantage+ Audience is the recommended default: the signals prioritize and the system finds who converts."
+          "explanation": "With a conversion signal (Lead) and no profile that must stay exact, Advantage+ Audience is the recommended default: the signals prioritize and the system finds who converts."
         },
         {
           "type": "mcq",
@@ -260,7 +260,7 @@
         },
         {
           "type": "mcq",
-          "q": "If later the firm serves a regulated sector that prohibits reaching anyone outside a certain audience, what would you do?",
+          "q": "If later a client demands staying inside one exact interest profile, what would you do?",
           "options": [
             "Keep using Advantage+ Audience the same way",
             "Switch to the original audience with defined targeting for strict control",
@@ -268,7 +268,7 @@
             "Remove the Pixel"
           ],
           "correct": 1,
-          "explanation": "A hard legal limit requires strict control: original audience with defined targeting, because Advantage+ Audience can expand outside the audience."
+          "explanation": "A profile that must not grow requires the original audience, because Advantage+ Audience treats interests as suggestions. For minimum age, location or language, its audience controls are enough."
         }
       ]
     },
@@ -278,11 +278,11 @@
       "section": "b1",
       "type": "flashcards",
       "cards": [
-        { "q": "Advantage+ Audience", "a": "Recommended default: you provide signals as a suggestion and Meta finds who converts, without hard limits." },
-        { "q": "When the original (manual) audience?", "a": "When there are legal/brand restrictions or strict control of the audience is needed." },
+        { "q": "Advantage+ Audience", "a": "Recommended default: you provide signals as a suggestion and Meta finds who converts. Hard limits go in the audience controls." },
+        { "q": "When the original (manual) audience?", "a": "When the audience must stay inside one exact profile, or in a controlled test." },
         { "q": "In Advantage+ Audience, are custom audiences a limit?", "a": "No; they work as suggestions that prioritize, not as a rigid limit." },
         { "q": "When is Advantage+ Audience a good fit?", "a": "To maximize results, prospect, and when a conversion signal is available." },
-        { "q": "What imposes a real audience limit?", "a": "Only the original (manual) audience." }
+        { "q": "What imposes a real audience limit?", "a": "The original audience and, in Advantage+, the controls: minimum age, location, language and exclusions." }
       ]
     },
     {
@@ -972,10 +972,10 @@
         },
         {
           "type": "fill",
-          "q": "With hard legal restrictions you use the ___ audience.",
+          "q": "If the audience can't leave one exact interest profile, you use the ___ audience.",
           "options": ["original", "Advantage+", "lookalike", "broad"],
           "correct": 0,
-          "explanation": "Only the original audience imposes a real limit."
+          "explanation": "In Advantage+ interests are suggestions; only its audience controls are a hard limit."
         },
         {
           "type": "fill",
@@ -1022,7 +1022,7 @@
       "cards": [
         {
           "type": "mcq",
-          "q": "With no legal restrictions and a conversion signal, which audience do you start with?",
+          "q": "With a conversion signal and no profile that must stay exact, which audience do you start with?",
           "options": [
             "A very closed original audience",
             "Advantage+ Audience giving it signals as a suggestion",
@@ -1030,14 +1030,14 @@
             "Remarketing only"
           ],
           "correct": 1,
-          "explanation": "Advantage+ Audience is the recommended default when there's signal and no legal limits."
+          "explanation": "Advantage+ Audience is the recommended default when there's a conversion signal."
         },
         {
           "type": "mcq",
           "q": "When the original audience?",
           "options": [
             "Always",
-            "With legal/brand restrictions or strict control",
+            "With one exact profile that must not grow",
             "Never",
             "Only in Awareness"
           ],
@@ -1157,7 +1157,7 @@
           "q": "Is Advantage+ Audience the recommended default?",
           "options": ["Yes", "No"],
           "correct": 0,
-          "explanation": "Yes, when there's signal and no legal limits."
+          "explanation": "Yes, when there's a conversion signal."
         },
         {
           "q": "Are the signals in Advantage+ Audience a hard limit?",
@@ -1217,10 +1217,10 @@
             "Advantage+ Audience",
             "original audience",
             "signal",
-            "legal restriction"
+            "audience controls"
           ],
-          "model": "With an <strong>Advantage+ Audience</strong> you no longer draw a closed box around who sees the ad: you hand Meta <strong>signals</strong>, meaning custom audiences and detailed targeting used as a reference, and the system looks for whoever is most likely to convert. Those signals prioritize where it starts searching, but they are a suggestion the system can step beyond if it finds converters outside them. The <strong>original audience</strong> is the classic manual targeting and it did not disappear: what you define there is a hard limit the system respects to the letter. You keep the original audience when you cannot afford the system expanding on its own, typically <strong>legal restrictions</strong> (financial or health products that by regulation may only be shown to certain profiles), brand restrictions, or very narrow audiences that must not grow. A specialty coffee roaster can hand its subscriber list as a signal and let Meta widen the net, but an insurer barred by regulation from showing a product to minors needs the original audience to guarantee that line is never crossed.",
-          "explanation": "The exam trap is treating Advantage+ signals as a hard limit. They prioritize, they do not restrict, and only the original audience gives you a real boundary."
+          "model": "With an <strong>Advantage+ Audience</strong> you no longer draw a closed box around who sees the ad: you hand Meta <strong>signals</strong>, meaning custom audiences and detailed targeting used as a reference, and the system looks for whoever is most likely to convert. Those signals prioritize where it starts searching, but they are a suggestion the system can step beyond if it finds converters outside them. The <strong>original audience</strong> is the classic manual targeting and it did not disappear: what you define there is a hard limit the system respects to the letter. You keep the original audience when you cannot afford the system expanding on its own, typically one <strong>exact profile</strong> that must not grow, or a controlled test. Advantage+ also has <strong>audience controls</strong>, which are hard limits: minimum age, location, language and exclusions. A specialty coffee roaster can hand its subscriber list as a signal and let Meta widen the net, and an insurer barred from showing a product to minors can still use it by setting the minimum age in the controls. A brand whose client approved one exact interest profile needs the original audience.",
+          "explanation": "The exam trap is treating Advantage+ signals as a hard limit. They prioritize, they do not restrict. Only its audience controls, or the original audience, give you a real boundary."
         },
         {
           "type": "recall",
@@ -1272,8 +1272,8 @@
       "section": "bz",
       "type": "flashcards",
       "cards": [
-        { "q": "Advantage+ Audience", "a": "Recommended default: you provide signals as a suggestion and Meta finds who converts, without hard limits." },
-        { "q": "When the original (manual) audience?", "a": "When there are legal/brand restrictions or strict control of the audience is needed." },
+        { "q": "Advantage+ Audience", "a": "Recommended default: you provide signals as a suggestion and Meta finds who converts. Hard limits go in the audience controls." },
+        { "q": "When the original (manual) audience?", "a": "When the audience must stay inside one exact profile, or in a controlled test." },
         { "q": "In Advantage+ Audience, are custom audiences a limit?", "a": "No; they work as suggestions that prioritize, not as a rigid limit." },
         { "q": "When is Advantage+ Audience a good fit?", "a": "To maximize results, prospect, and when a conversion signal is available." },
         { "q": "Detailed targeting", "a": "Narrows by interests, behaviors, and demographics; useful for cold audiences without your own signal." },

@@ -129,7 +129,7 @@
         {
           "type": "warn",
           "label": "COMMON TRAP",
-          "body": "Daily budget does not guarantee the exact spend each day: Meta can spend up to ~25% more on high-opportunity days and offset on low days. The average is honored over the course of the period."
+          "body": "Daily budget does not guarantee the exact spend each day: Meta can spend up to ~75% more on high-opportunity days and offset on low days. The average is honored over the course of the period. (Official guide, February 2026; older material says 25%.)"
         },
         {
           "type": "mcq",
@@ -224,7 +224,7 @@
             "100"
           ],
           "correct": 0,
-          "explanation": "Daily budget doesn't guarantee exact spend each day: variation of up to ~25% day to day, honoring the period's average."
+          "explanation": "Daily budget doesn't guarantee exact spend each day: variation of up to ~75% day to day, honoring the period's average."
         }
       ]
     },
@@ -289,7 +289,7 @@
         { "q": "Lifetime budget", "a": "Total amount for the period; needed for ad scheduling and Reservation." },
         { "q": "Advantage+ campaign budget (CBO)", "a": "Budget at the campaign level; Meta distributes it across ad sets based on opportunity." },
         { "q": "Ad set budget (ABO)", "a": "Fixed budget per ad set; manual distribution (granular control)." },
-        { "q": "Does daily budget spend exactly the same each day?", "a": "No; it can vary (~25%) day to day, honoring the period's average." },
+        { "q": "Does daily budget spend exactly the same each day?", "a": "No; it can vary (~75%) day to day, honoring the period's average." },
         { "q": "Which budget does ad scheduling require?", "a": "Lifetime budget." }
       ]
     },
@@ -526,7 +526,7 @@
         {
           "type": "concept",
           "h": "In Reservation the price is locked in",
-          "body": "The <strong>Reservation</strong> buying type is the opposite of Auction: here the price is known and set aside in advance, just like when you reserve an event venue at a fixed price months before the party. The cost is expressed in <strong>CPM</strong> (Cost Per Mille, cost per thousand impressions; \"mille\" is thousand in Latin) and in Reservation that CPM is <strong>fixed</strong>: it's already quoted before launch. That's why here you don't estimate, you <em>calculate</em> the budget precisely. Since the price doesn't move, the entire plan is predictable from day zero, which is exactly what you need when a client signs off on a fixed amount and demands delivery guarantees."
+          "body": "The <strong>Reservation</strong> buying type is the opposite of Auction: here the price is known and set aside in advance, just like when you reserve an event venue at a fixed price months before the party. The cost is expressed in <strong>CPM</strong> (Cost Per Mille, cost per thousand impressions; \"mille\" is thousand in Latin) and in Reservation that CPM is <strong>fixed</strong>: it's already quoted before launch. That's why here you don't estimate, you <em>calculate</em> the budget precisely. Since the price doesn't move, the entire plan is predictable from day zero, which is exactly what you need when a client signs off on a fixed amount and demands predictable delivery."
         },
         {
           "type": "concept",
@@ -541,7 +541,7 @@
         {
           "type": "concept",
           "h": "Example: planning a launch with Reservation",
-          "body": "A <strong>sports sneaker brand, RunPro</strong>, launches a new model and management approved a fixed budget requesting guaranteed reach: it wants to reach 400,000 people with a frequency of 3, and the agency quoted a fixed CPM of $5 USD. The calculation: impressions = 400,000 × 3 = 1,200,000; budget = 1,200,000 × $5 ÷ 1000 = $6,000 USD. Since the CPM is fixed, that number is exact and guaranteed, not an estimate that could jump around as would happen in Auction."
+          "body": "A <strong>sports sneaker brand, RunPro</strong>, launches a new model and management approved a fixed budget requesting predictable reach: it wants to reach 400,000 people with a frequency of 3, and the agency quoted a fixed CPM of $5 USD. The calculation: impressions = 400,000 × 3 = 1,200,000; budget = 1,200,000 × $5 ÷ 1000 = $6,000 USD. Since the CPM is fixed, that budget doesn't jump around as it would in Auction. Reach itself is an estimate: the official guide says it isn't 100% guaranteed, and you only pay for what is delivered."
         },
         {
           "type": "concept",
@@ -561,7 +561,7 @@
         {
           "type": "tip",
           "label": "PLANNING ADVANTAGE",
-          "body": "Reservation lets you quote the entire plan before spending: ideal when the client signs off on a fixed budget and demands delivery guarantees (launches, dated brand campaigns)."
+          "body": "Reservation lets you quote the entire plan before spending: ideal when the client signs off on a fixed budget and demands predictable delivery (launches, dated brand campaigns)."
         },
         {
           "type": "warn",
@@ -649,7 +649,7 @@
             "discounts"
           ],
           "correct": 0,
-          "explanation": "Reservation lets you quote the entire plan before spending: ideal with a fixed budget and delivery guarantees (launches, dated brand campaigns)."
+          "explanation": "Reservation lets you quote the entire plan before spending: ideal with a fixed budget and predictable delivery (launches, dated brand campaigns)."
         }
       ]
     },
@@ -663,11 +663,11 @@
           "type": "scenario",
           "label": "CASE TO SOLVE",
           "h": "Brand launch for a regional bottler",
-          "body": "A bottler in northern Mexico launches a new beverage. Management approved a <strong>fixed budget</strong> and demands <strong>guaranteed reach</strong>: 800,000 people with a frequency of 3. The agency quotes a <strong>fixed CPM of $5 USD</strong> for the campaign period."
+          "body": "A bottler in northern Mexico launches a new beverage. Management approved a <strong>fixed budget</strong> and demands <strong>predictable reach</strong>: 800,000 people with a frequency of 3. The agency quotes a <strong>fixed CPM of $5 USD</strong> for the campaign period."
         },
         {
           "type": "mcq",
-          "q": "Which buying type fits a fixed budget + guaranteed reach + fixed CPM?",
+          "q": "Which buying type fits a fixed budget + predictable reach + fixed CPM?",
           "options": [
             "Auction with Highest Volume",
             "Reservation",
@@ -675,7 +675,7 @@
             "Auction with Cost per Result Goal"
           ],
           "correct": 1,
-          "explanation": "Guaranteed reach + fixed budget + fixed CPM = Reservation. Auction doesn't guarantee delivery and its cost is variable.",
+          "explanation": "Predictable reach + fixed budget + fixed CPM = Reservation. Auction doesn't guarantee delivery and its cost is variable.",
           "difficulty": "medium"
         },
         {
@@ -714,7 +714,7 @@
         { "q": "Calculate budget in Reservation", "a": "Planned impressions × CPM ÷ 1000 (impressions = reach × frequency)." },
         { "q": "How is the CPM in Reservation?", "a": "Fixed, known in advance; reach/frequency are planned before launch." },
         { "q": "Impressions in Reservation", "a": "Reach (unique people) × frequency (impressions per person)." },
-        { "q": "When is Reservation worthwhile?", "a": "Fixed budget + delivery guarantees: launches, dated brand campaigns." },
+        { "q": "When is Reservation worthwhile?", "a": "Fixed budget + predictable delivery: launches, dated brand campaigns." },
         { "q": "Example: 500,000 people, freq 3, CPM $4 USD", "a": "Impressions 1,500,000 × $4 ÷ 1000 = ~$6,000 USD." },
         { "q": "Auction vs Reservation (price)", "a": "Auction: variable cost, estimated. Reservation: fixed CPM, calculated." }
       ]
@@ -729,7 +729,7 @@
           "type": "scenario",
           "label": "CAPSTONE CASE",
           "h": "Mexican retailer · brand launch",
-          "body": "A retail client wants a brand launch with <strong>guaranteed reach</strong> of 1M people and controlled frequency, with a fixed budget approved by management. Afterward it wants a second sales stage with a CPA cap."
+          "body": "A retail client wants a brand launch with <strong>predictable reach</strong> of 1M people and controlled frequency, with a fixed budget approved by management. Afterward it wants a second sales stage with a CPA cap."
         },
         {
           "type": "mcq",
@@ -741,7 +741,7 @@
             "Reservation but with the Sales objective"
           ],
           "correct": 1,
-          "explanation": "Guaranteed reach + fixed budget + frequency control = Reservation, with budget derived from reach × frequency × CPM. Auction doesn't guarantee delivery; Reservation doesn't support Sales.",
+          "explanation": "Predictable reach + fixed budget + frequency control = Reservation, with budget derived from reach × frequency × CPM. Auction doesn't guarantee delivery; Reservation doesn't support Sales.",
           "difficulty": "medium"
         },
         {
@@ -800,7 +800,7 @@
         ["Budget in Reservation", "Planned impressions × CPM ÷ 1000"],
         ["Impressions", "Reach × frequency"],
         ["Learning phase", "~50 optimization events in ~7 days per ad set"],
-        ["Daily budget variation", "Up to ~25% day to day, honoring the average"],
+        ["Daily budget variation", "Up to ~75% day to day, honoring the average"],
         ["Cost in Auction", "Variable; estimated, not guaranteed"],
         ["Cost in Reservation", "Fixed CPM, known in advance"]
       ]
@@ -905,9 +905,9 @@
         {
           "type": "mcq",
           "q": "Does daily budget spend exactly each day?",
-          "options": ["Yes, always", "No, it varies ~25% honoring the average", "Only in Reservation", "Only with CBO"],
+          "options": ["Yes, always", "No, it varies ~75% honoring the average", "Only in Reservation", "Only with CBO"],
           "correct": 1,
-          "explanation": "Variation of up to ~25% day to day."
+          "explanation": "Variation of up to ~75% day to day."
         },
         {
           "type": "mcq",
@@ -1020,7 +1020,7 @@
         },
         {
           "q": "Does daily budget spend exactly each day?",
-          "options": ["Yes", "No, ~25% variation"],
+          "options": ["Yes", "No, ~75% variation"],
           "correct": 1,
           "explanation": "It honors the period's average, not the exact day."
         },
@@ -1127,7 +1127,7 @@
         { "q": "Lifetime budget", "a": "Total amount for the period; needed for ad scheduling and Reservation." },
         { "q": "Advantage+ campaign budget (CBO)", "a": "Budget at the campaign level; Meta distributes it across ad sets based on opportunity." },
         { "q": "Ad set budget (ABO)", "a": "Fixed budget per ad set; manual distribution." },
-        { "q": "Does daily budget spend exactly the same each day?", "a": "No; it can vary (~25%) day to day, honoring the period's average." },
+        { "q": "Does daily budget spend exactly the same each day?", "a": "No; it can vary (~75%) day to day, honoring the period's average." },
         { "q": "Which budget does ad scheduling require?", "a": "Lifetime budget." },
         { "q": "Estimate budget in Auction", "a": "Target results × expected cost per result." },
         { "q": "Where does the expected cost per result come from?", "a": "From the account's history or from an industry benchmark." },
@@ -1136,7 +1136,7 @@
         { "q": "Learning phase threshold", "a": "~50 optimization events in ~7 days per ad set." },
         { "q": "Risk of a very low budget", "a": "The ad set doesn't exit the learning phase; unstable performance." },
         { "q": "How is the CPM in Reservation?", "a": "Fixed, known in advance; reach/frequency are planned before launch." },
-        { "q": "When is Reservation worthwhile?", "a": "Fixed budget + delivery guarantees: launches, dated brand campaigns." },
+        { "q": "When is Reservation worthwhile?", "a": "Fixed budget + predictable delivery: launches, dated brand campaigns." },
         { "q": "Is the cost in Auction fixed or variable?", "a": "Variable; it's estimated, not guaranteed (fluctuates with the auction)." },
         { "q": "Example: 400 leads and $5 USD CPL", "a": "Base budget ≈ 400 × $5 = ~$2,000 USD." },
         { "q": "Example: 500,000 people, freq 3, CPM $4 USD", "a": "Impressions 1,500,000 × $4 ÷ 1000 = ~$6,000 USD." },
@@ -1144,7 +1144,7 @@
         { "q": "Sales with a CPA cap", "a": "Auction (Sales), budget = target sales × expected CPA, Cost per Result Goal bid." },
         { "q": "When CBO over ABO?", "a": "Several ad sets and you want efficiency without micromanaging the distribution." },
         { "q": "Is the Auction estimate a guarantee?", "a": "No; it's a starting point, the actual cost fluctuates with the auction." },
-        { "q": "Daily budget variation", "a": "Up to ~25% day to day, honoring the period's average." }
+        { "q": "Daily budget variation", "a": "Up to ~75% day to day, honoring the period's average." }
       ]
     }
   ]
