@@ -1,0 +1,456 @@
+{
+  "id": "m1",
+  "title": "Módulo 1 — Qué es y cómo se trabaja",
+  "sections": {
+    "b1": {
+      "ico": "🔎",
+      "title": "Bloque 1",
+      "sub": "Tipos de análisis y habilidades"
+    },
+    "b2": {
+      "ico": "🔁",
+      "title": "Bloque 2",
+      "sub": "El proceso de ciencia de datos"
+    },
+    "b3": {
+      "ico": "🤖",
+      "title": "Bloque 3",
+      "sub": "El proceso de machine learning"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, recall y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "1.1",
+      "title": "Explica · Los 4 tipos de análisis",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué hace la ciencia de datos",
+          "body": "La <strong>ciencia de datos</strong> convierte datos en decisiones. Junta tres cosas: estadística, programación y conocimiento del negocio. No se trata de tener muchos datos, sino de contestar una pregunta que le importa a alguien. Imagina una cadena de panaderías en Puebla que guarda cada ticket desde hace tres años: ese historial no vale nada hasta que alguien pregunta «¿cuántas conchas horneo mañana para no tirar?». La pregunta va primero; los datos y el modelo vienen después."
+        },
+        {
+          "type": "concept",
+          "h": "Descriptivo y diagnóstico: mirar hacia atrás",
+          "body": "El <strong>análisis descriptivo</strong> resume lo que ya pasó: ventas por mes, promedio de espera, porcentaje de devoluciones. El <strong>análisis diagnóstico</strong> busca por qué pasó: compara zonas, turnos o productos hasta encontrar qué cambió. En la panadería, ver que las ventas cayeron 12% en octubre es descriptivo. Descubrir que la caída viene de dos sucursales con la calle en obra es diagnóstico. Los reportes de una empresa suelen quedarse en el primero, y por eso informan pero no explican."
+        },
+        {
+          "type": "concept",
+          "h": "Predictivo y prescriptivo: mirar hacia adelante",
+          "body": "El <strong>análisis predictivo</strong> estima lo que probablemente va a pasar, con base en patrones del pasado: «mañana se venderán cerca de 340 conchas». El <strong>análisis prescriptivo</strong> recomienda qué hacer con esa estimación: «hornea 360, porque quedarte corto te cuesta más que tirar 20». La predicción da un número; la prescripción lo combina con costos y restricciones para proponer una acción. Los dos trabajan con incertidumbre: hablan de probabilidades, no de certezas."
+        },
+        {
+          "type": "kvtable",
+          "h": "Los 4 tipos en una línea",
+          "rows": [
+            [
+              "Descriptivo",
+              "¿Qué pasó?"
+            ],
+            [
+              "Diagnóstico",
+              "¿Por qué pasó?"
+            ],
+            [
+              "Predictivo",
+              "¿Qué es probable que pase?"
+            ],
+            [
+              "Prescriptivo",
+              "¿Qué conviene hacer?"
+            ]
+          ]
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Un tablero con muchas gráficas no es análisis predictivo. Si solo muestra lo que ya ocurrió, es descriptivo, por moderno que se vea."
+        },
+        {
+          "type": "mcq",
+          "q": "Un hospital detecta que las urgencias subieron 20% en enero y compara edades y colonias para encontrar la causa. ¿Qué análisis es?",
+          "options": [
+            "Descriptivo",
+            "Diagnóstico",
+            "Predictivo",
+            "Prescriptivo"
+          ],
+          "correct": 1,
+          "explanation": "Buscar la causa comparando grupos es diagnóstico. El dato del 20% por sí solo sería descriptivo.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una aerolínea recibe la recomendación de subir 8% el precio de una ruta para maximizar ingreso. ¿Qué análisis la produjo?",
+          "options": [
+            "Descriptivo, porque usa ventas pasadas",
+            "Diagnóstico, porque explica la demanda",
+            "Predictivo, porque habla del futuro",
+            "Prescriptivo, porque propone una acción"
+          ],
+          "correct": 3,
+          "explanation": "Lo que distingue al prescriptivo es que recomienda qué hacer. Por dentro suele usar una predicción, pero su salida es una acción.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "Explica · Las habilidades que se combinan",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Tres patas de la misma mesa",
+          "body": "El perfil se apoya en tres grupos de habilidades. El <strong>técnico</strong>: programar, consultar bases de datos, armar modelos. El <strong>matemático</strong>: estadística y álgebra para saber si un resultado es real o casualidad. Y el <strong>de negocio</strong>: entender qué decisión se va a tomar y qué costaría equivocarse. Si falta una pata, la mesa se cae: un modelo impecable que contesta una pregunta que a nadie le importa no sirve."
+        },
+        {
+          "type": "concept",
+          "h": "Comunicar también es técnica",
+          "body": "El resultado lo usa alguien que no vio el código. Por eso hay que saber traducir: pasar de «el modelo tiene un error medio de 4.2 días» a «si prometes entrega en 10 días, casi siempre cumples; si prometes 6, vas a fallar seguido». Piensa en una naviera en Manzanillo: el jefe de patio no necesita la fórmula, necesita saber cuántas grúas programar el jueves. Una buena gráfica y una frase clara deciden si el trabajo se usa o se archiva."
+        },
+        {
+          "type": "concept",
+          "h": "Dudar de los datos",
+          "body": "La habilidad menos vistosa es la <strong>curiosidad escéptica</strong>. Antes de creer un número, pregunta de dónde salió, quién lo capturó y qué quedó fuera. Si una encuesta de satisfacción solo la contestan los clientes que volvieron, los inconformes ya se fueron y no aparecen. A eso se le llama <strong>sesgo de selección</strong>: la muestra no representa a todos. Ningún algoritmo corrige solo ese problema; lo detecta una persona."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Si vienes de operaciones, ya tienes la pata más difícil de enseñar: sabes qué decisión importa. Las otras dos se estudian."
+        },
+        {
+          "type": "mcq",
+          "q": "Un analista entrega un modelo muy preciso que nadie usa porque la gerencia no entiende qué hacer con él. ¿Qué habilidad faltó?",
+          "options": [
+            "Más álgebra lineal",
+            "Un lenguaje más rápido",
+            "Comunicación y contexto de negocio",
+            "Una base de datos más grande"
+          ],
+          "correct": 2,
+          "explanation": "El modelo funcionaba. Faltó conectarlo con una decisión concreta y explicarlo en el idioma de quien decide.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una app de comida mide satisfacción solo entre usuarios que pidieron más de 5 veces. ¿Cuál es el problema?",
+          "options": [
+            "Sesgo de selección: excluye a quienes se fueron",
+            "Ninguno, son los clientes que importan",
+            "La muestra es demasiado reciente",
+            "Falta un modelo predictivo"
+          ],
+          "correct": 0,
+          "explanation": "Quien pidió 5 veces ya estaba contento. Los insatisfechos se fueron antes y no aparecen, así que el resultado sale inflado.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "Explica · El proceso de ciencia de datos",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Empieza por la pregunta",
+          "body": "El proceso arranca al <strong>definir el problema</strong>, no al abrir el archivo. Una buena pregunta dice qué se decide, quién decide y cómo sabrás que funcionó. «Analizar las ventas» no es una pregunta. «¿A qué clientes de un gimnasio en Querétaro llamo este mes para que no cancelen?» sí lo es: hay una acción, un responsable y un resultado medible. Una pregunta vaga produce semanas de trabajo que nadie pidió."
+        },
+        {
+          "type": "concept",
+          "h": "Obtener y limpiar",
+          "body": "Luego se <strong>obtienen los datos</strong> de sistemas, hojas, encuestas o sensores, y se <strong>limpian</strong>: quitar duplicados, unificar formatos, decidir qué hacer con los huecos. En la base del gimnasio puede haber «Qro», «Querétaro» y «QRO» como si fueran tres ciudades. Esta etapa suele llevarse la mayor parte del tiempo de un proyecto y es la que menos se presume. Saltársela sale caro: con datos sucios, el modelo aprende la suciedad."
+        },
+        {
+          "type": "concept",
+          "h": "Explorar antes de modelar",
+          "body": "El <strong>análisis exploratorio</strong> (en inglés <em>exploratory data analysis</em>, o EDA) consiste en mirar los datos con gráficas y resúmenes antes de construir nada. Ahí aparecen valores imposibles, como un socio de 214 años, y también pistas: quizá quienes no van en las primeras dos semanas cancelan mucho más. Explorar te dice qué variables prometen y qué supuestos no se sostienen. Es el momento de cambiar de rumbo barato."
+        },
+        {
+          "type": "concept",
+          "h": "Modelar, comunicar y volver a empezar",
+          "body": "Con lo aprendido se construye un <strong>modelo</strong>, se evalúa y se <strong>comunica</strong> el resultado a quien decide. Después se pone en uso y se vigila, porque la realidad cambia: un modelo entrenado antes de que abriera un gimnasio rival puede dejar de servir. Por eso el proceso es un <strong>ciclo</strong> y no una línea. Es normal regresar de la exploración a la pregunta, o del modelo a pedir más datos."
+        },
+        {
+          "type": "kvtable",
+          "h": "El ciclo",
+          "rows": [
+            [
+              "1. Pregunta",
+              "Qué se decide y cómo se mide"
+            ],
+            [
+              "2. Obtener",
+              "Reunir las fuentes"
+            ],
+            [
+              "3. Limpiar",
+              "Duplicados, formatos, huecos"
+            ],
+            [
+              "4. Explorar",
+              "Gráficas y resúmenes"
+            ],
+            [
+              "5. Modelar",
+              "Construir y evaluar"
+            ],
+            [
+              "6. Comunicar y vigilar",
+              "Usarlo y revisar que siga sirviendo"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué etapa suele consumir más tiempo en un proyecto real?",
+          "options": [
+            "Elegir el algoritmo",
+            "Obtener y limpiar los datos",
+            "Diseñar las gráficas finales",
+            "Presentar a dirección"
+          ],
+          "correct": 1,
+          "explanation": "Juntar fuentes, corregir formatos y resolver huecos suele llevarse la mayor parte. Elegir el algoritmo es rápido en comparación.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Al explorar encuentras que 30% de los registros no tiene fecha de alta. ¿Qué haces primero?",
+          "options": [
+            "Borrar esos registros y seguir",
+            "Rellenar con la fecha de hoy",
+            "Averiguar por qué faltan antes de decidir",
+            "Entrenar el modelo, él lo resuelve"
+          ],
+          "correct": 2,
+          "explanation": "La razón del hueco cambia la solución. Si faltan solo en una sucursal, borrarlos eliminaría a esa sucursal del análisis.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Explica · El proceso de machine learning",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Aprender de ejemplos",
+          "body": "En <strong>machine learning</strong> (aprendizaje automático) no escribes las reglas: le das ejemplos a un algoritmo y él encuentra el patrón. Para filtrar correo no deseado, en lugar de programar mil condiciones le muestras miles de correos ya marcados como «spam» o «normal». Lo que resulta del entrenamiento se llama <strong>modelo</strong>. Las columnas que usa para decidir son las <strong>variables</strong> (<em>features</em>) y la respuesta que debe aprender es la <strong>etiqueta</strong> (<em>label</em>)."
+        },
+        {
+          "type": "concept",
+          "h": "Supervisado y no supervisado",
+          "body": "En el aprendizaje <strong>supervisado</strong> los ejemplos traen la respuesta correcta. Si la respuesta es una categoría (paga o no paga) es <strong>clasificación</strong>; si es un número (cuánto va a gastar) es <strong>regresión</strong>. En el <strong>no supervisado</strong> no hay respuestas: el algoritmo busca estructura por su cuenta, como agrupar a los huéspedes de un hotel en Mérida por la forma en que reservan. Saber cuál tienes depende de una sola pregunta: ¿tus datos históricos incluyen el resultado que quieres predecir?"
+        },
+        {
+          "type": "concept",
+          "h": "Entrenar y probar con datos distintos",
+          "body": "Los datos se dividen: una parte para <strong>entrenar</strong> y otra, que el modelo nunca ve, para <strong>probar</strong>. Es la diferencia entre estudiar con una guía y presentar un examen con preguntas nuevas. Si evalúas con las mismas preguntas que memorizó, sacará 10 y no sabrás si aprendió. Una división común es 80% para entrenar y 20% para probar, aunque no es una regla fija."
+        },
+        {
+          "type": "concept",
+          "h": "Sobreajuste: memorizar en vez de aprender",
+          "body": "El <strong>sobreajuste</strong> (<em>overfitting</em>) ocurre cuando el modelo se aprende hasta el ruido de los ejemplos y falla con casos nuevos. La señal es clara: resultado excelente en entrenamiento y malo en prueba. Lo contrario es el <strong>subajuste</strong> (<em>underfitting</em>): el modelo es tan simple que falla en los dos. Una aseguradora puede tener un modelo que acierta 99% con sus clientes de 2024 y 61% con los de este año: memorizó, no aprendió."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Un modelo con 99% de acierto en entrenamiento no es una buena noticia hasta que ves su resultado en prueba."
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres predecir cuántos litros de agua consumirá una fábrica el próximo mes, con historial de consumo. ¿Qué problema es?",
+          "options": [
+            "Regresión supervisada",
+            "Clasificación supervisada",
+            "Agrupamiento no supervisado",
+            "Análisis descriptivo"
+          ],
+          "correct": 0,
+          "explanation": "La respuesta es un número y el historial la incluye: supervisado y de regresión.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un modelo acierta 98% en entrenamiento y 63% en prueba. ¿Qué pasa?",
+          "options": [
+            "Subajuste: es demasiado simple",
+            "Funciona bien, el 98% es lo que cuenta",
+            "Los datos de prueba están mal",
+            "Sobreajuste: memorizó los ejemplos"
+          ],
+          "correct": 3,
+          "explanation": "La brecha grande entre entrenamiento y prueba es la firma del sobreajuste. Con subajuste fallaría en los dos.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "title": "Caso a resolver · Las cancelaciones de una escuela de idiomas",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Una escuela de idiomas pierde alumnos",
+          "body": "Una escuela de inglés en Guadalajara pierde alumnos cada trimestre. La directora te da cuatro años de inscripciones, asistencias y pagos, y sabe quién canceló y quién no. Te dice: «Quiero inteligencia artificial para que ya no se vayan». Tienes que convertir eso en un proyecto."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es el primer paso?",
+          "options": [
+            "Entrenar una red neuronal con todo",
+            "Definir qué decisión se tomará y cómo se medirá",
+            "Comprar una herramienta de visualización",
+            "Pedir diez años de datos"
+          ],
+          "correct": 1,
+          "explanation": "Hace falta aterrizar la petición: por ejemplo, a qué alumnos llamar cada semana y cuántas cancelaciones se evitan.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Predecir quién va a cancelar con este historial es un problema de…",
+          "options": [
+            "Regresión",
+            "Agrupamiento",
+            "Clasificación supervisada",
+            "Análisis prescriptivo"
+          ],
+          "correct": 2,
+          "explanation": "Hay historial con la respuesta (canceló o no) y la respuesta es una categoría.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "El modelo da la lista de alumnos en riesgo. ¿Qué lo vuelve prescriptivo?",
+          "options": [
+            "Decir a quién llamar primero y qué ofrecerle",
+            "Subir su acierto a 95%",
+            "Graficar la lista en un tablero",
+            "Repetirlo cada mes"
+          ],
+          "correct": 0,
+          "explanation": "Pasa de «quién probablemente se va» a «qué conviene hacer», considerando costo y capacidad del equipo.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explica la diferencia entre los cuatro tipos de análisis usando un solo negocio como ejemplo.",
+          "hint": "Dos miran hacia atrás y dos hacia adelante.",
+          "keywords": [
+            "descriptivo",
+            "diagnóstico",
+            "predictivo",
+            "prescriptivo"
+          ],
+          "model": "Imagina una cadena de farmacias. El análisis <strong>descriptivo</strong> dice qué pasó: la venta de antigripales subió 30% en noviembre. El <strong>diagnóstico</strong> busca por qué: el aumento viene de las ciudades donde bajó la temperatura. El <strong>predictivo</strong> estima qué es probable que pase: en enero se venderán cerca de 9,000 cajas. El <strong>prescriptivo</strong> recomienda qué hacer: surtir 10,000 y mandarlas primero al norte. Los dos primeros miran al pasado y los dos últimos al futuro, y cada uno se apoya en el anterior.",
+          "explanation": "Si puedes contarlo con un negocio que conoces, ya lo dominas."
+        },
+        {
+          "type": "recall",
+          "q": "Un compañero presume un modelo con 99% de acierto, medido con los mismos datos que usó para entrenarlo. ¿Qué le dices?",
+          "hint": "Piensa en estudiar con la guía y presentar otro examen.",
+          "keywords": [
+            "sobreajuste",
+            "entrenamiento",
+            "prueba"
+          ],
+          "model": "Le digo que ese 99% todavía no significa nada, porque lo midió con los datos de <strong>entrenamiento</strong>. Es como calificar un examen con las mismas preguntas de la guía: puede haber memorizado. Hay que apartar una parte de los datos como <strong>prueba</strong>, que el modelo no vea nunca, y medir ahí. Si el acierto se desploma, hay <strong>sobreajuste</strong>: se aprendió hasta el ruido de los ejemplos. Lo que importa es cómo responde ante casos nuevos.",
+          "explanation": "La comparación entre entrenamiento y prueba es la revisión más útil que puedes pedirle a cualquiera que te venda un modelo."
+        },
+        {
+          "type": "recall",
+          "q": "Describe el proceso de ciencia de datos de principio a fin y por qué se dice que es un ciclo.",
+          "hint": "Son seis pasos y el primero no toca los datos.",
+          "keywords": [
+            "pregunta",
+            "limpiar",
+            "explorar",
+            "modelo"
+          ],
+          "model": "Empieza con una <strong>pregunta</strong> ligada a una decisión. Después se obtienen los datos y hay que <strong>limpiar</strong> duplicados, formatos y huecos, que suele ser lo más tardado. Luego toca <strong>explorar</strong> con gráficas para detectar errores y pistas. Con eso se construye y evalúa un <strong>modelo</strong>, se comunica el resultado y se pone en uso. Es un ciclo porque cada etapa puede regresarte a otra, y porque la realidad cambia y el resultado se vigila después de entregarlo.",
+          "explanation": "Fíjate si mencionaste la pregunta antes que los datos: es el error más común."
+        }
+      ]
+    },
+    {
+      "id": "1.flash",
+      "title": "Flashcards del Módulo 1",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Análisis descriptivo",
+          "a": "Resume qué pasó: totales, promedios, tendencias."
+        },
+        {
+          "q": "Análisis diagnóstico",
+          "a": "Busca por qué pasó, comparando grupos o periodos."
+        },
+        {
+          "q": "Análisis predictivo",
+          "a": "Estima qué es probable que pase."
+        },
+        {
+          "q": "Análisis prescriptivo",
+          "a": "Recomienda qué acción conviene."
+        },
+        {
+          "q": "Sesgo de selección",
+          "a": "La muestra deja fuera a una parte de la población y distorsiona el resultado."
+        },
+        {
+          "q": "EDA (análisis exploratorio)",
+          "a": "Mirar los datos con gráficas y resúmenes antes de modelar."
+        },
+        {
+          "q": "Primer paso de un proyecto de datos",
+          "a": "Definir la pregunta: qué se decide y cómo se mide."
+        },
+        {
+          "q": "Aprendizaje supervisado",
+          "a": "Los ejemplos incluyen la respuesta correcta (etiqueta)."
+        },
+        {
+          "q": "Aprendizaje no supervisado",
+          "a": "No hay etiquetas; el algoritmo busca grupos o estructura."
+        },
+        {
+          "q": "Clasificación vs regresión",
+          "a": "Clasificación predice una categoría; regresión, un número."
+        },
+        {
+          "q": "Sobreajuste",
+          "a": "Excelente en entrenamiento y malo en prueba: memorizó."
+        },
+        {
+          "q": "Subajuste",
+          "a": "Demasiado simple: falla en entrenamiento y en prueba."
+        }
+      ]
+    }
+  ]
+}

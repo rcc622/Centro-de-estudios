@@ -1,0 +1,102 @@
+{
+  "title": "Quiz de unidad · Módulo 3",
+  "passingScore": 80,
+  "questions": [
+    {
+      "q": "¿Qué medida se ve más afectada por un valor atípico?",
+      "options": [
+        "La mediana",
+        "La moda",
+        "La media",
+        "Ninguna"
+      ],
+      "correct": 2,
+      "explanation": "La media usa todos los valores, así que uno extremo la jala.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Datos: 4, 5, 6, 7, 78. ¿Cuál es la mediana?",
+      "options": [
+        "6",
+        "20",
+        "7",
+        "5"
+      ],
+      "correct": 0,
+      "explanation": "Ordenados, el de en medio es 6. La media es 20 por culpa del 78.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Dos máquinas promedian 500 g. A tiene desviación 2 y B tiene 20. ¿Cuál prefieres para cumplir el peso?",
+      "options": [
+        "B, por variada",
+        "Cualquiera",
+        "Ninguna",
+        "A, por consistente"
+      ],
+      "correct": 3,
+      "explanation": "Menos dispersión significa más control sobre cada pieza.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "En una distribución normal, ¿qué porcentaje cae a menos de una desviación de la media?",
+      "options": [
+        "50%",
+        "68%",
+        "95%",
+        "99.7%"
+      ],
+      "correct": 1,
+      "explanation": "Es el primer número de la regla 68-95-99.7.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Datos [3, 2] y pesos [5, 10]. ¿Cuál es el producto punto?",
+      "options": [
+        "20",
+        "50",
+        "35",
+        "150"
+      ],
+      "correct": 2,
+      "explanation": "3×5 + 2×10 = 15 + 20 = 35.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "¿Qué logra aumentar el tamaño de una muestra aleatoria?",
+      "options": [
+        "Un intervalo de confianza más angosto",
+        "Eliminar los atípicos",
+        "Que la distribución sea normal",
+        "Un valor p de cero"
+      ],
+      "correct": 0,
+      "explanation": "Con más casos hay menos incertidumbre sobre el valor real.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un cambio sube las ventas 0.05% con p = 0.001. Lo correcto es decir que:",
+      "options": [
+        "El cambio es enorme",
+        "Es casualidad",
+        "El efecto es real pero quizá demasiado chico para importar",
+        "La muestra es muy pequeña"
+      ],
+      "correct": 2,
+      "explanation": "Significativo habla de evidencia, no de tamaño.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Saber programar y conocer el negocio, sin estadística, lleva a:",
+      "options": [
+        "Tableros feos",
+        "Resultados rápidos que pueden ser inválidos",
+        "Bases de datos lentas",
+        "Falta de datos"
+      ],
+      "correct": 1,
+      "explanation": "Es la zona peligrosa del cruce de disciplinas.",
+      "difficulty": "medium"
+    }
+  ]
+}

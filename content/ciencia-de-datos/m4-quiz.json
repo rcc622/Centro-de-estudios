@@ -1,0 +1,102 @@
+{
+  "title": "Quiz de unidad · Módulo 4",
+  "passingScore": 80,
+  "questions": [
+    {
+      "q": "Predecir cuántos minutos tardará una entrega es:",
+      "options": [
+        "Clasificación",
+        "Agrupamiento",
+        "Regresión",
+        "Reducción de dimensiones"
+      ],
+      "correct": 2,
+      "explanation": "La respuesta es un número.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Con costo = 200 + 35 × kilómetros, ¿cuánto cuesta un viaje de 10 km?",
+      "options": [
+        "550",
+        "350",
+        "235",
+        "2,350"
+      ],
+      "correct": 0,
+      "explanation": "200 + 35×10 = 550.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Cuál correlación es más fuerte?",
+      "options": [
+        "0.60",
+        "0.10",
+        "0.75",
+        "−0.90"
+      ],
+      "correct": 3,
+      "explanation": "La fuerza se mide por el tamaño, sin importar el signo.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Con r = 0.5 en una regresión de una variable, la recta explica:",
+      "options": [
+        "50% de la variación",
+        "25% de la variación",
+        "5% de la variación",
+        "75% de la variación"
+      ],
+      "correct": 1,
+      "explanation": "R² = 0.5² = 0.25.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "K-means necesita que tú definas:",
+      "options": [
+        "Las etiquetas",
+        "La pendiente",
+        "El número de grupos",
+        "El valor p"
+      ],
+      "correct": 2,
+      "explanation": "La k es el número de grupos y la elige quien analiza.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Agregas 15 variables irrelevantes y la R² de entrenamiento sube. ¿Qué concluyes?",
+      "options": [
+        "Nada todavía: siempre sube; hay que ver la prueba",
+        "El modelo mejoró",
+        "Las variables son causales",
+        "Hay que quitar el intercepto"
+      ],
+      "correct": 0,
+      "explanation": "La R² de entrenamiento no baja al agregar variables, sirvan o no.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Peso en kilos y peso en libras en el mismo modelo provocan:",
+      "options": [
+        "Extrapolación",
+        "Subajuste",
+        "Un valor atípico",
+        "Multicolinealidad"
+      ],
+      "correct": 3,
+      "explanation": "Dicen exactamente lo mismo, así que el modelo no sabe a cuál darle el crédito.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "La mejor evidencia de que un anuncio causó más ventas es:",
+      "options": [
+        "Una correlación de 0.9",
+        "Un experimento con grupos al azar",
+        "Una R² alta",
+        "La opinión del equipo"
+      ],
+      "correct": 1,
+      "explanation": "Asignar al azar iguala lo demás y aísla el efecto del anuncio.",
+      "difficulty": "medium"
+    }
+  ]
+}

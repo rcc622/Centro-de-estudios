@@ -1,0 +1,472 @@
+{
+  "id": "m4",
+  "title": "Módulo 4 — Métodos y regresión",
+  "sections": {
+    "b1": {
+      "ico": "🗂️",
+      "title": "Bloque 1",
+      "sub": "El mapa de los métodos"
+    },
+    "b2": {
+      "ico": "📐",
+      "title": "Bloque 2",
+      "sub": "Regresión lineal y correlación"
+    },
+    "b3": {
+      "ico": "🚧",
+      "title": "Bloque 3",
+      "sub": "Cuándo no confiar en la recta"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, recall y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "Explica · El mapa de los métodos",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Primero la pregunta, luego el método",
+          "body": "Hay decenas de algoritmos, pero casi todos resuelven una de cuatro tareas. <strong>Regresión</strong>: predecir un número. <strong>Clasificación</strong>: predecir una categoría. <strong>Agrupamiento</strong> (<em>clustering</em>): encontrar grupos parecidos sin saber cuáles son. <strong>Reducción de dimensiones</strong>: resumir muchas columnas en pocas. Si identificas la tarea, la lista de candidatos se reduce a tres o cuatro. Elegir el algoritmo de moda antes de saber la tarea es empezar por el final."
+        },
+        {
+          "type": "concept",
+          "h": "Regresión y clasificación en la práctica",
+          "body": "Una inmobiliaria en Cancún que estima en cuánto se venderá un departamento hace regresión. La misma inmobiliaria, si quiere saber si un prospecto va a comprar o no, hace clasificación. Los datos de entrada pueden ser casi los mismos; cambia la respuesta. Un detalle que confunde: la <strong>regresión logística</strong> lleva «regresión» en el nombre, pero se usa para clasificar, porque su salida es la probabilidad de pertenecer a una categoría."
+        },
+        {
+          "type": "concept",
+          "h": "Agrupar: el ejemplo de k-means",
+          "body": "<strong>K-means</strong> es el algoritmo de agrupamiento más conocido. Tú le dices cuántos grupos quieres (la k) y él coloca ese número de centros, asigna cada punto al más cercano, recalcula los centros y repite hasta que casi nada cambia. Una cadena de cines puede descubrir así tres públicos: familias de fin de semana, parejas de noche y gente que va sola entre semana. El algoritmo entrega grupos; ponerles nombre y decidir qué hacer con ellos es trabajo humano."
+        },
+        {
+          "type": "kvtable",
+          "h": "Tarea y candidatos",
+          "rows": [
+            [
+              "Predecir un número",
+              "Regresión lineal, árboles, bosques, redes"
+            ],
+            [
+              "Predecir una categoría",
+              "Regresión logística, SVM, árboles, bosques, redes"
+            ],
+            [
+              "Encontrar grupos",
+              "K-means"
+            ],
+            [
+              "Resumir columnas",
+              "PCA"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres saber si una transacción con tarjeta es fraude o no. ¿Qué tarea es?",
+          "options": [
+            "Clasificación",
+            "Regresión",
+            "Agrupamiento",
+            "Reducción de dimensiones"
+          ],
+          "correct": 0,
+          "explanation": "La respuesta es una categoría: fraude o no fraude.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Para qué se usa la regresión logística?",
+          "options": [
+            "Predecir un precio",
+            "Reducir columnas",
+            "Estimar la probabilidad de una categoría",
+            "Agrupar sin etiquetas"
+          ],
+          "correct": 2,
+          "explanation": "A pesar del nombre, es un método de clasificación.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Explica · La regresión lineal",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Una recta que resume una relación",
+          "body": "La <strong>regresión lineal</strong> busca la recta que mejor describe cómo cambia una cosa cuando cambia otra. Se escribe <strong>y = a + b·x</strong>. Una heladería en Hermosillo mide temperatura y ventas durante el verano y encuentra: ventas = 40 + 12 × temperatura. A 30 grados estima 40 + 360 = 400 helados. La <strong>y</strong> es lo que predices (variable dependiente) y la <strong>x</strong> es lo que usas para predecir (variable independiente)."
+        },
+        {
+          "type": "concept",
+          "h": "Qué significa «la mejor recta»",
+          "body": "Ninguna recta pasa por todos los puntos. A la diferencia entre el valor real y el estimado se le llama <strong>residuo</strong>. El método más común, <strong>mínimos cuadrados</strong>, elige la recta que hace más chica la suma de los residuos elevados al cuadrado. Se elevan al cuadrado por dos razones: para que los errores hacia arriba y hacia abajo no se cancelen, y para castigar más los errores grandes. Por eso un solo punto muy lejano puede jalar la recta."
+        },
+        {
+          "type": "concept",
+          "h": "Más de una variable",
+          "body": "Las ventas también dependen de si es fin de semana o si hay feria. La <strong>regresión múltiple</strong> agrega variables: y = a + b₁·x₁ + b₂·x₂. Cada coeficiente se lee «manteniendo lo demás igual». Es la misma suma con pesos del producto punto. Agregar variables siempre mejora el ajuste con los datos que ya tienes, aunque sean inútiles, así que hay que comprobar con datos de prueba si de verdad ayudan."
+        },
+        {
+          "type": "mcq",
+          "q": "Con ventas = 40 + 12 × temperatura, ¿cuántos helados estimas a 25 grados?",
+          "options": [
+            "300",
+            "340",
+            "65",
+            "480"
+          ],
+          "correct": 1,
+          "explanation": "40 + 12×25 = 40 + 300 = 340.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Por qué se elevan los residuos al cuadrado?",
+          "options": [
+            "Para convertirlos en porcentaje",
+            "Para acelerar el cálculo",
+            "Para ignorar los atípicos",
+            "Para que no se cancelen y pesen más los errores grandes"
+          ],
+          "correct": 3,
+          "explanation": "Sin el cuadrado, un error de +10 y uno de −10 sumarían cero.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Explica · Correlación",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Un número entre −1 y 1",
+          "body": "El <strong>coeficiente de correlación</strong> (r) mide qué tan juntas se mueven dos variables en línea recta. Cerca de <strong>1</strong>, cuando una sube la otra sube. Cerca de <strong>−1</strong>, cuando una sube la otra baja. Cerca de <strong>0</strong>, no hay relación lineal. Entre horas de entrenamiento y tiempo en un maratón esperarías una r negativa: más horas, menos minutos. El signo dice la dirección y el tamaño dice la fuerza."
+        },
+        {
+          "type": "concept",
+          "h": "Correlación no es causalidad",
+          "body": "Que dos cosas se muevan juntas no prueba que una cause la otra. En la playa, los helados vendidos y los rescates de nadadores suben al mismo tiempo. Los helados no ahogan a nadie: el calor lleva más gente a comprar y a nadar. A esa tercera variable se le llama <strong>variable de confusión</strong>. Para probar causa hace falta un <strong>experimento</strong>, donde se cambia una cosa y se deja igual lo demás, idealmente con grupos asignados al azar."
+        },
+        {
+          "type": "concept",
+          "h": "R cuadrada",
+          "body": "Si elevas r al cuadrado obtienes la <strong>R²</strong> de una regresión con una sola variable: qué parte de la variación queda explicada por la recta. Con r = 0.8, R² es 0.64: la temperatura explica 64% de los cambios en ventas y el 36% restante viene de otras cosas. Una R² alta no garantiza un buen modelo, y una baja puede ser útil: en conducta humana, explicar 30% ya es valioso."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Una r de 0 no significa «no hay relación». Puede haber una curva perfecta que la correlación lineal no ve."
+        },
+        {
+          "type": "mcq",
+          "q": "Entre precio y unidades vendidas hay r = −0.85. ¿Cómo se lee?",
+          "options": [
+            "No hay relación",
+            "A mayor precio, más ventas",
+            "El precio causa 85% de las ventas",
+            "Relación fuerte: a mayor precio, menos ventas"
+          ],
+          "correct": 3,
+          "explanation": "El signo negativo indica direcciones opuestas y 0.85 es una relación fuerte. No prueba causa.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Las ciudades con más bomberos tienen más incendios. ¿Cuál es la explicación más probable?",
+          "options": [
+            "Los bomberos provocan incendios",
+            "El tamaño de la ciudad influye en las dos",
+            "Hay un error en los datos",
+            "La correlación es cero"
+          ],
+          "correct": 1,
+          "explanation": "El tamaño de la ciudad es la variable de confusión.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "Explica · El coeficiente de regresión",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La pendiente dice cuánto",
+          "body": "El <strong>coeficiente de regresión</strong> (la b) es la <strong>pendiente</strong>: cuánto cambia y por cada unidad de x. En la heladería, 12 significa que cada grado adicional se asocia con 12 helados más. La correlación te dice qué tan firme es la relación; el coeficiente te dice de qué tamaño es. Puedes tener una relación muy firme con un efecto diminuto, o un efecto enorme que varía mucho de un caso a otro."
+        },
+        {
+          "type": "concept",
+          "h": "El intercepto y las unidades",
+          "body": "La <strong>a</strong> es el <strong>intercepto</strong>: el valor de y cuando x es cero. A veces tiene sentido y a veces es solo un ajuste de la recta: nadie vende helados a cero grados en Hermosillo. El coeficiente depende de las <strong>unidades</strong>. Si mides la distancia en metros en lugar de kilómetros, el número se divide entre mil y el modelo es idéntico. Por eso no se comparan coeficientes crudos para decidir qué variable pesa más; primero se ponen todas en la misma escala."
+        },
+        {
+          "type": "kvtable",
+          "h": "Correlación y coeficiente",
+          "rows": [
+            [
+              "r (correlación)",
+              "De −1 a 1, sin unidades: fuerza y dirección"
+            ],
+            [
+              "b (coeficiente)",
+              "Cualquier número, con unidades: cuánto cambia y"
+            ],
+            [
+              "a (intercepto)",
+              "Valor de y cuando x vale cero"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "En un modelo de renta, el coeficiente de metros cuadrados es 180 pesos. ¿Qué significa?",
+          "options": [
+            "Cada metro extra se asocia con 180 pesos más de renta",
+            "La renta mínima es 180",
+            "Explica 180% de la renta",
+            "Hay 180 departamentos"
+          ],
+          "correct": 0,
+          "explanation": "Es la pendiente: pesos por cada metro adicional, con lo demás igual.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "El coeficiente de «edad» es 0.5 y el de «ingreso en pesos» es 0.002. ¿Pesa más la edad?",
+          "options": [
+            "Sí, su número es mayor",
+            "No, nunca importa la edad",
+            "No se sabe: están en escalas distintas",
+            "Sí, porque es más confiable"
+          ],
+          "correct": 2,
+          "explanation": "Un año y un peso no son comparables. Hay que estandarizar antes de comparar.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "Explica · Los límites de la regresión",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "No todo es una recta",
+          "body": "La regresión lineal supone que el cambio es parejo. Pero el efecto de la publicidad se agota: los primeros 10,000 pesos traen muchos clientes y los siguientes, menos. Si los puntos forman una curva, la recta se equivoca de forma ordenada: se queda corta en medio y se pasa en los extremos. La forma más sencilla de notarlo es graficar los <strong>residuos</strong>. Si se ven como una nube sin forma, vas bien. Si dibujan una curva, falta algo."
+        },
+        {
+          "type": "concept",
+          "h": "Extrapolar es adivinar",
+          "body": "<strong>Extrapolar</strong> es usar el modelo fuera del rango de datos con que se construyó. Si la heladería midió entre 20 y 42 grados, estimar las ventas a 60 no tiene sentido: a esa temperatura nadie sale. Un bebé crece unos 25 centímetros en su primer año; con esa recta, a los 30 mediría casi 8 metros. El modelo no avisa cuando te sales del rango. Esa revisión te toca a ti."
+        },
+        {
+          "type": "concept",
+          "h": "Atípicos y variables repetidas",
+          "body": "Un <strong>valor atípico</strong> puede girar la recta completa, así que conviene investigarlo: quizá es un error de captura o quizá es el caso más interesante. Otro problema es la <strong>multicolinealidad</strong>: dos variables que dicen casi lo mismo, como metros cuadrados y número de cuartos. El modelo no sabe a cuál darle el crédito y los coeficientes se vuelven inestables, aunque la predicción siga siendo buena."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Grafica siempre los datos antes de creerle a la recta. Dos conjuntos con la misma R² pueden verse completamente distintos."
+        },
+        {
+          "type": "mcq",
+          "q": "Un modelo hecho con casas de 60 a 200 m² se usa para valuar una de 1,500 m². ¿Cuál es el problema?",
+          "options": [
+            "Multicolinealidad",
+            "Extrapolación",
+            "R² baja",
+            "Falta de intercepto"
+          ],
+          "correct": 1,
+          "explanation": "Está muy fuera del rango con que se construyó.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Los residuos dibujan una U. ¿Qué indica?",
+          "options": [
+            "La relación no es lineal",
+            "El modelo es perfecto",
+            "Hay pocos datos",
+            "La correlación es 1"
+          ],
+          "correct": 0,
+          "explanation": "Un patrón en los residuos dice que la recta no captó la forma real.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "4.6",
+      "title": "Caso a resolver · La agencia de renta de autos",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "¿Cuánto cobrar por un auto usado?",
+          "body": "Una agencia de autos en Mérida quiere vender su flotilla. Tiene 800 ventas anteriores con kilometraje y precio, entre 20,000 y 120,000 km. La regresión da: precio = 310,000 − 1.5 × kilómetros, con r = −0.9."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué precio estimas para un auto con 80,000 km?",
+          "options": [
+            "190,000",
+            "120,000",
+            "230,000",
+            "309,880"
+          ],
+          "correct": 0,
+          "explanation": "310,000 − 1.5 × 80,000 = 310,000 − 120,000 = 190,000.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué parte de la variación del precio explica el kilometraje?",
+          "options": [
+            "90%",
+            "−90%",
+            "81%",
+            "1.5%"
+          ],
+          "correct": 2,
+          "explanation": "R² = (−0.9)² = 0.81.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "El gerente quiere valuar un auto con 250,000 km. ¿Qué le dices?",
+          "options": [
+            "Que vale cero",
+            "Que la fórmula no aplica: está fuera del rango medido",
+            "Que use el intercepto",
+            "Que el precio será negativo"
+          ],
+          "correct": 1,
+          "explanation": "La fórmula daría −65,000. Es el ejemplo perfecto de por qué no se extrapola.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "4.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explica con un ejemplo propio por qué correlación no es causalidad y cómo probarías la causa.",
+          "hint": "Busca una tercera variable.",
+          "keywords": [
+            "tercera variable",
+            "experimento",
+            "al azar"
+          ],
+          "model": "Dos cosas pueden moverse juntas sin que una provoque la otra. Los helados y los rescates en la playa suben al mismo tiempo, pero los explica una <strong>tercera variable</strong>: el calor. Si prohíbo los helados, los rescates siguen igual. Para probar causa hago un <strong>experimento</strong>: cambio una sola cosa en un grupo elegido <strong>al azar</strong>, dejo otro grupo igual y comparo. Si la diferencia aparece solo donde cambié algo, ya tengo evidencia de causa.",
+          "explanation": "Antes de decir «esto provocó aquello», busca qué más cambió."
+        },
+        {
+          "type": "recall",
+          "q": "¿Qué diferencia hay entre el coeficiente de correlación y el coeficiente de regresión?",
+          "hint": "Uno mide firmeza y el otro tamaño.",
+          "keywords": [
+            "fuerza",
+            "pendiente",
+            "unidades"
+          ],
+          "model": "La correlación va de −1 a 1 y mide la <strong>fuerza</strong> y la dirección de una relación en línea recta. No tiene <strong>unidades</strong>, así que no dice cuánto cambia nada. El coeficiente de regresión es la <strong>pendiente</strong> de la recta: cuánto cambia el resultado por cada unidad de la otra variable. En una heladería, r = 0.9 dice que la relación con el calor es muy firme, y un coeficiente de 12 dice que cada grado trae unos 12 helados más. Necesitas los dos para contar la historia.",
+          "explanation": "Si te dan solo r, pregunta de qué tamaño es el efecto."
+        },
+        {
+          "type": "recall",
+          "q": "Un colega te presenta una regresión con R² de 0.95. ¿Qué revisas antes de creerle?",
+          "hint": "Forma, rango, puntos raros y datos nuevos.",
+          "keywords": [
+            "residuos",
+            "rango",
+            "atípicos",
+            "prueba"
+          ],
+          "model": "Primero pido la gráfica de puntos y la de <strong>residuos</strong>: si dibujan una curva, la relación no es recta. Después pregunto con qué <strong>rango</strong> de datos se hizo, para no usarla fuera de ahí. Reviso si hay valores <strong>atípicos</strong> que estén jalando la recta. También veo si agregaron muchas variables, porque eso sube la R² aunque no ayuden. Y al final pido el resultado con datos de <strong>prueba</strong>, que es donde se ve si de verdad predice.",
+          "explanation": "Una R² alta es el inicio de las preguntas, no el final."
+        }
+      ]
+    },
+    {
+      "id": "4.flash",
+      "title": "Flashcards del Módulo 4",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Las 4 tareas",
+          "a": "Regresión, clasificación, agrupamiento y reducción de dimensiones."
+        },
+        {
+          "q": "K-means",
+          "a": "Agrupa en k grupos alrededor de centros que se van ajustando."
+        },
+        {
+          "q": "Regresión logística",
+          "a": "Clasifica: estima la probabilidad de una categoría."
+        },
+        {
+          "q": "y = a + b·x",
+          "a": "a es el intercepto; b, la pendiente."
+        },
+        {
+          "q": "Residuo",
+          "a": "Valor real menos valor estimado."
+        },
+        {
+          "q": "Mínimos cuadrados",
+          "a": "Elige la recta con menor suma de residuos al cuadrado."
+        },
+        {
+          "q": "Coeficiente de correlación (r)",
+          "a": "De −1 a 1: fuerza y dirección de la relación lineal."
+        },
+        {
+          "q": "Variable de confusión",
+          "a": "Tercera variable que mueve a las otras dos."
+        },
+        {
+          "q": "R²",
+          "a": "Parte de la variación que explica el modelo."
+        },
+        {
+          "q": "Coeficiente de regresión",
+          "a": "Cuánto cambia y por cada unidad de x."
+        },
+        {
+          "q": "Extrapolar",
+          "a": "Usar el modelo fuera del rango de datos: poco confiable."
+        },
+        {
+          "q": "Multicolinealidad",
+          "a": "Dos variables dicen casi lo mismo y los coeficientes se vuelven inestables."
+        }
+      ]
+    }
+  ]
+}

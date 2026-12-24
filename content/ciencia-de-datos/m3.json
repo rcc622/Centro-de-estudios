@@ -1,0 +1,393 @@
+{
+  "id": "m3",
+  "title": "Módulo 3 — Las matemáticas detrás",
+  "sections": {
+    "b1": {
+      "ico": "🧩",
+      "title": "Bloque 1",
+      "sub": "Las disciplinas y el álgebra lineal"
+    },
+    "b2": {
+      "ico": "📏",
+      "title": "Bloque 2",
+      "sub": "Centro, dispersión y distribución"
+    },
+    "b3": {
+      "ico": "🎲",
+      "title": "Bloque 3",
+      "sub": "De la muestra a la población"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, recall y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Explica · Las disciplinas que se cruzan",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Un cruce de tres mundos",
+          "body": "La ciencia de datos vive donde se cruzan tres disciplinas: <strong>matemáticas y estadística</strong>, <strong>computación</strong> y <strong>conocimiento del área</strong> donde se aplica. Cada cruce de dos tiene su nombre. Computación con matemáticas da machine learning. Matemáticas con conocimiento del área es la investigación tradicional. Y computación con conocimiento del área, sin estadística, es la zona peligrosa: gente que saca resultados muy rápido sin saber si son válidos."
+        },
+        {
+          "type": "concept",
+          "h": "Por qué importa la parte matemática",
+          "body": "No necesitas demostrar teoremas para trabajar con datos, pero sí entender qué hace la herramienta. Un productor de aguacate en Uruapan puede correr un modelo con tres líneas de código. Si no sabe leer la dispersión, puede creer que el promedio de 8 toneladas por hectárea describe a todas sus parcelas, cuando la mitad da 4 y la otra mitad da 12. La matemática te protege de conclusiones que se ven bien y son falsas."
+        },
+        {
+          "type": "kvtable",
+          "h": "Quién hace qué",
+          "rows": [
+            [
+              "Analista de datos",
+              "Reportes, consultas y tableros: qué pasó y por qué"
+            ],
+            [
+              "Científico de datos",
+              "Modelos y experimentos: qué puede pasar"
+            ],
+            [
+              "Ingeniero de datos",
+              "Tuberías y bases: que el dato llegue limpio y a tiempo"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "q": "Alguien programa muy bien y conoce el negocio, pero no sabe estadística. ¿Cuál es su mayor riesgo?",
+          "options": [
+            "No poder abrir los datos",
+            "Sacar conclusiones inválidas sin darse cuenta",
+            "Tardar demasiado",
+            "No entender a la gerencia"
+          ],
+          "correct": 1,
+          "explanation": "Produce resultados rápido, pero no distingue un patrón real de una casualidad.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Explica · Álgebra lineal sin miedo",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Vectores: una fila con sentido",
+          "body": "Un <strong>vector</strong> es una lista ordenada de números que describe algo. Una casa en venta puede ser [120, 3, 2, 15]: metros, recámaras, baños y años. Así la «ve» un modelo. Como cada casa es un punto en un espacio de cuatro dimensiones, se puede medir la <strong>distancia</strong> entre dos: si están cerca, se parecen. Muchos sistemas de recomendación parten de esa idea: te muestran lo que está cerca de lo que ya te gustó."
+        },
+        {
+          "type": "concept",
+          "h": "Matrices: la tabla completa",
+          "body": "Una <strong>matriz</strong> es un rectángulo de números: apilas los vectores y tienes toda la tabla. Mil casas con cuatro datos forman una matriz de 1,000 por 4. Una foto en blanco y negro también es una matriz, donde cada número es el brillo de un punto. La ventaja es que la computadora opera la matriz entera de un solo golpe en lugar de ir casilla por casilla, y por eso puede procesar millones de datos en segundos."
+        },
+        {
+          "type": "concept",
+          "h": "Producto punto: una suma con pesos",
+          "body": "La operación que más se repite es el <strong>producto punto</strong>: multiplicas cada dato por un peso y sumas todo. Si una casa es [120, 3] y los pesos son [15, 80], el resultado es 120×15 + 3×80 = 2,040, que serían miles de pesos de precio estimado. Eso es, en el fondo, una regresión lineal. Y una red neuronal repite esa misma cuenta miles de veces. Entender esta suma ponderada te abre la puerta a casi todos los modelos."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Cuando leas «vector», piensa en una fila. Cuando leas «matriz», piensa en la tabla."
+        },
+        {
+          "type": "mcq",
+          "q": "Con los datos [2, 5] y los pesos [10, 4], ¿cuánto vale el producto punto?",
+          "options": [
+            "40",
+            "21",
+            "70",
+            "60"
+          ],
+          "correct": 0,
+          "explanation": "2×10 + 5×4 = 20 + 20 = 40.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo «ve» una computadora una foto en blanco y negro?",
+          "options": [
+            "Como un texto",
+            "Como un solo promedio",
+            "Como una matriz de niveles de brillo",
+            "Como una consulta SQL"
+          ],
+          "correct": 2,
+          "explanation": "Cada punto de la imagen es un número y juntos forman una matriz.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Explica · Centro y dispersión",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Media y mediana",
+          "body": "La <strong>media</strong> es el promedio: sumas y divides. La <strong>mediana</strong> es el valor de en medio cuando ordenas los datos. Imagina una oficina donde nueve personas ganan 15,000 pesos y el dueño gana 500,000. La media es 63,500, un sueldo que nadie recibe. La mediana es 15,000 y describe mejor a la oficina. Cuando hay <strong>valores atípicos</strong> (<em>outliers</em>, datos muy alejados del resto), la mediana resiste y la media se deja arrastrar."
+        },
+        {
+          "type": "concept",
+          "h": "Desviación estándar",
+          "body": "La <strong>desviación estándar</strong> mide qué tan lejos del promedio suelen estar los datos. Dos rutas de reparto pueden promediar 30 minutos: una tarda siempre entre 28 y 32; la otra, entre 10 y 60. El promedio es igual, pero solo con la primera puedes prometer una hora de entrega. La desviación chica significa consistencia; la grande, sorpresas. Un promedio sin su dispersión cuenta la mitad de la historia."
+        },
+        {
+          "type": "concept",
+          "h": "La distribución normal",
+          "body": "Muchas medidas forman una <strong>distribución normal</strong>, la famosa campana: casi todos cerca del centro y pocos en los extremos. En ella se cumple una regla útil: cerca de <strong>68%</strong> de los datos cae a menos de una desviación estándar de la media, <strong>95%</strong> a menos de dos y <strong>99.7%</strong> a menos de tres. Si una máquina llena botellas de 600 ml con desviación de 5, alrededor de 95% tendrá entre 590 y 610. Una de 580 merece revisión."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "No todo es una campana. Ingresos, ventas por cliente y tiempos de espera suelen tener una cola larga hacia un lado."
+        },
+        {
+          "type": "mcq",
+          "q": "Los precios de renta de una zona incluyen tres penthouses carísimos. ¿Qué dato describe mejor la renta típica?",
+          "options": [
+            "La media",
+            "El valor máximo",
+            "La desviación estándar",
+            "La mediana"
+          ],
+          "correct": 3,
+          "explanation": "La mediana no se deja arrastrar por los valores atípicos.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un proceso normal tiene media 100 y desviación 10. ¿Entre qué valores cae cerca de 95%?",
+          "options": [
+            "90 y 110",
+            "80 y 120",
+            "70 y 130",
+            "95 y 105"
+          ],
+          "correct": 1,
+          "explanation": "95% cae a menos de dos desviaciones: 100 ± 20.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Explica · De la muestra a la población",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Población y muestra",
+          "body": "La <strong>población</strong> son todos los casos que te interesan; la <strong>muestra</strong> es la parte que sí puedes medir. Una cervecería no abre todas las botellas para probarlas: toma algunas. Lo decisivo es que la muestra se elija <strong>al azar</strong>, para que cada caso tenga oportunidad de entrar. Mil encuestas bien elegidas dicen más que cien mil respuestas de quienes tuvieron ganas de contestar. El tamaño ayuda, pero no arregla una mala selección."
+        },
+        {
+          "type": "concept",
+          "h": "Intervalo de confianza",
+          "body": "Como la muestra no es todo, el resultado lleva un margen. Un <strong>intervalo de confianza</strong> es el rango donde razonablemente está el valor real: «62% de los pacientes prefiere cita en línea, entre 59% y 65%, con 95% de confianza». Entre más grande la muestra, más angosto el rango. Si dos opciones quedan en 51% y 49% con un margen de 3 puntos, no hay ganador claro. Pide siempre el margen antes de celebrar una diferencia."
+        },
+        {
+          "type": "concept",
+          "h": "Significancia y valor p",
+          "body": "Para saber si una diferencia es real o suerte se usa una <strong>prueba de hipótesis</strong>. Parte de suponer que no hay diferencia. El <strong>valor p</strong> dice qué tan raro sería ver un resultado así, o más extremo, si ese supuesto fuera cierto. Por convención, menos de 0.05 se llama «estadísticamente significativo». Ojo: eso no dice que la diferencia sea grande ni importante. Un cambio de color puede subir las ventas 0.1% de forma significativa y no valer la pena."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "El valor p no es la probabilidad de que tu hipótesis sea cierta. Es qué tan raro sería el dato si no hubiera diferencia."
+        },
+        {
+          "type": "mcq",
+          "q": "Una prueba compara dos páginas: A vende 5.1% y B 5.3%, con valor p de 0.40. ¿Qué concluyes?",
+          "options": [
+            "B es mejor",
+            "A es mejor",
+            "No hay evidencia suficiente de una diferencia",
+            "La prueba se hizo mal"
+          ],
+          "correct": 2,
+          "explanation": "Un p de 0.40 indica que una diferencia así aparece seguido por puro azar.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué mejora más una muestra elegida solo entre voluntarios?",
+          "options": [
+            "Elegirla al azar",
+            "Duplicar su tamaño",
+            "Usar más decimales",
+            "Promediarla dos veces"
+          ],
+          "correct": 0,
+          "explanation": "Más voluntarios siguen siendo voluntarios. El problema es cómo se eligen.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "Caso a resolver · Los tiempos de una sala de urgencias",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "El promedio dice que todo va bien",
+          "body": "Un hospital en Tijuana presume una espera promedio de 35 minutos en urgencias. Las quejas, en cambio, van en aumento. Te dan una muestra de 400 pacientes elegidos al azar. La mediana es de 18 minutos y la desviación estándar es de 50."
+        },
+        {
+          "type": "mcq",
+          "q": "La media (35) es casi el doble de la mediana (18). ¿Qué indica?",
+          "options": [
+            "Un error de captura seguro",
+            "Que todos esperan 35 minutos",
+            "Que la distribución es una campana",
+            "Que unos pocos esperan muchísimo y jalan el promedio"
+          ],
+          "correct": 3,
+          "explanation": "Es la firma de una cola larga: la mayoría espera poco y una minoría espera demasiado.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué dato le muestras a la dirección para explicar las quejas?",
+          "options": [
+            "Solo el promedio",
+            "Cuántos pacientes pasan de 2 horas y a qué hora llegan",
+            "La suma de minutos",
+            "El paciente más rápido"
+          ],
+          "correct": 1,
+          "explanation": "El problema está en el extremo, así que hay que mostrar ese extremo y buscar cuándo ocurre.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "El hospital quiere resultados por turno, pero en la muestra solo hay 12 pacientes de madrugada. ¿Qué haces?",
+          "options": [
+            "Avisar que el margen es muy amplio y pedir más casos",
+            "Reportarlo igual que los demás",
+            "Borrar ese turno",
+            "Usar el promedio general"
+          ],
+          "correct": 0,
+          "explanation": "Con 12 casos el rango de incertidumbre es enorme. Se dice y se junta más información.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Una empresa presume un sueldo promedio alto. Explica por qué pedirías la mediana y la desviación estándar.",
+          "hint": "Piensa en un sueldo enorme entre muchos bajos.",
+          "keywords": [
+            "promedio",
+            "mediana",
+            "desviación estándar",
+            "valores atípicos"
+          ],
+          "model": "El <strong>promedio</strong> se deja arrastrar por los <strong>valores atípicos</strong>. Si nueve personas ganan 15,000 y el dueño 500,000, el promedio es 63,500 y nadie gana eso. La <strong>mediana</strong> es el valor de en medio al ordenar los datos y se queda en 15,000, que describe a la mayoría. La <strong>desviación estándar</strong> me dice qué tan separados están los sueldos: si es grande, hay mucha desigualdad. Con los tres datos entiendo la historia completa; con uno solo me pueden engañar.",
+          "explanation": "Úsalo la próxima vez que veas un promedio solo en un reporte."
+        },
+        {
+          "type": "recall",
+          "q": "Explica qué es un valor p a alguien que nunca ha estudiado estadística.",
+          "hint": "Empieza suponiendo que no hay diferencia.",
+          "keywords": [
+            "azar",
+            "diferencia",
+            "0.05"
+          ],
+          "model": "Imagina que pruebas dos recetas de pan y una vende un poco más. La pregunta es si la <strong>diferencia</strong> es real o puro <strong>azar</strong>. Supones que no hay diferencia y calculas qué tan raro sería ver un resultado como el tuyo o más extremo. Ese número es el valor p. Si es menor a <strong>0.05</strong>, sería raro que pasara solo por suerte, así que lo tomas como evidencia de que algo cambió. No te dice qué tan grande es el cambio ni si vale la pena.",
+          "explanation": "El error clásico es decir que p es la probabilidad de tener razón."
+        },
+        {
+          "type": "recall",
+          "q": "¿Por qué el álgebra lineal es útil para un modelo, si uno solo quiere predecir precios de casas?",
+          "hint": "Una fila es un vector.",
+          "keywords": [
+            "vector",
+            "matriz",
+            "pesos"
+          ],
+          "model": "Porque así se representan los datos. Cada casa es un <strong>vector</strong>: metros, recámaras, baños, antigüedad. Todas juntas forman una <strong>matriz</strong>. El modelo multiplica cada dato por unos <strong>pesos</strong> y suma, y esa suma es el precio estimado. Entrenar consiste en encontrar los pesos que dejan las estimaciones más cerca de los precios reales. La computadora opera toda la tabla a la vez, y por eso puede con miles de casas en segundos.",
+          "explanation": "La suma ponderada vuelve a aparecer en regresión y en redes neuronales."
+        }
+      ]
+    },
+    {
+      "id": "3.flash",
+      "title": "Flashcards del Módulo 3",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Las 3 disciplinas",
+          "a": "Matemáticas y estadística, computación y conocimiento del área."
+        },
+        {
+          "q": "Vector",
+          "a": "Lista ordenada de números que describe un caso (una fila)."
+        },
+        {
+          "q": "Matriz",
+          "a": "Rectángulo de números: la tabla completa."
+        },
+        {
+          "q": "Producto punto",
+          "a": "Multiplicar cada dato por su peso y sumar."
+        },
+        {
+          "q": "Media vs mediana",
+          "a": "Promedio vs valor de en medio; la mediana resiste a los atípicos."
+        },
+        {
+          "q": "Desviación estándar",
+          "a": "Qué tan lejos del promedio suelen estar los datos."
+        },
+        {
+          "q": "Regla 68-95-99.7",
+          "a": "% de datos a 1, 2 y 3 desviaciones de la media en una normal."
+        },
+        {
+          "q": "Valor atípico (outlier)",
+          "a": "Dato muy alejado del resto."
+        },
+        {
+          "q": "Población vs muestra",
+          "a": "Todos los casos vs la parte que mides."
+        },
+        {
+          "q": "Intervalo de confianza",
+          "a": "Rango razonable para el valor real."
+        },
+        {
+          "q": "Valor p",
+          "a": "Qué tan raro sería el resultado si no hubiera diferencia."
+        },
+        {
+          "q": "Significativo ≠ importante",
+          "a": "Una diferencia puede ser real y tan chica que no vale la pena."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "id": "m5",
+  "title": "Módulo 5 — Modelos de machine learning",
+  "sections": {
+    "b1": {
+      "ico": "✂️",
+      "title": "Bloque 1",
+      "sub": "SVM y PCA"
+    },
+    "b2": {
+      "ico": "🌳",
+      "title": "Bloque 2",
+      "sub": "Árboles y bosques"
+    },
+    "b3": {
+      "ico": "🧠",
+      "title": "Bloque 3",
+      "sub": "Redes neuronales y qué sigue"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del curso",
+      "sub": "Elegir modelo, caso, recall y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "Explica · SVM: la frontera más ancha",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Separar con el mayor margen",
+          "body": "Una <strong>máquina de vectores de soporte</strong> (SVM, <em>support vector machine</em>) clasifica trazando una frontera entre dos grupos. Imagina uvas y arándanos regados en una mesa según tamaño y dulzor. Hay muchas líneas que los separan; la SVM elige la que deja la <strong>calle más ancha</strong> entre ambos. A ese ancho se le llama <strong>margen</strong>. La idea es que una fruta nueva, un poco distinta, siga cayendo del lado correcto. Con dos variables la frontera es una línea; con más, se le llama <strong>hiperplano</strong>."
+        },
+        {
+          "type": "concept",
+          "h": "Los vectores de soporte",
+          "body": "La frontera depende solo de los puntos que quedan en la orilla de la calle: esos son los <strong>vectores de soporte</strong>. Puedes mover o quitar los demás y la línea no cambia. Es como marcar el límite entre dos terrenos: importan las cercas, no las casas del centro. Como los casos reales se enciman, se permite que algunos queden del lado equivocado. Un parámetro llamado <strong>C</strong> controla el trato: C alta castiga cada error y se arriesga a sobreajustar; C baja tolera errores a cambio de una calle más ancha."
+        },
+        {
+          "type": "concept",
+          "h": "El truco del kernel",
+          "body": "A veces ninguna recta sirve: un grupo rodea al otro, como un anillo alrededor de un punto. El <strong>kernel</strong> (función núcleo) permite trabajar como si los datos estuvieran en un espacio con más dimensiones, donde sí se separan con un plano. Es como levantar los puntos del centro de una servilleta: vistos desde arriba están mezclados, pero de lado ya hay una altura que los distingue. El más usado para curvas es el <strong>RBF</strong>."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "La SVM mide distancias. Si una variable va de 0 a 1 y otra de 0 a 100,000, la segunda manda. Escala los datos antes."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué puntos definen la frontera de una SVM?",
+          "options": [
+            "Todos por igual",
+            "Los del centro de cada grupo",
+            "Los que quedan en la orilla del margen",
+            "Los más lejanos"
+          ],
+          "correct": 2,
+          "explanation": "Son los vectores de soporte. Mover los demás no cambia la frontera.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un grupo rodea por completo al otro. ¿Qué usarías en la SVM?",
+          "options": [
+            "Un kernel como RBF",
+            "Más filas",
+            "Una C de cero",
+            "Quitar una variable"
+          ],
+          "correct": 0,
+          "explanation": "El kernel permite fronteras curvas que una recta no puede trazar.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Explica · PCA: resumir sin perder de más",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Muchas columnas que dicen casi lo mismo",
+          "body": "El <strong>análisis de componentes principales</strong> (PCA, <em>principal component analysis</em>) reduce el número de columnas y conserva lo más importante. Si una clínica de nutrición mide peso, talla, cintura, cadera y brazo, varias suben y bajan juntas. PCA las combina en unas pocas columnas nuevas, llamadas <strong>componentes</strong>. Es como la sombra de una mano: pasa de tres dimensiones a dos, y según el ángulo se reconoce o no. PCA busca el ángulo donde la sombra conserva más información."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo elige los componentes",
+          "body": "La información aquí es <strong>varianza</strong>: qué tanto cambian los datos. El primer componente apunta hacia donde los datos varían más; el segundo, hacia la siguiente dirección con más variación, en ángulo recto con el primero; y así sucesivamente. Cada uno trae su <strong>varianza explicada</strong>. Si los dos primeros suman 90%, puedes dibujar cinco columnas en una gráfica plana y perder solo 10%. No hay un corte obligatorio, aunque muchos se quedan con lo necesario para llegar a 80% o 95%."
+        },
+        {
+          "type": "concept",
+          "h": "Lo que cuesta",
+          "body": "Los componentes son mezclas, así que pierdes claridad. «Componente 1 = 0.5 de peso + 0.5 de cintura + …» no se explica fácil a un paciente. Además, PCA no mira la respuesta que quieres predecir: es <strong>no supervisado</strong>, y puede tirar justo la columna chiquita que importaba. Úsalo para visualizar, acelerar un modelo o quitar columnas repetidas, no como paso automático."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "PCA no elige las mejores columnas originales: crea columnas nuevas que las combinan. Y necesita que escales antes."
+        },
+        {
+          "type": "mcq",
+          "q": "Los dos primeros componentes explican 60% y 25%. ¿Cuánto pierdes si te quedas con ellos?",
+          "options": [
+            "85%",
+            "15%",
+            "35%",
+            "60%"
+          ],
+          "correct": 1,
+          "explanation": "60 + 25 = 85% conservado; se pierde 15%.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la desventaja principal de PCA?",
+          "options": [
+            "Necesita etiquetas",
+            "Solo admite dos columnas",
+            "Aumenta el número de columnas",
+            "Los componentes son difíciles de interpretar"
+          ],
+          "correct": 3,
+          "explanation": "Son combinaciones de las columnas originales y pierden su significado directo.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Explica · Árboles de decisión",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Preguntas en cadena",
+          "body": "Un <strong>árbol de decisión</strong> clasifica con preguntas de sí o no, una tras otra. Una caja de ahorro podría tener: ¿lleva más de dos años en su empleo? Si sí, ¿sus deudas pasan de 40% de su ingreso? Al final de cada camino hay una <strong>hoja</strong> con la respuesta. Su gran ventaja es que se <strong>explica</strong>: puedes mostrarle a cualquiera el recorrido exacto que llevó a la decisión. También acepta números y categorías y no necesita escalar."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo elige cada pregunta",
+          "body": "El algoritmo prueba muchas divisiones y se queda con la que deja los grupos más <strong>puros</strong>, es decir, con casos de una sola clase. La pureza se mide con el <strong>índice de Gini</strong> o la <strong>entropía</strong>: cero significa que todos son iguales. Si separar por antigüedad deja un grupo donde casi todos pagaron y otro donde casi nadie pagó, es una gran pregunta. Si deja mitad y mitad en los dos lados, no sirvió."
+        },
+        {
+          "type": "concept",
+          "h": "El problema: memoriza",
+          "body": "Un árbol sin límite sigue preguntando hasta tener una hoja para cada caso. Eso es sobreajuste puro: acierta 100% en entrenamiento y falla con gente nueva. Se controla limitando la <strong>profundidad</strong>, pidiendo un mínimo de casos por hoja o <strong>podando</strong> las ramas que no ayudan. Otra debilidad es que es inestable: cambias unos pocos datos y puede salir un árbol muy distinto."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Un árbol de tres o cuatro niveles es una gran primera versión: se dibuja, se discute y revela errores en los datos."
+        },
+        {
+          "type": "mcq",
+          "q": "Una división deja dos grupos, cada uno con 50% que paga y 50% que no. ¿Qué tan buena es?",
+          "options": [
+            "Mala: no separó nada",
+            "Excelente: está balanceada",
+            "Buena si hay muchos datos",
+            "Perfecta: Gini cero"
+          ],
+          "correct": 0,
+          "explanation": "Se buscan grupos puros. Mitad y mitad es lo más impuro que puede haber.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un árbol acierta 100% en entrenamiento y 68% en prueba. ¿Qué haces primero?",
+          "options": [
+            "Agregar niveles",
+            "Limitar la profundidad o podar",
+            "Quitar los datos de prueba",
+            "Escalar las variables"
+          ],
+          "correct": 1,
+          "explanation": "Está memorizando. Un árbol más chico generaliza mejor.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Explica · Bosques aleatorios",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Muchos árboles votan",
+          "body": "Un <strong>bosque aleatorio</strong> (<em>random forest</em>) entrena cientos de árboles y combina sus respuestas: en clasificación <strong>votan</strong> y en regresión se <strong>promedian</strong>. Funciona como pedir varias opiniones médicas: cada doctor puede equivocarse, pero es raro que todos se equivoquen igual. Una productora de café que predice qué lotes saldrán defectuosos tendrá un resultado más estable con 300 árboles que con uno."
+        },
+        {
+          "type": "concept",
+          "h": "El secreto es que sean distintos",
+          "body": "Si todos los árboles fueran iguales, votar no serviría. Por eso se agrega azar en dos lugares. Cada árbol se entrena con una muestra distinta de filas, tomada <strong>con reemplazo</strong> (se pueden repetir); a esa técnica se le llama <strong>bagging</strong>. Y en cada pregunta el árbol solo puede elegir entre unas cuantas <strong>columnas al azar</strong>. Así cometen errores diferentes, y al juntarlos muchos errores se cancelan."
+        },
+        {
+          "type": "concept",
+          "h": "Qué ganas y qué pierdes",
+          "body": "Ganas precisión, estabilidad y menos sobreajuste, casi sin configurar nada. También obtienes la <strong>importancia de variables</strong>: qué columnas ayudaron más, lo cual es útil para saber dónde mirar. Pierdes la explicación sencilla: nadie recorre 300 árboles para justificar un rechazo. También ocupa más memoria y tiempo. En datos de tabla, como los de una empresa común, suele ser de los mejores puntos de partida."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Por qué cada árbol ve solo algunas columnas al azar?",
+          "options": [
+            "Para ahorrar disco",
+            "Porque las demás no sirven",
+            "Para que los árboles sean distintos y sus errores se cancelen",
+            "Para que todos den la misma respuesta"
+          ],
+          "correct": 2,
+          "explanation": "La variedad es lo que hace útil el voto.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un regulador te exige explicar cada crédito rechazado paso a paso. ¿Qué desventaja tiene el bosque?",
+          "options": [
+            "No sirve para clasificar",
+            "Sobreajusta más que un árbol",
+            "No acepta números",
+            "Es difícil mostrar el camino de una decisión"
+          ],
+          "correct": 3,
+          "explanation": "Un árbol solo se explica; 300 votando, no.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "title": "Explica · Redes neuronales",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Una neurona es una suma con pesos",
+          "body": "Una <strong>red neuronal</strong> se arma con piezas muy simples. Cada <strong>neurona</strong> toma unos números, multiplica cada uno por un <strong>peso</strong>, suma y pasa el resultado por una <strong>función de activación</strong>, que decide cuánta señal deja seguir. Es el mismo producto punto que ya viste, con un paso extra. Ese paso importa mucho: sin la activación, apilar mil neuronas daría lo mismo que una sola regresión lineal. Con ella, la red puede aprender curvas y formas complicadas."
+        },
+        {
+          "type": "concept",
+          "h": "Capas: de lo simple a lo complejo",
+          "body": "Las neuronas se organizan en <strong>capas</strong>: una de entrada, varias <strong>ocultas</strong> y una de salida. Cuando hay muchas ocultas se habla de <strong>deep learning</strong> (aprendizaje profundo). En una red que revisa fotos de piezas en una fábrica, las primeras capas suelen captar bordes, las siguientes formas y las últimas algo parecido a «tornillo dañado». Nadie programa esas etapas: la red las descubre a partir de los ejemplos."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo aprende",
+          "body": "Al principio los pesos son casi al azar y la red falla. Se mide el error con una <strong>función de pérdida</strong>. Luego la <strong>retropropagación</strong> (<em>backpropagation</em>) calcula cuánta culpa tuvo cada peso, y el <strong>descenso de gradiente</strong> ajusta cada uno un poquito hacia donde baja el error. Es como bajar un cerro con neblina: sientes la pendiente bajo los pies y das un paso cuesta abajo. Cada vuelta completa a los datos se llama <strong>época</strong>. El tamaño del paso es la <strong>tasa de aprendizaje</strong>: muy grande y te pasas; muy chica y no llegas nunca."
+        },
+        {
+          "type": "concept",
+          "h": "Cuándo sí y cuándo no",
+          "body": "Las redes brillan con <strong>imágenes, audio y texto</strong> en grandes cantidades. A cambio piden muchos datos, equipo de cómputo y paciencia, y cuesta explicar por qué decidieron algo. Con 2,000 filas de una tabla de clientes, un bosque aleatorio suele dar un resultado igual o mejor con una fracción del esfuerzo. Los asistentes de inteligencia artificial que conversan también son redes neuronales, solo que enormes y entrenadas con cantidades gigantescas de texto."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué pasaría con una red de muchas capas sin función de activación?",
+          "options": [
+            "Aprendería más rápido",
+            "Equivaldría a un modelo lineal",
+            "No podría sumar",
+            "Se volvería un árbol"
+          ],
+          "correct": 1,
+          "explanation": "Combinar operaciones lineales da otra operación lineal. La activación es lo que permite curvas.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "Tienes 1,500 filas de una tabla de clientes y necesitas un buen resultado esta semana. ¿Con qué empiezas?",
+          "options": [
+            "Un bosque aleatorio",
+            "Una red profunda",
+            "PCA y nada más",
+            "Un kernel RBF en imágenes"
+          ],
+          "correct": 0,
+          "explanation": "En tablas chicas suele rendir muy bien con poco ajuste.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.6",
+      "title": "Explica · Prospectos laborales y qué sigue",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Los puestos no son lo mismo",
+          "body": "Con «datos» en el nombre hay trabajos muy distintos. Un <strong>analista de datos</strong> vive en SQL, Excel y tableros. Un <strong>científico de datos</strong> construye modelos y diseña experimentos. Un <strong>ingeniero de datos</strong> hace que la información llegue completa y a tiempo. Un <strong>ingeniero de machine learning</strong> pone los modelos a funcionar dentro de un producto. Antes de estudiar más, mira qué tareas describen las vacantes que te interesan: el título engaña, las tareas no."
+        },
+        {
+          "type": "concept",
+          "h": "Aplicarlo donde ya estás",
+          "body": "No hace falta cambiar de puesto para usar esto. Quien dirige operaciones puede empezar con una pregunta de su propia área: ¿qué pedidos se van a retrasar?, ¿qué clientes van a tardar en pagar? Un proyecto pequeño, con datos reales y un resultado que alguien usó, demuestra más que diez cursos terminados. Imagina a la jefa de almacén de una ferretería que bajó los faltantes con una hoja y una regresión sencilla: eso ya es ciencia de datos."
+        },
+        {
+          "type": "tip",
+          "label": "SIGUIENTE PASO",
+          "body": "Escribe el proyecto en una página: pregunta, datos, método, resultado y qué cambió. Esa página es tu portafolio."
+        },
+        {
+          "type": "mcq",
+          "q": "Te gusta armar tuberías para que los datos lleguen limpios y a tiempo. ¿Qué puesto encaja mejor?",
+          "options": [
+            "Analista de datos",
+            "Científico de datos",
+            "Diseñador de tableros",
+            "Ingeniero de datos"
+          ],
+          "correct": 3,
+          "explanation": "Es justo el trabajo de ingeniería de datos: mover, limpiar y servir la información.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.tree",
+      "title": "Árbol · ¿Qué modelo pruebo primero?",
+      "section": "bz",
+      "type": "decision-tree",
+      "instruction": "Recorre el árbol para cada situación. Es un punto de partida, no una ley.",
+      "tree": {
+        "q": "¿Tus datos traen la respuesta que quieres predecir?",
+        "branches": [
+          {
+            "label": "Sí",
+            "next": {
+              "q": "¿Necesitas explicar cada decisión paso a paso?",
+              "branches": [
+                {
+                  "label": "Sí",
+                  "leaf": "Árbol de decisión"
+                },
+                {
+                  "label": "No",
+                  "next": {
+                    "q": "¿Son imágenes, audio o texto en gran cantidad?",
+                    "branches": [
+                      {
+                        "label": "Sí",
+                        "leaf": "Red neuronal"
+                      },
+                      {
+                        "label": "No",
+                        "leaf": "Bosque aleatorio"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "q": "¿Quieres resumir muchas columnas en pocas?",
+              "branches": [
+                {
+                  "label": "Sí",
+                  "leaf": "PCA"
+                },
+                {
+                  "label": "No",
+                  "leaf": "K-means (agrupamiento)"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "context": "Una caja de ahorro sabe quién pagó y quién no, y debe explicar cada rechazo paso a paso.",
+          "expected": "Árbol de decisión"
+        },
+        {
+          "context": "Una fábrica tiene 200,000 fotos de piezas ya marcadas como buenas o malas. No necesita explicar cada decisión.",
+          "expected": "Red neuronal"
+        },
+        {
+          "context": "Una tienda en línea tiene una tabla de 5,000 clientes y sabe quién volvió a comprar. Solo le importa acertar.",
+          "expected": "Bosque aleatorio"
+        },
+        {
+          "context": "Un laboratorio tiene 80 mediciones por muestra, sin respuesta que predecir, y quiere verlas en una gráfica plana.",
+          "expected": "PCA"
+        },
+        {
+          "context": "Un museo quiere descubrir tipos de visitantes sin categorías previas.",
+          "expected": "K-means (agrupamiento)"
+        }
+      ],
+      "explanation": "Con respuesta conocida: árbol si hay que explicar, red si son imágenes, audio o texto en volumen, bosque para tablas. Sin respuesta: PCA para resumir columnas y k-means para agrupar casos."
+    },
+    {
+      "id": "5.7",
+      "title": "Caso integrador · Los lotes de una planta de alimentos",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Predecir qué lote saldrá mal",
+          "body": "Una planta de alimentos congelados en Irapuato tiene 6,000 lotes con 40 mediciones cada uno (temperaturas, tiempos, humedad) y sabe cuáles se rechazaron: 5%. La gerencia quiere detectar un lote malo antes de empacarlo. Un ingeniero ya entrenó un árbol sin límite de profundidad y presume 100% de acierto."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué revisas primero de ese 100%?",
+          "options": [
+            "Si usó Python",
+            "Cuántas hojas tiene",
+            "Si lo midió con lotes que el árbol no vio",
+            "Si escaló los datos"
+          ],
+          "correct": 2,
+          "explanation": "Sin datos de prueba, 100% es señal de que memorizó.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un modelo que siempre dice «lote bueno» acertaría 95%. ¿Qué enseña eso?",
+          "options": [
+            "Que el problema ya está resuelto",
+            "Que el acierto general engaña cuando un caso es raro",
+            "Que faltan columnas",
+            "Que sobra información"
+          ],
+          "correct": 1,
+          "explanation": "Con 5% de rechazos, lo que importa es cuántos lotes malos detecta, no el acierto total.",
+          "difficulty": "hard"
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres más estabilidad que con un solo árbol y saber qué mediciones pesan más. ¿Qué pruebas?",
+          "options": [
+            "Un bosque aleatorio",
+            "Una recta",
+            "K-means",
+            "Un tablero"
+          ],
+          "correct": 0,
+          "explanation": "Da mejor resultado en tablas y entrega la importancia de cada variable.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Varias de las 40 mediciones son casi idénticas. ¿Qué técnica las resume?",
+          "options": [
+            "Regresión logística",
+            "Validar con prueba",
+            "Podar",
+            "PCA"
+          ],
+          "correct": 3,
+          "explanation": "PCA combina columnas repetidas en pocos componentes, a cambio de perder claridad.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explica por qué un bosque aleatorio suele ser mejor que un solo árbol, y qué se pierde a cambio.",
+          "hint": "Piensa en pedir varias opiniones.",
+          "keywords": [
+            "votan",
+            "distintos",
+            "explicar"
+          ],
+          "model": "Un solo árbol tiende a memorizar y cambia mucho si cambian los datos. Un bosque entrena cientos de árboles que <strong>votan</strong>, y así los errores de unos se compensan con los aciertos de otros. Para que funcione tienen que ser <strong>distintos</strong>: cada uno ve una muestra diferente de filas y solo algunas columnas en cada pregunta. Se gana precisión y estabilidad. Se pierde claridad: un árbol se dibuja en una hoja, pero nadie puede <strong>explicar</strong> una decisión recorriendo trescientos.",
+          "explanation": "Cuando haya que justificar cada caso, el árbol simple puede ser la mejor elección."
+        },
+        {
+          "type": "recall",
+          "q": "¿Cómo aprende una red neuronal? Cuéntalo sin fórmulas.",
+          "hint": "Baja un cerro con neblina.",
+          "keywords": [
+            "pesos",
+            "error",
+            "ajusta",
+            "época"
+          ],
+          "model": "Empieza con <strong>pesos</strong> casi al azar, así que sus primeras respuestas son malas. Compara cada respuesta con la correcta y mide el <strong>error</strong>. Después calcula cuánta culpa tuvo cada peso y lo <strong>ajusta</strong> un poquito en la dirección que reduce ese error. Es como bajar un cerro con neblina: no ves el fondo, pero sientes hacia dónde baja el suelo y das un paso. Cada vuelta completa a los datos es una <strong>época</strong>, y tras muchas los pesos quedan en valores que funcionan.",
+          "explanation": "Si mencionaste el tamaño del paso (tasa de aprendizaje), mejor todavía."
+        },
+        {
+          "type": "recall",
+          "q": "Un cliente quiere «una red neuronal» para una tabla de 2,000 filas. ¿Qué le recomiendas y por qué?",
+          "hint": "El modelo depende del dato, no de la moda.",
+          "keywords": [
+            "bosque aleatorio",
+            "imágenes",
+            "datos de prueba"
+          ],
+          "model": "Le recomiendo empezar con un <strong>bosque aleatorio</strong>. Con una tabla de 2,000 filas suele rendir igual o mejor que una red, se entrena en segundos y dice qué variables pesan más. Las redes destacan con <strong>imágenes</strong>, audio o texto en grandes cantidades, y aquí no hay nada de eso. Además, son más difíciles de explicar y de mantener. Comparo las dos opciones con los mismos <strong>datos de prueba</strong>: si la red gana con claridad, cambio de opinión.",
+          "explanation": "Recomendar lo simple y medirlo es más convincente que discutir de tecnología."
+        }
+      ]
+    },
+    {
+      "id": "5.flash",
+      "title": "Flashcards del Módulo 5",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "SVM",
+          "a": "Separa grupos con la frontera que deja el margen más ancho."
+        },
+        {
+          "q": "Vectores de soporte",
+          "a": "Puntos en la orilla del margen que definen la frontera."
+        },
+        {
+          "q": "Kernel",
+          "a": "Permite a la SVM trazar fronteras curvas."
+        },
+        {
+          "q": "PCA",
+          "a": "Combina muchas columnas en pocos componentes."
+        },
+        {
+          "q": "Varianza explicada",
+          "a": "Cuánta información conserva cada componente."
+        },
+        {
+          "q": "Árbol de decisión",
+          "a": "Preguntas de sí o no en cadena hasta una hoja."
+        },
+        {
+          "q": "Índice de Gini",
+          "a": "Mide qué tan mezclado está un grupo; cero es puro."
+        },
+        {
+          "q": "Podar",
+          "a": "Quitar ramas que no ayudan para evitar sobreajuste."
+        },
+        {
+          "q": "Bosque aleatorio",
+          "a": "Cientos de árboles distintos que votan o promedian."
+        },
+        {
+          "q": "Bagging",
+          "a": "Entrenar cada modelo con una muestra tomada con reemplazo."
+        },
+        {
+          "q": "Función de activación",
+          "a": "Permite a la red aprender relaciones que no son rectas."
+        },
+        {
+          "q": "Retropropagación",
+          "a": "Calcula cuánto contribuyó cada peso al error."
+        },
+        {
+          "q": "Época",
+          "a": "Una vuelta completa a los datos de entrenamiento."
+        },
+        {
+          "q": "Deep learning",
+          "a": "Redes neuronales con muchas capas ocultas."
+        }
+      ]
+    }
+  ]
+}

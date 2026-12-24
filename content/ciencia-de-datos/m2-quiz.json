@@ -1,0 +1,102 @@
+{
+  "title": "Quiz de unidad · Módulo 2",
+  "passingScore": 80,
+  "questions": [
+    {
+      "q": "¿Qué herramienta usas para pedir a una base solo los pedidos de 2026?",
+      "options": [
+        "Tableau",
+        "Matplotlib",
+        "SQL",
+        "DAX"
+      ],
+      "correct": 2,
+      "explanation": "Es una consulta: SELECT con un filtro WHERE por fecha.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Qué librería de Python se usa para machine learning clásico?",
+      "options": [
+        "scikit-learn",
+        "ggplot2",
+        "RStudio",
+        "DAX"
+      ],
+      "correct": 0,
+      "explanation": "scikit-learn trae regresión, árboles, SVM y más. ggplot2 es de R.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Cuál es la ventaja principal de un script frente a pasos manuales?",
+      "options": [
+        "Es más bonito",
+        "No necesita datos limpios",
+        "Evita usar bases de datos",
+        "Es reproducible y revisable"
+      ],
+      "correct": 3,
+      "explanation": "Queda escrito, se repite igual y otra persona puede revisarlo.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Una universidad necesita pruebas estadísticas especializadas y gráficas para publicar. Conviene:",
+      "options": [
+        "Power BI",
+        "R",
+        "Excel",
+        "SQL"
+      ],
+      "correct": 1,
+      "explanation": "Es el terreno natural de R.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "GROUP BY ciudad con COUNT(*) devuelve:",
+      "options": [
+        "Todas las filas ordenadas",
+        "La ciudad más grande",
+        "Una fila por ciudad con su conteo",
+        "Las ciudades sin datos"
+      ],
+      "correct": 2,
+      "explanation": "Agrupa y cuenta cuántas filas hay en cada grupo.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Con INNER JOIN entre clientes y pedidos, un cliente sin pedidos:",
+      "options": [
+        "No aparece",
+        "Aparece con vacío",
+        "Aparece dos veces",
+        "Da error"
+      ],
+      "correct": 0,
+      "explanation": "INNER JOIN solo trae coincidencias. Con LEFT JOIN aparecería con vacío.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Power BI y Tableau sirven sobre todo para:",
+      "options": [
+        "Entrenar redes neuronales",
+        "Guardar la base de datos",
+        "Escribir consultas complejas",
+        "Mostrar datos en tableros interactivos"
+      ],
+      "correct": 3,
+      "explanation": "Son de business intelligence: conectan y visualizan.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Dónde pones la condición «solo clientes con gasto total mayor a 10,000», si el total sale de SUM?",
+      "options": [
+        "WHERE",
+        "HAVING",
+        "FROM",
+        "JOIN"
+      ],
+      "correct": 1,
+      "explanation": "El total existe hasta después de agrupar, así que se filtra con HAVING.",
+      "difficulty": "hard"
+    }
+  ]
+}

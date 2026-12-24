@@ -1,0 +1,102 @@
+{
+  "title": "Quiz de unidad · Módulo 1",
+  "passingScore": 80,
+  "questions": [
+    {
+      "q": "Un tablero muestra las entregas tardías del mes pasado por ciudad. ¿Qué análisis es?",
+      "options": [
+        "Predictivo",
+        "Prescriptivo",
+        "Descriptivo",
+        "Diagnóstico"
+      ],
+      "correct": 2,
+      "explanation": "Resume lo que ya pasó, sin explicar la causa ni proyectar.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Qué distingue al análisis prescriptivo del predictivo?",
+      "options": [
+        "Usa más datos",
+        "Recomienda una acción",
+        "Es más preciso",
+        "No usa estadística"
+      ],
+      "correct": 1,
+      "explanation": "El predictivo entrega una estimación; el prescriptivo la convierte en una recomendación.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Una encuesta de servicio solo llega a clientes con correo registrado. El riesgo principal es:",
+      "options": [
+        "Sobreajuste",
+        "Subajuste",
+        "Exceso de variables",
+        "Sesgo de selección"
+      ],
+      "correct": 3,
+      "explanation": "Quien no dejó correo queda fuera y puede opinar distinto.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "¿Para qué sirve apartar datos de prueba?",
+      "options": [
+        "Medir cómo responde ante casos nuevos",
+        "Entrenar más rápido",
+        "Tener un respaldo",
+        "Reducir el número de variables"
+      ],
+      "correct": 0,
+      "explanation": "El modelo no los ha visto, así que muestran si aprendió o memorizó.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Agrupar a los clientes de un banco por comportamiento, sin categorías previas, es:",
+      "options": [
+        "Clasificación",
+        "Aprendizaje no supervisado",
+        "Regresión",
+        "Análisis prescriptivo"
+      ],
+      "correct": 1,
+      "explanation": "No hay respuesta conocida: el algoritmo busca la estructura.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "«Ags», «Aguascalientes» y «AGS» aparecen como tres ciudades. ¿En qué etapa se corrige?",
+      "options": [
+        "Modelado",
+        "Comunicación",
+        "Limpieza",
+        "Definición de la pregunta"
+      ],
+      "correct": 2,
+      "explanation": "Unificar formatos es parte de limpiar.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Un modelo falla parecido en entrenamiento y en prueba, y los dos resultados son malos. Lo más probable es:",
+      "options": [
+        "Subajuste",
+        "Sobreajuste",
+        "Datos perfectos",
+        "Fuga de clientes"
+      ],
+      "correct": 0,
+      "explanation": "Si ni siquiera aprende los ejemplos, el modelo es demasiado simple o le faltan variables útiles.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "¿Cuál es la mejor pregunta para iniciar un proyecto?",
+      "options": [
+        "¿Qué podemos hacer con IA?",
+        "¿Qué dicen los datos?",
+        "¿Cómo analizamos las ventas?",
+        "¿Qué pedidos reviso hoy para evitar retrasos esta semana?"
+      ],
+      "correct": 3,
+      "explanation": "Tiene decisión, plazo y resultado medible. Las otras no dicen qué se va a hacer.",
+      "difficulty": "medium"
+    }
+  ]
+}

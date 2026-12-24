@@ -1,0 +1,102 @@
+{
+  "title": "Quiz de unidad · Módulo 5",
+  "passingScore": 80,
+  "questions": [
+    {
+      "q": "¿Qué busca maximizar una SVM?",
+      "options": [
+        "El número de capas",
+        "El margen entre los grupos",
+        "La varianza explicada",
+        "El número de árboles"
+      ],
+      "correct": 1,
+      "explanation": "Busca la frontera con la calle más ancha.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "PCA es un método:",
+      "options": [
+        "Supervisado de clasificación",
+        "De regresión",
+        "No supervisado que reduce columnas",
+        "De visualización de tableros"
+      ],
+      "correct": 2,
+      "explanation": "No usa etiquetas; resume columnas en componentes.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "¿Cuál se explica mejor a una persona sin conocimientos técnicos?",
+      "options": [
+        "Un árbol de decisión chico",
+        "Una red profunda",
+        "Un bosque de 500 árboles",
+        "Una SVM con kernel RBF"
+      ],
+      "correct": 0,
+      "explanation": "Se recorre pregunta por pregunta.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "¿Qué hace un bosque aleatorio en un problema de regresión?",
+      "options": [
+        "Vota por la clase mayor",
+        "Elige el árbol más grande",
+        "Traza una recta",
+        "Promedia lo que dicen los árboles"
+      ],
+      "correct": 3,
+      "explanation": "En clasificación votan; en regresión se promedian.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Antes de usar SVM o PCA conviene:",
+      "options": [
+        "Quitar las etiquetas",
+        "Escalar las variables",
+        "Podar",
+        "Aumentar las épocas"
+      ],
+      "correct": 1,
+      "explanation": "Las dos dependen de distancias o varianzas, y una escala grande dominaría.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "La tasa de aprendizaje es demasiado alta. ¿Qué suele pasar?",
+      "options": [
+        "El entrenamiento no avanza nunca",
+        "Se eliminan neuronas",
+        "Los ajustes se pasan del punto bueno y el error brinca",
+        "El modelo se vuelve lineal"
+      ],
+      "correct": 2,
+      "explanation": "Da pasos tan grandes que salta por encima del mínimo.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Solo 1% de las transacciones es fraude y el modelo acierta 99%. ¿Qué revisas?",
+      "options": [
+        "Cuántos fraudes detecta de verdad",
+        "El color de la gráfica",
+        "El número de filas",
+        "Nada, es excelente"
+      ],
+      "correct": 0,
+      "explanation": "Decir siempre «no es fraude» también acierta 99%.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Clasificar 300,000 radiografías ya etiquetadas apunta a:",
+      "options": [
+        "K-means",
+        "Regresión lineal",
+        "PCA",
+        "Una red neuronal"
+      ],
+      "correct": 3,
+      "explanation": "Son imágenes en gran cantidad y con etiqueta: el terreno de las redes.",
+      "difficulty": "medium"
+    }
+  ]
+}

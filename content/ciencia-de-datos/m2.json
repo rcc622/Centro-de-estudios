@@ -1,0 +1,405 @@
+{
+  "id": "m2",
+  "title": "Módulo 2 — Las herramientas",
+  "sections": {
+    "b1": {
+      "ico": "📊",
+      "title": "Bloque 1",
+      "sub": "Excel y SQL"
+    },
+    "b2": {
+      "ico": "🐍",
+      "title": "Bloque 2",
+      "sub": "Python y R"
+    },
+    "b3": {
+      "ico": "📈",
+      "title": "Bloque 3",
+      "sub": "Power BI y Tableau"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, recall y flashcards"
+    }
+  },
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "Explica · Excel: hasta dónde llega",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Por qué sigue siendo el punto de partida",
+          "body": "<strong>Excel</strong> es la herramienta de datos más usada en las empresas porque ves los datos y la fórmula en el mismo lugar. Para revisar un archivo chico, hacer una tabla dinámica o armar un cálculo rápido, pocas cosas le ganan. Una notaría en Morelia con 3,000 trámites al año puede contestar casi todas sus preguntas ahí. Empezar en Excel no es ser principiante: es elegir la herramienta del tamaño del problema."
+        },
+        {
+          "type": "concept",
+          "h": "Dónde se rompe",
+          "body": "Una hoja de Excel tiene un límite de <strong>1,048,576 filas</strong>, y suele volverse lenta mucho antes. Tampoco deja un registro claro de los pasos: si alguien borra una columna o arrastra mal una fórmula, puede que nadie lo note. Y cuando cada área guarda su propia copia, aparecen «ventas_final», «ventas_final2» y «ventas_final_bueno». La señal para cambiar de herramienta es repetir el mismo proceso manual cada semana."
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Si un archivo se arma igual cada lunes, ya no es un análisis: es un proceso que conviene automatizar."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la señal más clara de que conviene salir de Excel?",
+          "options": [
+            "El archivo tiene colores y formatos",
+            "Repites a mano el mismo proceso cada semana",
+            "Usas tablas dinámicas",
+            "Tienes más de 10 columnas"
+          ],
+          "correct": 1,
+          "explanation": "La repetición manual cuesta tiempo y mete errores. Ahí es donde un script o una consulta se pagan solos.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una empresa de paquetería genera 4 millones de registros al mes. ¿Por qué no basta una hoja de Excel?",
+          "options": [
+            "Porque no hace promedios",
+            "Porque no admite fechas",
+            "Porque supera el límite de filas por hoja",
+            "Porque no se puede compartir"
+          ],
+          "correct": 2,
+          "explanation": "Una hoja admite 1,048,576 filas. Ese volumen pide una base de datos.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Explica · SQL: pedirle datos a una base",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es SQL",
+          "body": "<strong>SQL</strong> (<em>Structured Query Language</em>, lenguaje de consulta estructurado) es la forma estándar de hablar con bases de datos relacionales, que guardan la información en tablas conectadas entre sí. Tú describes <strong>qué</strong> quieres y la base decide cómo buscarlo. Casi todo sistema de empresa (ventas, inventario, nómina) guarda sus datos en una de estas bases. Por eso SQL aparece en tantas vacantes: sin él, dependes de que alguien te mande el archivo."
+        },
+        {
+          "type": "concept",
+          "h": "Las cuatro piezas básicas",
+          "body": "Una consulta se arma con pocas palabras. <strong>SELECT</strong> elige las columnas, <strong>FROM</strong> dice de qué tabla, <strong>WHERE</strong> filtra las filas y <strong>GROUP BY</strong> agrupa para sumar o contar. Para una librería en línea: <em>SELECT ciudad, COUNT(*) FROM pedidos WHERE estado = 'entregado' GROUP BY ciudad</em>. Se lee casi como una frase: dame cada ciudad y cuántos pedidos entregados tuvo."
+        },
+        {
+          "type": "concept",
+          "h": "JOIN: unir tablas",
+          "body": "Los datos suelen estar repartidos: en una tabla los pedidos y en otra los clientes. <strong>JOIN</strong> las une usando una columna en común, como el número de cliente. Un <strong>INNER JOIN</strong> trae solo lo que coincide en las dos; un <strong>LEFT JOIN</strong> conserva todo lo de la primera, aunque no haya pareja. Si la librería quiere saber qué clientes nunca han comprado, necesita LEFT JOIN: con INNER JOIN esos clientes desaparecerían del resultado."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "WHERE filtra filas <strong>antes</strong> de agrupar. Para filtrar grupos ya sumados se usa <strong>HAVING</strong>."
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres la lista de todos los clientes, incluidos los que no tienen pedidos. ¿Qué usas?",
+          "options": [
+            "LEFT JOIN desde clientes",
+            "INNER JOIN",
+            "WHERE pedidos = 0",
+            "GROUP BY cliente"
+          ],
+          "correct": 0,
+          "explanation": "LEFT JOIN conserva todos los clientes. INNER JOIN eliminaría a los que no tienen pedidos.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué cláusula muestra solo las ciudades con más de 100 pedidos, después de contar?",
+          "options": [
+            "WHERE",
+            "SELECT",
+            "FROM",
+            "HAVING"
+          ],
+          "correct": 3,
+          "explanation": "El conteo existe hasta después de agrupar, así que se filtra con HAVING.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Explica · Python y R",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Python: el todoterreno",
+          "body": "<strong>Python</strong> es un lenguaje de uso general con una sintaxis fácil de leer. En ciencia de datos se apoya en <strong>librerías</strong>, paquetes de código ya hecho: <strong>pandas</strong> para tablas, <strong>NumPy</strong> para cálculo numérico, <strong>Matplotlib</strong> para gráficas y <strong>scikit-learn</strong> para machine learning. Su ventaja es que cubre todo el camino: el mismo lenguaje limpia los datos, entrena el modelo y lo conecta con una página web. Una línea de autobuses puede usarlo para leer sus boletos, predecir ocupación y mandar el aviso al despachador."
+        },
+        {
+          "type": "concept",
+          "h": "Un vistazo a pandas",
+          "body": "La pieza central de pandas es el <strong>DataFrame</strong>: una tabla con filas y columnas, parecida a una hoja de cálculo pero manejada con instrucciones. <em>df.groupby('ruta')['pasajeros'].mean()</em> calcula el promedio de pasajeros por ruta, igual que una tabla dinámica. La diferencia es que queda escrito: lo puedes repetir mañana con datos nuevos y cualquiera puede revisar cada paso. A eso se le llama <strong>reproducibilidad</strong>."
+        },
+        {
+          "type": "concept",
+          "h": "R: hecho por y para estadística",
+          "body": "<strong>R</strong> nació en el mundo de la estadística y ahí sigue siendo muy fuerte: pruebas, modelos y gráficas académicas de alta calidad con <strong>ggplot2</strong>. Se usa mucho en universidades, salud e investigación. Un laboratorio que compara dos tratamientos encontrará en R la prueba exacta que necesita. Suele trabajarse en <strong>RStudio</strong>, un programa que reúne código, gráficas y resultados en una ventana."
+        },
+        {
+          "type": "kvtable",
+          "h": "¿Cuál elijo?",
+          "rows": [
+            [
+              "Python",
+              "Automatizar, machine learning, conectar con otros sistemas"
+            ],
+            [
+              "R",
+              "Estadística a fondo, investigación, gráficas de publicación"
+            ],
+            [
+              "Los dos",
+              "Limpiar, analizar y graficar datos"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "PRO TIP",
+          "body": "Para empezar, elige uno y termina un proyecto. Cambiar de lenguaje cada semana es la forma más común de no avanzar."
+        },
+        {
+          "type": "mcq",
+          "q": "Una startup quiere limpiar datos, entrenar un modelo y ponerlo dentro de su app. ¿Qué conviene más?",
+          "options": [
+            "R, por sus gráficas",
+            "Python, porque cubre todo el camino",
+            "Excel con macros",
+            "Tableau"
+          ],
+          "correct": 1,
+          "explanation": "Python se integra fácil con aplicaciones además de analizar. R puede modelar, pero llevarlo a una app es menos común.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué es un DataFrame?",
+          "options": [
+            "Una gráfica interactiva",
+            "Un tipo de red neuronal",
+            "Un archivo de respaldo",
+            "Una tabla de filas y columnas manejada con código"
+          ],
+          "correct": 3,
+          "explanation": "Es la estructura central de pandas, y R también tiene la suya.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Explica · Power BI o Tableau",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Para qué sirve un tablero",
+          "body": "<strong>Power BI</strong> y <strong>Tableau</strong> son herramientas de visualización: se conectan a los datos y los muestran en <strong>tableros</strong> interactivos que se actualizan solos. Su trabajo es que alguien que no programa vea cómo va el negocio y pueda filtrar por su cuenta. Un grupo de clínicas dentales puede revisar cada mañana citas, cancelaciones e ingresos por sucursal sin pedirle nada a nadie. Son herramientas de <strong>business intelligence</strong> (inteligencia de negocio): sobre todo describen lo que pasa."
+        },
+        {
+          "type": "concept",
+          "h": "En qué se parecen y en qué no",
+          "body": "Power BI es de Microsoft y encaja de forma natural si la empresa ya vive en Excel y Office; su lenguaje de fórmulas se llama <strong>DAX</strong>. Tableau es de Salesforce y tiene fama de dar mucha libertad visual para explorar. Las dos se conectan a bases de datos y a archivos. Para la mayoría de las empresas la decisión depende más de lo que ya usan y de lo que cuesta la licencia que de una gráfica en particular."
+        },
+        {
+          "type": "concept",
+          "h": "Un buen tablero contesta una pregunta",
+          "body": "El error común es meter todo en una pantalla. Un tablero útil parte de una decisión: qué debe ver esta persona y qué hará si el número cambia. Tres indicadores claros valen más que veinte gráficas. Si el gerente de la clínica solo decide a quién llamar para llenar huecos, su tablero debe abrir en los huecos de hoy, no en el histórico de cinco años."
+        },
+        {
+          "type": "mcq",
+          "q": "Una empresa trabaja con Excel, Teams y Office, y quiere tableros. ¿Qué opción encaja de forma más natural?",
+          "options": [
+            "Power BI",
+            "R",
+            "SQL",
+            "scikit-learn"
+          ],
+          "correct": 0,
+          "explanation": "Es del mismo ecosistema de Microsoft. Las otras opciones no son herramientas de tableros.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un tablero tiene 25 gráficas y nadie lo abre. ¿Qué corriges primero?",
+          "options": [
+            "Los colores",
+            "La velocidad de actualización",
+            "Partir de la decisión que toma quien lo usa y quitar lo demás",
+            "Cambiar de Power BI a Tableau"
+          ],
+          "correct": 2,
+          "explanation": "Sin una decisión detrás, más gráficas solo son ruido. Cambiar de herramienta no lo arregla.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Caso a resolver · La distribuidora de alimentos",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Cada lunes, cinco horas de copiar y pegar",
+          "body": "Una distribuidora de alimentos en León guarda sus ventas en una base de datos. Cada lunes, una analista descarga cinco archivos, los pega en Excel, corrige nombres de ciudades y arma un reporte para tres gerentes. Tarda cinco horas y a veces los totales no cuadran."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Con qué conviene sacar los datos ya filtrados de la base?",
+          "options": [
+            "Tableau",
+            "SQL",
+            "ggplot2",
+            "Una tabla dinámica"
+          ],
+          "correct": 1,
+          "explanation": "SQL le pide a la base justo las columnas y filas necesarias, sin descargar todo.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "La corrección de nombres se repite igual cada semana. ¿Qué usarías?",
+          "options": [
+            "Más personal",
+            "Un tablero con filtros",
+            "Un script de Python",
+            "Otra hoja de Excel"
+          ],
+          "correct": 2,
+          "explanation": "Un script aplica las mismas reglas siempre, deja registro y se puede revisar.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Los gerentes quieren ver el resultado y filtrar por su zona. ¿Qué entregas?",
+          "options": [
+            "El código comentado",
+            "Un archivo por gerente cada lunes",
+            "Los datos crudos",
+            "Un tablero en Power BI o Tableau"
+          ],
+          "correct": 3,
+          "explanation": "Cada gerente filtra solo y ve datos al día. La analista deja de armar reportes a mano.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "2.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Un amigo dice que Excel ya no sirve y que todos deberían usar Python. ¿Qué le contestas?",
+          "hint": "Piensa en el tamaño del problema y en la repetición.",
+          "keywords": [
+            "tamaño",
+            "repetir",
+            "límite de filas"
+          ],
+          "model": "Le digo que la herramienta depende del <strong>tamaño</strong> del problema. Para revisar un archivo chico o hacer un cálculo rápido, Excel es más ágil y todos lo entienden. Deja de convenir cuando los datos se acercan al <strong>límite de filas</strong>, cuando varias personas editan copias distintas o cuando hay que <strong>repetir</strong> el mismo proceso cada semana. Ahí Python gana, porque el proceso queda escrito y se puede volver a correr. No compiten: mucha gente explora en Excel y automatiza en Python.",
+          "explanation": "La respuesta madura es cuándo usar cada una, no cuál es mejor."
+        },
+        {
+          "type": "recall",
+          "q": "Explica qué hace SQL y por qué se necesita JOIN, con un ejemplo de tienda.",
+          "hint": "Los datos viven en varias tablas.",
+          "keywords": [
+            "SELECT",
+            "tablas",
+            "columna en común"
+          ],
+          "model": "SQL es el lenguaje para pedir información a una base de datos relacional. Con <strong>SELECT</strong> eliges columnas, con FROM la tabla, con WHERE filtras y con GROUP BY agrupas. JOIN hace falta porque la información está repartida en varias <strong>tablas</strong>: una zapatería guarda los clientes en una y las ventas en otra. Para saber cuánto compró cada persona, las unes por una <strong>columna en común</strong>, como el número de cliente. Si quieres conservar también a quienes no han comprado, usas LEFT JOIN.",
+          "explanation": "Si mencionaste la diferencia entre INNER y LEFT, vas arriba del promedio."
+        },
+        {
+          "type": "recall",
+          "q": "¿Qué papel juega cada herramienta en un mismo proyecto: SQL, Python y Power BI?",
+          "hint": "Sigue el camino del dato.",
+          "keywords": [
+            "extraer",
+            "limpiar",
+            "tablero"
+          ],
+          "model": "Siguen el camino del dato. SQL sirve para <strong>extraer</strong> de la base justo lo que necesitas. Python toma eso para <strong>limpiar</strong>, transformar y, si hace falta, entrenar un modelo. Power BI presenta el resultado en un <strong>tablero</strong> que otras personas consultan y filtran sin programar. En un hotel, SQL traería las reservaciones, Python estimaría la ocupación y Power BI la mostraría a recepción cada mañana.",
+          "explanation": "Pensarlas como una cadena evita la discusión de cuál es la mejor."
+        }
+      ]
+    },
+    {
+      "id": "2.flash",
+      "title": "Flashcards del Módulo 2",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Límite de filas en una hoja de Excel",
+          "a": "1,048,576 filas."
+        },
+        {
+          "q": "SQL",
+          "a": "Lenguaje para consultar bases de datos relacionales."
+        },
+        {
+          "q": "SELECT / FROM / WHERE",
+          "a": "Qué columnas / de qué tabla / qué filas."
+        },
+        {
+          "q": "GROUP BY",
+          "a": "Agrupa filas para contar, sumar o promediar."
+        },
+        {
+          "q": "HAVING",
+          "a": "Filtra grupos ya agregados; WHERE filtra filas antes."
+        },
+        {
+          "q": "INNER JOIN vs LEFT JOIN",
+          "a": "INNER trae solo coincidencias; LEFT conserva todo lo de la primera tabla."
+        },
+        {
+          "q": "pandas",
+          "a": "Librería de Python para trabajar con tablas."
+        },
+        {
+          "q": "scikit-learn",
+          "a": "Librería de Python para machine learning."
+        },
+        {
+          "q": "DataFrame",
+          "a": "Tabla de filas y columnas manejada con código."
+        },
+        {
+          "q": "R",
+          "a": "Lenguaje fuerte en estadística e investigación."
+        },
+        {
+          "q": "Reproducibilidad",
+          "a": "Los pasos quedan escritos y se pueden repetir y revisar."
+        },
+        {
+          "q": "DAX",
+          "a": "Lenguaje de fórmulas de Power BI."
+        }
+      ]
+    }
+  ]
+}
