@@ -1,0 +1,630 @@
+{
+  "id": "m8",
+  "title": "Módulo 8 — De primera mano: cómo trabajan quienes lo construyen",
+  "sections": {
+    "b1": {
+      "ico": "🎙️",
+      "title": "Bloque 1",
+      "sub": "Escuchar a quien construye, sin creerle todo"
+    },
+    "b2": {
+      "ico": "🛠️",
+      "title": "Bloque 2",
+      "sub": "Prácticas que puedes copiar"
+    },
+    "b3": {
+      "ico": "🕸️",
+      "title": "Bloque 3",
+      "sub": "Soltar más, con red abajo"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "8.1",
+      "title": "Doce prácticas y cómo leerlas",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Quién habla",
+          "body": "El 23 de diciembre de 2026, Boris Cherny, quien creó Claude Code en 2024, publicó doce prácticas con las que trabaja hoy. Vale oro: es alguien que usa la herramienta todo el día y ve por dentro cómo cambia. También trabaja en Anthropic, la empresa que la vende. Así que tómalo como lo que es: la práctica de una persona experta, con interés en el producto. Sirve para saber <em>qué probar</em>, no para darlo por comprobado."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las doce, en español simple",
+          "rows": [
+            [
+              "1. Proyectos",
+              "Un coordinador reparte el trabajo y le sube solo lo que necesita decisión."
+            ],
+            [
+              "2. En la nube",
+              "Los agentes corren aunque cierre la computadora."
+            ],
+            [
+              "3. Permisos automáticos",
+              "Otra IA revisa cada acción en vez de preguntarle a él."
+            ],
+            [
+              "4. Que compruebe su trabajo",
+              "Le da forma de probar de punta a punta."
+            ],
+            [
+              "5. Rutinas",
+              "Mantenimiento semanal que corre solo."
+            ],
+            [
+              "6. Resultado, no pasos",
+              "Pide como a un colega."
+            ],
+            [
+              "7. Sus herramientas",
+              "La IA ve lo mismo que él ve."
+            ],
+            [
+              "8. Principios escritos",
+              "Producto, diseño y seguridad, en archivos."
+            ],
+            [
+              "9. Revisión automática",
+              "La IA revisa y aprueba buena parte del código."
+            ],
+            [
+              "10. Meta con número",
+              "«Que cargue en menos de medio segundo»."
+            ],
+            [
+              "11. Explicaciones visuales",
+              "Pide páginas y videos para entender."
+            ],
+            [
+              "12. Más difícil",
+              "Pide lo que cree que todavía no puede."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Lo que cambió en un año",
+          "body": "Hace un año el mismo Cherny planeaba casi todo antes de empezar y abría muchas ventanas para vigilar agentes. Hoy casi no usa el modo de planear y habla con un coordinador. Lo único que, según él, sigue igual de vigente es la número 4: que el agente pueda comprobar su trabajo. Si solo vas a copiar una, copia esa."
+        },
+        {
+          "type": "concept",
+          "h": "Tu contexto no es el suyo",
+          "body": "Su equipo tiene pruebas automáticas, revisión de seguridad, lanzamiento por etapas y un botón para regresar en segundos. Cuando dice «la IA aprueba», hay toda esa red debajo. Una clínica dental con una hoja de citas no la tiene. Antes de copiar una práctica, pregunta: ¿qué red la sostiene, y yo la tengo?"
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Boris Cherny, hilo del 23 dic 2026 y pódcast de Lex Fridman (20 dic 2026). Trabaja en Anthropic, que fabrica la herramienta. Son prácticas de una persona, no un experimento."
+        },
+        {
+          "type": "mcq",
+          "q": "Una experta que trabaja en la empresa de la herramienta recomienda una práctica. ¿Cómo la tratas?",
+          "options": [
+            "Como una buena idea para probar y medir en tu caso",
+            "Como un hecho, porque nadie conoce mejor el producto",
+            "Como una orden para todo tu equipo desde el lunes",
+            "Como publicidad, y por eso la descartas sin probarla"
+          ],
+          "correct": 0,
+          "explanation": "Conoce el producto y también lo vende. Las dos cosas son ciertas.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una panadería quiere que la IA apruebe sola los cambios a su página de pedidos, «como hacen en Anthropic». ¿Qué preguntas primero?",
+          "options": [
+            "Cuántos agentes necesitan para copiar el sistema",
+            "Cuánto tardaron ellos en acostumbrarse al cambio",
+            "Qué pruebas y qué forma de regresar atrás tiene",
+            "Qué modelo usan ellos para aprobar tan rápido"
+          ],
+          "correct": 2,
+          "explanation": "La aprobación automática descansa en una red de pruebas y de reversa.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "Pide el resultado y pide más grande",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "De los pasos al resultado",
+          "body": "Con modelos viejos había que dictar cada paso y vigilar. Con los de hoy, Cherny pide como a un colega: el problema, de dónde sacar los datos y qué tan a fondo. Un sitio que probó los consejos en una app chica dio un ejemplo llamativo: el encargo paso por paso no arregló ninguna de cuatro fallas sembradas; el encargo por resultado arregló las cuatro. Fue una sola prueba, pero ilustra bien la idea."
+        },
+        {
+          "type": "concept",
+          "h": "Ponle un número a la meta",
+          "body": "«Hazlo más rápido» no termina nunca. «Que la página de reservas cargue en menos de un segundo; mide, corrige y repite hasta lograrlo» sí. Funciona con lo que se puede medir: tiempo de respuesta, pasos de un trámite, errores por semana. Una paquetería puede pedir: «baja de 9 a 4 los datos que capturamos por envío sin perder ninguno obligatorio, y enséñame la lista»."
+        },
+        {
+          "type": "kvtable",
+          "h": "Un encargo que puede trabajar solo",
+          "rows": [
+            [
+              "Resultado",
+              "Qué será cierto al terminar."
+            ],
+            [
+              "Prueba",
+              "Con qué se demuestra."
+            ],
+            [
+              "Lo que no puede empeorar",
+              "Lo que ya funciona y debe seguir igual."
+            ],
+            [
+              "Hasta dónde",
+              "Qué archivos, datos y personas puede tocar."
+            ],
+            [
+              "Cuándo parar",
+              "Cuántos intentos, y que te avise si se atora."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Pide lo que crees que no puede",
+          "body": "Muchos usamos la IA de hoy con los hábitos de hace un año. Cherny sugiere pedir una versión más grande de lo que ibas a pedir: en lugar de corregir una queja, que vigile el buzón, corrija y compruebe cada una. Y si no puede, volver a intentar en uno o dos meses. Haz una lista de «todavía no pudo» y ábrela cuando salga un modelo nuevo."
+        },
+        {
+          "type": "concept",
+          "h": "Aquí no todos coinciden",
+          "body": "Thariq Shihipar, que trabajó en Claude Code y ahora está en OpenAI, dijo el mismo mes algo distinto: pedir un proyecto completo de un jalón «sigue siendo malo» y suele arrepentirse. Él pide que la IA lo entreviste, hace maquetas que se pueden tocar, construye pieza por pieza y, si se desvía demasiado, empieza de nuevo con lo aprendido."
+        },
+        {
+          "type": "tip",
+          "label": "CÓMO CONCILIARLO",
+          "body": "Junta las dos: sueña grande y construye por piezas. Pide el sistema completo como <em>meta</em>, revisa primero una maqueta y aprueba cada parte cuando la veas funcionar."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Boris Cherny (23 dic 2026) y Thariq Shihipar (dic 2026, citado por Business Insider). Las partes del encargo largo son de la guía de OpenAI sobre metas en Codex (9 may 2026). La prueba de las cuatro fallas es de Sulat (24 dic 2026), una sola corrida."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál encargo puede trabajar solo sin quedarse dando vueltas?",
+          "options": [
+            "«Mejora el proceso de cotizar y hazlo lo más rápido que se pueda, por favor»",
+            "«Baja a 2 minutos el tiempo de cotizar, sin cambiar precios; mide y muestra»",
+            "«Abre la hoja, copia la columna B, pégala en la D y avísame para seguir»",
+            "«Cotiza más rápido, pero siempre con mucho cuidado de no romper nada»"
+          ],
+          "correct": 1,
+          "explanation": "Tiene número, algo que no debe cambiar y una prueba.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres un sistema de reservaciones completo para tus cabañas. ¿Qué combina mejor los dos consejos?",
+          "options": [
+            "Pedirlo completo en un solo mensaje y revisarlo hasta que ya esté terminado",
+            "Esperar al siguiente modelo para poder pedirlo completo sin errores",
+            "Pedir solo un botón hoy y no contarle a la IA para qué va a servir",
+            "Describir el sistema entero, ver una maqueta y aprobar pieza por pieza"
+          ],
+          "correct": 3,
+          "explanation": "La meta es grande y el control se queda contigo.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "El skill «verificar»",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La práctica que más dura",
+          "body": "Cherny crea un skill llamado <strong>verify</strong> (verificar) en cada proyecto. Le explica al agente cómo abrir lo que hizo, usarlo como lo usaría una persona e intentar romperlo antes de entregar. No necesitas saber programar para escribirlo: necesitas saber cómo se usa tu herramienta."
+        },
+        {
+          "type": "concept",
+          "h": "Uno que puedes copiar",
+          "body": "<strong>Nombre:</strong> verificar.<br/><strong>Cuándo:</strong> antes de decir que cualquier cambio está listo.<br/><strong>1.</strong> Abre la herramienta y haz el recorrido completo, como lo haría [quién la usa].<br/><strong>2.</strong> Intenta romperla: campo vacío, dato enorme, doble clic, salir a la mitad, pantalla de celular.<br/><strong>3.</strong> Compara el total contra [la fuente original].<br/><strong>4.</strong> Dime qué probaste, qué viste y qué no pudiste probar. Si algo no abrió, pega el error."
+        },
+        {
+          "type": "concept",
+          "h": "Primero la prueba, después el cambio",
+          "body": "Un paso más allá: antes de tocar nada, pide «escribe qué debe pasar para que esto quede bien, enséñame cuáles de esas pruebas fallan hoy y detente». Tú las lees; por eso conviene que sean pocas. Una escuela que cambia su inscripción en línea puede pedir tres: que nadie pierda su lugar, que llegue el recibo y que el cupo no se pase."
+        },
+        {
+          "type": "concept",
+          "h": "Que no se cambie el examen",
+          "body": "Un agente bajo presión puede «arreglar» la prueba en vez del problema. Pon una regla y, si puedes, un candado: las pruebas aprobadas no se tocan sin tu sí. Si el agente cree que una está mal, que se detenga y te diga por qué."
+        },
+        {
+          "type": "concept",
+          "h": "Cuesta, y vale la pena",
+          "body": "Comprobar tarda más: en la prueba de Sulat, dos veces y media más. Úsalo completo en lo que otros van a usar y en versión corta para lo desechable."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Boris Cherny (23 dic 2026) y Lydia Hallie, ambos de Anthropic, en la guía que replantea sus buenas prácticas (16 dic 2026). Coincide con OpenAI: terminar se demuestra con evidencia, no con la opinión del agente."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué paso no puede faltar en un skill «verificar» para la tienda en línea de una joyería?",
+          "options": [
+            "Confirmar que el código no tiene palabras repetidas",
+            "Preguntarle al agente si está seguro del resultado",
+            "Escribir un resumen de los cambios que se hicieron",
+            "Hacer una compra completa como lo haría un cliente"
+          ],
+          "correct": 3,
+          "explanation": "Probar de punta a punta es usarla como la usa una persona.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Pediste tres pruebas antes del cambio. El agente entrega con las tres en verde, pero modificó una. ¿Qué haces?",
+          "options": [
+            "Lo acepto, porque las tres pruebas ya están en verde",
+            "Borro las pruebas, porque ya cumplieron su función",
+            "No lo acepto hasta revisar por qué la cambió",
+            "Lo acepto si el agente dice que la prueba estaba mal"
+          ],
+          "correct": 2,
+          "explanation": "Cambiar el examen no es aprobarlo.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "title": "Escribe tus principios y pide que te expliquen",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Tres archivos cortos",
+          "body": "Cherny está probando guardar en cada proyecto tres documentos: <strong>producto</strong> (para quién es y qué decide), <strong>diseño</strong> (cómo se ve y cómo habla) y <strong>seguridad</strong> (qué te preocupa y qué no). Sin ellos, el agente llena los huecos con lo que haría «cualquier app». Con ellos hace las cosas a tu manera."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué poner, media página cada uno",
+          "rows": [
+            [
+              "PRODUCTO",
+              "Quién lo usa, qué decide con esto, qué <em>nunca</em> debe complicarle."
+            ],
+            [
+              "DISEÑO",
+              "Palabras que usas, colores, qué va primero en pantalla, un ejemplo que te gusta."
+            ],
+            [
+              "SEGURIDAD",
+              "Quién entra, qué dato es delicado, qué no se puede deshacer, qué riesgo aceptas."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Por qué ayuda el de seguridad",
+          "body": "Sin él, el agente imagina lo peor y te frena por todo, o no se preocupa por nada. Un taller de costura escribe: «solo lo usan cuatro personas en la tienda; lo delicado son los teléfonos de clientas; no me preocupa un ataque de otro país». Con eso deja de pedir diez contraseñas y sí cuida los teléfonos."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Estos archivos envejecen. «Solo lo usan cuatro personas» se vuelve peligroso el día que lo abres al público. Ponles fecha y revísalos cuando cambie quién usa la herramienta."
+        },
+        {
+          "type": "concept",
+          "h": "¿Qué contexto le faltó?",
+          "body": "Cuando la IA toma una mala decisión, Cherny no la regaña: se pregunta qué habría necesitado ver para decidir mejor. Luego se lo conecta o se lo escribe. Es la misma idea de buscar la pieza del módulo 1, vuelta costumbre. Conecta primero en solo lectura."
+        },
+        {
+          "type": "concept",
+          "h": "Que te lo dibuje",
+          "body": "Si la IA construyó algo que no entiendes, no firmes a ciegas. Pide: «hazme una página que explique cómo funciona, con un diagrama y un ejemplo real; dime qué decisiones tomaste y qué puede fallar». Así quien no programa puede dirigir con criterio. A veces, al explicarlo, el propio agente encuentra el error."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Boris Cherny (23 dic 2026), quien dice que apenas está experimentando con estos archivos. Que se siguen al pie de la letra y envejecen lo observó Sulat al probarlo."
+        },
+        {
+          "type": "mcq",
+          "q": "Una escuela de música usa una app interna de seis maestros. El agente insiste en controles de un banco. ¿Qué le falta?",
+          "options": [
+            "Un documento que diga quién entra y qué es delicado",
+            "Una regla en mayúsculas que diga «no exageres»",
+            "Un modelo distinto que se preocupe menos por la seguridad",
+            "Un permiso total para que deje de preguntar"
+          ],
+          "correct": 0,
+          "explanation": "Sin saber tu riesgo real, imagina el peor.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "La IA armó un tablero que funciona y tú no entiendes de dónde sale una cifra. ¿Qué pides?",
+          "options": [
+            "Que quite la cifra para que no cause dudas",
+            "Una explicación visual con un ejemplo real, paso a paso",
+            "Que ponga la fórmula en letra más grande",
+            "Que te asegure por escrito que la cifra está bien calculada"
+          ],
+          "correct": 1,
+          "explanation": "Lo que no entiendes no lo puedes defender.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "title": "Lo que hay debajo de «la IA lo aprueba»",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La frase y la red",
+          "body": "Cherny usa permisos automáticos para todo, y en Anthropic la IA revisa y aprueba buena parte del código. Suena a soltar el volante. Pero su propio equipo publicó cómo lo hace: pruebas obligatorias, varios agentes que buscan fallas y votan, revisión de seguridad que puede frenar, lanzamiento por etapas y regreso rápido."
+        },
+        {
+          "type": "kvtable",
+          "h": "Cuánta revisión humana, según el riesgo",
+          "rows": [
+            [
+              "Bajo: textos, ayuda, uso interno",
+              "Ninguna, si pasan todas las pruebas."
+            ],
+            [
+              "Medio: cambios normales",
+              "Una persona."
+            ],
+            [
+              "Alto: cobros, accesos, datos de clientes",
+              "Siempre personas; en lo más delicado, dos."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Lo que reportan, con cuidado",
+          "body": "Dicen que entre junio y octubre de 2026 los cambios se multiplicaron por más de siete, y los que tuvieron que echar para atrás bajaron dos tercios. Son datos de la propia empresa, sin revisión externa, y no cuentan las fallas que arreglaron hacia adelante. Muestra que se puede, <em>con esa red</em>."
+        },
+        {
+          "type": "concept",
+          "h": "El automático no es una caja fuerte",
+          "body": "Los permisos automáticos bajan el riesgo; no lo quitan. Un estudio externo de noviembre vio que, con encargos vagos, dejaban pasar más de la mitad de lo que se salía del encargo. Simon Willison recomienda, además, que un agente sin supervisión trabaje en un espacio aislado cuando puede leer cosas de extraños."
+        },
+        {
+          "type": "concept",
+          "h": "La pregunta que ordena todo",
+          "body": "«Si la IA se equivoca <em>una</em> vez en esto, ¿lo puedo deshacer?»<br/><strong>Sí:</strong> suéltalo con permisos automáticos y una prueba.<br/><strong>No:</strong> quítale el permiso, pon un candado o déjalo con tu firma.<br/>Una tienda de mascotas suelta el acomodo de fotos y deja con firma los reembolsos."
+        },
+        {
+          "type": "concept",
+          "h": "Rutinas que cuidan, no que crean",
+          "body": "Las rutinas de Cherny son de mantenimiento: limpiar lo que ya no se usa, buscar fallas, actualizar documentos. Es buen lugar para empezar, porque el resultado se comprueba fácil. En una herramienta interna: «cada viernes prueba los cinco recorridos principales y avísame solo si algo falló; no corrijas nada sin mi sí»."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Equipo de Claude Code (15 oct 2026) y Anthropic sobre su revisión de código, con cifras propias. La pregunta es de Lydia Hallie (16 dic 2026). Contrapeso: arXiv 2611.39420 y Simon Willison (27 ago 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Una boutique quiere permisos automáticos para tres cosas. ¿Cuál deja con firma?",
+          "options": [
+            "Renombrar todas las fotos del catálogo nuevo de verano",
+            "Devolver dinero a la tarjeta de una clienta",
+            "Escribir borradores de descripciones",
+            "Ordenar las tallas en la hoja interna"
+          ],
+          "correct": 1,
+          "explanation": "El dinero devuelto no se recupera fácil.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Lees que una empresa ya no revisa a mano un tercio de sus cambios. ¿Qué conclusión es correcta?",
+          "options": [
+            "Lo hacen con lo de bajo riesgo y con muchas pruebas debajo",
+            "Revisar a mano ya no le sirve a ninguna empresa, sea chica o grande",
+            "Es mentira, porque lo dice la misma empresa que vende",
+            "Tú también puedes dejar de revisar desde esta semana"
+          ],
+          "correct": 0,
+          "explanation": "La cifra tiene sentido junto con la red que la sostiene.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "8.caso",
+      "title": "Caso a resolver · La herramienta de la papelería",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "De la noche a la mañana",
+          "body": "Una papelería con tres sucursales tiene una app interna de pedidos que hizo su encargada con IA. Lee un hilo famoso y decide copiarlo hoy: permisos automáticos para todo, una rutina que corrija fallas sola cada noche y el encargo «mejora la app y hazla más rápida». No hay respaldo ni pruebas."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué hace primero?",
+          "options": [
+            "Un equipo de agentes, uno por sucursal, con su propio coordinador",
+            "Los permisos automáticos, para no tener que contestar tantas preguntas al día",
+            "La rutina nocturna, para que la app empiece a mejorar cuanto antes",
+            "Un respaldo probado y un skill «verificar» con los recorridos principales"
+          ],
+          "correct": 3,
+          "explanation": "Primero la red. Luego se suelta.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo reescribe el encargo?",
+          "options": [
+            "«Abre el archivo principal, busca lo que esté lento, cámbialo y avísame en cada paso»",
+            "«Haz lo mismo que hacen los expertos del hilo, pero adaptado a una papelería chica»",
+            "«Que un pedido se capture en menos de un minuto, sin perder datos; mide antes y después»",
+            "«Mejora la app, hazla mucho más rápida y que quede perfecta, porque es muy importante»"
+          ],
+          "correct": 2,
+          "explanation": "Número, lo que no puede empeorar y prueba.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál versión de la rutina es sana para empezar?",
+          "options": [
+            "Cada noche prueba los recorridos y avisa si algo falló",
+            "Cada hora manda un mensaje que diga «todo bien»",
+            "Cada noche corrige todo lo que encuentre y lo publica solo",
+            "Cada noche rediseña una pantalla y espera quejas"
+          ],
+          "correct": 0,
+          "explanation": "Avisa y no toca nada. Subes un escalón cuando se lo gane.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "La app la usarán ahora también los clientes. ¿Qué documento actualiza de inmediato?",
+          "options": [
+            "El de diseño, para cambiar los colores",
+            "Ninguno, porque la app es la misma",
+            "El de seguridad, porque cambió quién entra",
+            "El de producto, para presumir ahí el logro con todos"
+          ],
+          "correct": 2,
+          "explanation": "«Solo la usan tres personas» dejó de ser cierto.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "8.order",
+      "title": "Copiar una práctica de un experto",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 pasos con ▲▼ y verifica.",
+      "items": [
+        "Escribe quién lo dice y qué vende",
+        "Pregunta qué red sostiene esa práctica",
+        "Elige una tarea tuya que se pueda deshacer",
+        "Mide cómo sale hoy",
+        "Prueba la práctica en tres casos",
+        "Quédatela solo si el resultado mejoró"
+      ],
+      "explanation": "Primero revisas la fuente y lo que tiene debajo. Luego la pruebas en algo seguro, con una medición antes y otra después."
+    },
+    {
+      "id": "8.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Cómo pides trabajo grande a una IA sin perder el control?",
+          "hint": "Meta grande, piezas chicas.",
+          "keywords": [
+            "resultado",
+            "número",
+            "maqueta",
+            "pieza"
+          ],
+          "model": "Digo el resultado y no los pasos, con un número cuando se puede medir, lo que no debe empeorar y hasta dónde puede tocar. Pido la versión grande como meta, pero reviso primero una maqueta y apruebo pieza por pieza. Si se desvía demasiado, empiezo de nuevo con lo aprendido. Y guardo una lista de lo que todavía no pudo, para intentarlo con el siguiente modelo.",
+          "explanation": "Une dos consejos que parecen opuestos: soñar grande y construir por partes."
+        },
+        {
+          "type": "recall",
+          "q": "Alguien dice: «los expertos ya dejan que la IA apruebe todo». ¿Qué le contestas?",
+          "hint": "¿Qué hay debajo?",
+          "keywords": [
+            "pruebas",
+            "riesgo",
+            "deshacer",
+            "firma"
+          ],
+          "model": "Que eso funciona porque debajo hay una red: pruebas obligatorias, varios revisores, lanzamiento por etapas y regreso rápido. Y que ni ellos lo hacen con todo: lo de alto riesgo, como cobros y accesos, sigue con personas. Yo pregunto si puedo deshacer el error. Si sí, lo suelto con una prueba. Si no, se queda con mi firma. Además, quien lo cuenta trabaja en la empresa que vende la herramienta.",
+          "explanation": "La pregunta de una línea: si se equivoca una vez, ¿lo puedo deshacer?"
+        }
+      ]
+    },
+    {
+      "id": "8.flash",
+      "title": "Flashcards del Módulo 8",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿Cómo se toma el consejo de quien fabrica la herramienta?",
+          "a": "Como una idea para probar y medir, no como prueba."
+        },
+        {
+          "q": "La práctica que más dura, según Cherny",
+          "a": "Darle a la IA una forma de comprobar su trabajo."
+        },
+        {
+          "q": "Skill «verificar»",
+          "a": "Recorrer la herramienta como usuario, intentar romperla y contar qué no se pudo probar."
+        },
+        {
+          "q": "Primero la prueba",
+          "a": "Escribir qué debe pasar, ver qué falla hoy y después cambiar."
+        },
+        {
+          "q": "¿Qué pasa si el agente cambia la prueba?",
+          "a": "No aprobó. Se revisa por qué la tocó."
+        },
+        {
+          "q": "Meta con número",
+          "a": "«Menos de un segundo; mide, corrige y repite.»"
+        },
+        {
+          "q": "Cinco partes de un encargo largo",
+          "a": "Resultado, prueba, lo que no puede empeorar, hasta dónde y cuándo parar."
+        },
+        {
+          "q": "Cherny y Shihipar no coinciden en…",
+          "a": "Pedir todo de una o construir por piezas."
+        },
+        {
+          "q": "Tres archivos de principios",
+          "a": "Producto, diseño y seguridad."
+        },
+        {
+          "q": "Riesgo de esos archivos",
+          "a": "Envejecen: ponles fecha."
+        },
+        {
+          "q": "Si la IA decidió mal, pregunta…",
+          "a": "¿Qué contexto le habría hecho falta?"
+        },
+        {
+          "q": "La pregunta que ordena los permisos",
+          "a": "Si se equivoca una vez, ¿lo puedo deshacer?"
+        },
+        {
+          "q": "Primera rutina recomendable",
+          "a": "De mantenimiento: probar y avisar, sin corregir sola."
+        }
+      ]
+    }
+  ]
+}

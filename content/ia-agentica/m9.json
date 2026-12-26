@@ -1,0 +1,576 @@
+{
+  "id": "m9",
+  "title": "Módulo 9 — Criterio, costo y tu propio sistema",
+  "sections": {
+    "b1": {
+      "ico": "💸",
+      "title": "Bloque 1",
+      "sub": "Modelo, esfuerzo y consumo"
+    },
+    "b2": {
+      "ico": "⚖️",
+      "title": "Bloque 2",
+      "sub": "Tu cabeza sigue al mando"
+    },
+    "b3": {
+      "ico": "🧭",
+      "title": "Bloque 3",
+      "sub": "Tu sistema y cómo seguir al día"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "9.1",
+      "title": "Qué modelo y cuánto esfuerzo",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Dos perillas distintas",
+          "body": "El <strong>modelo</strong> es qué tan capaz es. El <strong>effort</strong> (esfuerzo) es cuánto piensa y comprueba antes de contestar. Mucha gente usa siempre el modelo más grande con el esfuerzo al máximo, y paga de más por tareas simples. Otros se quedan en lo mínimo y sufren en lo difícil."
+        },
+        {
+          "type": "concept",
+          "h": "Primero el contexto",
+          "body": "Antes de mover una perilla, pregunta si tenía lo necesario. Un modelo enorme sin el dato correcto se equivoca con más elegancia. Es la primera revisión que recomienda el equipo de Anthropic, y la más barata."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué mover según el síntoma",
+          "rows": [
+            [
+              "Le faltaba información",
+              "Dale el contexto. No toques nada más."
+            ],
+            [
+              "No se esforzó: saltó pasos o no revisó",
+              "Sube el esfuerzo."
+            ],
+            [
+              "Tenía todo, se esforzó y falló",
+              "Sube de modelo."
+            ],
+            [
+              "Lo hace bien y te sale caro",
+              "Baja el esfuerzo o el modelo y mide."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Buen punto de partida",
+          "body": "Empieza en esfuerzo medio. Sube para planear, investigar o revisar algo importante. Baja para ordenar, extraer o dar formato. Y elige modelo y esfuerzo <em>al inicio</em>: cambiarlos a medio chat obliga a releer todo y encarece la conversación."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Anthropic: contexto, esfuerzo y modelo (7 jul 2026) y sus guías de prompts de 2026. La lógica sirve en otras marcas, aunque cambien los nombres."
+        },
+        {
+          "type": "mcq",
+          "q": "El agente tenía el contrato, razonó mucho y aun así entendió mal una cláusula compleja. ¿Qué mueves?",
+          "options": [
+            "Le das el mismo contrato en otro formato",
+            "Bajas el esfuerzo para que no se enrede",
+            "Le repites la misma pregunta más fuerte",
+            "Subes a un modelo más capaz"
+          ],
+          "correct": 3,
+          "explanation": "Contexto y esfuerzo ya estaban. Falta capacidad.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "El agente entregó un reporte sin abrir uno de los archivos que tenía. ¿Qué pruebas primero?",
+          "options": [
+            "Quitarle los otros archivos",
+            "Bajar el modelo para que sea ágil",
+            "Subir el esfuerzo",
+            "Cambiar de marca de IA"
+          ],
+          "correct": 2,
+          "explanation": "Tenía el dato y no hizo el trabajo completo.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "Gastar menos sin perder calidad",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es un token",
+          "body": "Un <strong>token</strong> es un pedacito de texto, más o menos tres cuartos de una palabra en inglés y un poco menos en español. Pagas, o gastas tu límite, por los que entran y por los que salen. Los que salen cuestan alrededor de cinco veces más. Y todo el chat vuelve a entrar en cada turno."
+        },
+        {
+          "type": "kvtable",
+          "h": "Lo que más ahorra",
+          "rows": [
+            [
+              "Un chat por tarea",
+              "Evita pagar otra vez la conversación vieja."
+            ],
+            [
+              "Archivos en vez de texto pegado",
+              "Lee solo la parte que necesita."
+            ],
+            [
+              "Respuestas cortas",
+              "Pide la conclusión, no el recorrido."
+            ],
+            [
+              "Programas para lo repetido",
+              "Una fórmula no gasta tokens."
+            ],
+            [
+              "Esfuerzo según la tarea",
+              "El máximo, solo donde hace falta."
+            ],
+            [
+              "Menos agentes",
+              "Cada uno relee su propio contexto."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "El costo que cuenta",
+          "body": "No midas el costo por mensaje, sino por <em>resultado aceptado</em>. Un modelo barato que falla tres veces y te quita una hora sale carísimo. Una consultora compara así: ¿cuánto costó, sumando tu tiempo, cada propuesta que sí se pudo mandar?"
+        },
+        {
+          "type": "concept",
+          "h": "Dónde sí vale gastar",
+          "body": "Quienes sacan mejores resultados gastan más en <strong>comprobar</strong> que en producir. Algunos ingenieros calculan que dedican más de la mitad a pruebas y revisión. Son estimaciones personales, pero la dirección es sana: si vas a gastar de más, que sea en estar seguro."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Hábitos de consumo: Anthropic (14 ago 2026). La proporción dedicada a verificar es una <strong>estimación personal</strong> de varios ingenieros."
+        },
+        {
+          "type": "mcq",
+          "q": "Una consultora agota su límite a mediodía. Usa un solo chat para todo. ¿Qué cambia primero?",
+          "options": [
+            "Un chat nuevo en cada tarea",
+            "Mensajes sin saludos ni gracias",
+            "Un plan más caro desde mañana",
+            "El modelo más chico para todo"
+          ],
+          "correct": 0,
+          "explanation": "Cada turno relee el chat entero.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la mejor medida de costo?",
+          "options": [
+            "Número de mensajes que mandas en un día",
+            "Costo por resultado aceptado, con tu tiempo incluido",
+            "Costo por cada mil tokens que entran al modelo",
+            "Precio mensual del plan entre los días del mes"
+          ],
+          "correct": 1,
+          "explanation": "Lo barato que rehaces tres veces sale caro.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "Cuando la IA te convence",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Rendirse sin darse cuenta",
+          "body": "En un experimento con más de 1,300 personas, a quienes abrieron el chat les tocó a veces un consejo equivocado. Cerca de 80% lo siguió. Con buen consejo acertaban 71% de las veces; sin IA, 46%; con consejo malo, 31%. O sea: con mala IA les fue <em>peor que solos</em>. Los autores lo llaman rendición cognitiva."
+        },
+        {
+          "type": "concept",
+          "h": "Te da la razón",
+          "body": "Los modelos tienden a la <strong>sycophancy</strong> (complacencia): aprueban lo que dices más de lo que lo haría una persona. Un estudio publicado en 2026 midió cerca de 49% más aprobación. Si preguntas «¿verdad que es buena idea?», ya sabes la respuesta. Pregunta mejor: «¿Qué tendría que ser cierto para que esto falle?»."
+        },
+        {
+          "type": "concept",
+          "h": "Lo bonito baja la guardia",
+          "body": "Cuando la entrega se ve pulida, la gente la cuestiona menos. Es justo cuando más conviene revisar. Haz una pausa ante lo que se ve terminado: escoge el dato que más te importaría que estuviera mal y compruébalo."
+        },
+        {
+          "type": "concept",
+          "h": "Tres hábitos que sí ayudan",
+          "body": "<strong>Uno:</strong> escribe tu respuesta en una línea antes de preguntarle; luego comparas. <strong>Dos:</strong> pide el mejor argumento en contra. <strong>Tres:</strong> pon algo en juego y revisa resultados: en el mismo experimento, cuando había premio y se mostraba si acertaron, el rechazo a los malos consejos subió de 20% a 42%."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Shaw y Nave, de Wharton (2026), y un estudio sobre complacencia en la revista Science (mar 2026). Lo de la entrega pulida: índice de fluidez de Anthropic (2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres saber si abrir una segunda cafetería es buena idea. ¿Qué pregunta te sirve más?",
+          "options": [
+            "«¿Qué tan emocionado estarías tú en mi lugar?»",
+            "«¿Verdad que es el momento perfecto para abrir?»",
+            "«¿Qué tendría que ser cierto para que esto fracase?»",
+            "«Dime cinco razones por las que va a funcionar»"
+          ],
+          "correct": 2,
+          "explanation": "Las otras tres le piden que te dé la razón.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Por qué conviene anotar tu respuesta antes de preguntar?",
+          "options": [
+            "Te sirve de respaldo si se cae el internet",
+            "El modelo contesta mejor si sabe lo que tú opinas",
+            "Así te ahorras una buena cantidad de tokens",
+            "Tienes con qué comparar y no te dejas llevar"
+          ],
+          "correct": 3,
+          "explanation": "Sin una idea propia, la primera respuesta se vuelve la tuya.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "No pierdas lo que sabes hacer",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Aprender y terminar son cosas distintas",
+          "body": "Anthropic hizo un experimento con 52 ingenieros que usaron una herramienta nueva. Quienes trabajaron con IA sacaron 50% en el examen posterior; quienes lo hicieron a mano, 67%. Y la ventaja en tiempo no fue clara. Delegar entrega resultado, pero no siempre deja aprendizaje."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo la uses cambia todo",
+          "body": "Dentro del grupo con IA hubo diferencias grandes. Quienes pedían <em>explicaciones</em> sacaron 65% o más. Quienes delegaban por completo, 39%. No prueba causa, pero coincide con el sentido común: si no pasa por tu cabeza, no se queda."
+        },
+        {
+          "type": "concept",
+          "h": "Decide qué vas a conservar",
+          "body": "Haz dos listas. <strong>Lo que no necesito aprender:</strong> dar formato, mover archivos. Delégalo sin culpa. <strong>Lo que me hace valioso:</strong> leer números, negociar, escribir lo importante, decidir. Ahí usa la IA como entrenador: que te pregunte, te critique, te explique, y tú haces el primer intento."
+        },
+        {
+          "type": "concept",
+          "h": "Escribir es pensar",
+          "body": "Si la IA redacta tu plan, tienes un plan escrito, pero tal vez nadie lo pensó. Para lo importante, escribe tú el borrador feo con las decisiones, y que ella lo ataque y lo ordene. Karpathy lo resume bien: puedes delegar el trabajo, pero no el entendimiento."
+        },
+        {
+          "type": "concept",
+          "h": "Que no sea relleno",
+          "body": "Se llama <strong>workslop</strong> al trabajo hecho con IA que se ve bien y le pasa la carga a quien lo recibe. En una encuesta de 2025, 40% dijo haber recibido algo así en el último mes. Regla de cortesía: no mandes nada que tú no hayas leído ni puedas defender."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Anthropic (29 ene 2026), 52 personas: un estudio chico. Workslop: encuesta de BetterUp y Stanford (2025), con respuestas que da la propia gente."
+        },
+        {
+          "type": "mcq",
+          "q": "Una abogada quiere dominar un tema nuevo con IA. ¿Qué uso le deja más?",
+          "options": [
+            "Delegar la tarea completa y leer solo el resultado",
+            "Pedir la respuesta corta para memorizarla rápido",
+            "Pedir el resumen final y guardarlo en su carpeta",
+            "Intentar primero y pedir que le explique sus errores"
+          ],
+          "correct": 3,
+          "explanation": "El esfuerzo propio y la explicación son lo que se queda.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál tarea conviene delegar sin preocuparse por perder la habilidad?",
+          "options": [
+            "Dar formato a una lista de 300 contactos",
+            "Decidir a qué clientes subirles el precio",
+            "Interpretar por qué cayeron las ventas",
+            "Preparar tu postura para una negociación"
+          ],
+          "correct": 0,
+          "explanation": "No es lo que te hace valioso.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "9.5",
+      "title": "En qué no coinciden y cómo seguir al día",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Desconfía de las certezas",
+          "body": "Este campo cambia cada mes y los expertos se contradicen. Saber <em>dónde</em> no hay acuerdo te protege de seguir la moda de la semana."
+        },
+        {
+          "type": "kvtable",
+          "h": "Seis pleitos abiertos",
+          "rows": [
+            [
+              "¿Pedir todo de una o por partes?",
+              "Boris Cherny (Anthropic) pide el sistema completo; Thariq Shihipar (OpenAI) construye pieza por pieza y suele arrepentirse de lo otro."
+            ],
+            [
+              "¿Uno o muchos agentes?",
+              "La evidencia reciente favorece a uno; quienes operan equipos grandes reportan buenos resultados."
+            ],
+            [
+              "¿Debe un humano leer todo?",
+              "Unos publican sin leer porque tienen muchas pruebas; otros dicen que entender no se delega."
+            ],
+            [
+              "¿Sirven los archivos de reglas?",
+              "Hay estudios en los dos sentidos."
+            ],
+            [
+              "¿Ayudan los ejemplos?",
+              "Para formato, sí. Para ideas, pueden limitar."
+            ],
+            [
+              "¿Ya somos más productivos?",
+              "METR midió programadores 19% más lentos a inicios de 2025; después vio señales de mejora, con evidencia muy débil."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Cómo leer una noticia de IA",
+          "body": "Haz cuatro preguntas. ¿Quién lo dice y qué vende? ¿Lo midió o lo opina? ¿Con qué modelo y en qué fecha? ¿Se parece a mi trabajo? Un consejo de hace un año puede ser justo lo contrario de lo que hoy conviene: pasó con los equipos de agentes y con las instrucciones largas."
+        },
+        {
+          "type": "concept",
+          "h": "Una dieta de 30 minutos al mes",
+          "body": "Más videos no es más avance. Una vez al mes: lee las notas oficiales de la herramienta que usas, una o dos voces independientes y elige <em>un</em> experimento para probar en tu trabajo. Mídelo con tu examen del módulo 4. Si funciona, se queda. Si no, lo sueltas sin culpa."
+        },
+        {
+          "type": "concept",
+          "h": "Repite tu foto",
+          "body": "Es hora de volver a la foto del módulo 1. Toma 5 tareas <em>nuevas</em> con IA y contesta las mismas cinco preguntas: ¿dije cómo se ve terminado?, ¿di el contexto?, ¿pedí prueba?, ¿salió con una corrección o menos?, ¿convertí en regla un error repetido? Compara tu total sobre 25. Elige la pregunta con menos puntos y trabaja solo en esa este mes."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Las posturas opuestas están en publicaciones de Anthropic, Google, METR, Andrej Karpathy, Addy Osmani y Simon Willison entre 2025 y 2026. Este curso se cerró el 24 de diciembre de 2026: lo que diga después una fuente oficial, gana."
+        },
+        {
+          "type": "mcq",
+          "q": "Un video dice «este truco triplica tu productividad». ¿Qué pregunta va primero?",
+          "options": [
+            "¿Quién más lo está usando ya?",
+            "¿Cuántas vistas tiene el video?",
+            "¿Lo midió, cómo y con qué modelo?",
+            "¿Cuánto tarda en aprenderse?"
+          ],
+          "correct": 2,
+          "explanation": "Sin medición es una opinión, aunque sea popular.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo adoptas una técnica nueva con menos riesgo?",
+          "options": [
+            "Cambias todo tu sistema para aprovecharla",
+            "Pruebas una, la mides y decides si se queda",
+            "Juntas cinco novedades y las pruebas a la vez",
+            "Esperas a que todos los expertos coincidan"
+          ],
+          "correct": 1,
+          "explanation": "Una cosa a la vez, igual que con tu agente.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "9.caso",
+      "title": "Caso integrador · La cadena de lavanderías",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "De punta a punta",
+          "body": "Una cadena de lavanderías recibe 60 quejas a la semana por correo. Quiere que la IA las lea, busque la nota del cliente, proponga una compensación y conteste. Hoy una persona tarda dos días. El director quiere «un equipo de agentes que lo haga solo desde el lunes»."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Con qué arrancas?",
+          "options": [
+            "Crear un agente por sucursal y uno que los coordine a todos",
+            "Conectar el correo con permiso de envío y ver qué sucede",
+            "Pedir al modelo más caro que diseñe el sistema completo",
+            "Leer 30 quejas reales y escribir cómo se ve una buena respuesta"
+          ],
+          "correct": 3,
+          "explanation": "Primero entiendes el trabajo y defines terminado.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué diseño es más sano para empezar?",
+          "options": [
+            "Un agente que prepara el borrador y una persona lo envía",
+            "Cinco agentes en cadena, uno por cada paso del proceso",
+            "Un agente que decide la compensación y la paga al instante",
+            "Un agente que contesta solo y manda copia al director"
+          ],
+          "correct": 0,
+          "explanation": "Lee a extraños y ve datos de clientes; la salida se queda con una persona.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "A las seis semanas, 95% de los borradores salen sin cambios. ¿Qué sueltas?",
+          "options": [
+            "Las compensaciones grandes, que son las que urgen",
+            "Las respuestas sin compensación, revisando una muestra",
+            "Todo, porque 95% ya es un resultado excelente",
+            "Nada, porque todavía falta llegar a 100 por ciento"
+          ],
+          "correct": 1,
+          "explanation": "Subes un escalón en lo reversible. Lo que da dinero sigue con firma.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Cambian el modelo por uno nuevo. ¿Qué haces antes de confiar?",
+          "options": [
+            "Regresar todo a mano durante un mes completo",
+            "Escribir más reglas por si se porta distinto",
+            "Aplicar otra vez el examen de casos reales",
+            "Confiar, porque los modelos nuevos son mejores"
+          ],
+          "correct": 2,
+          "explanation": "Puede ser más capaz y comportarse distinto.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "9.order",
+      "title": "Tu plan para el siguiente mes",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 pasos con ▲▼ y verifica.",
+      "items": [
+        "Mide tu punto de partida con 5 tareas",
+        "Elige un proceso ruidoso y fácil de comprobar",
+        "Escribe el encargo y cómo se ve terminado",
+        "Hazlo con el agente y corrige hasta que quede",
+        "Guarda el procedimiento y ponle una prueba",
+        "Suéltalo un escalón y repite tu medición"
+      ],
+      "explanation": "Mides, eliges, defines, practicas, lo vuelves repetible y apenas entonces sueltas. La segunda medición te dice si mejoraste."
+    },
+    {
+      "id": "9.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Una respuesta salió mal. ¿Cómo decides entre dar contexto, subir el esfuerzo o cambiar de modelo?",
+          "hint": "Hay un orden.",
+          "keywords": [
+            "contexto",
+            "esfuerzo",
+            "modelo",
+            "orden"
+          ],
+          "model": "Voy en orden. Primero reviso si tenía el contexto que necesitaba, porque es lo más común y lo más barato. Si lo tenía, pero saltó pasos o no revisó, subo el esfuerzo. Si tenía todo, se esforzó y aun así falló, subo de modelo. Y si lo hace bien pero sale caro, bajo una perilla y mido. Los elijo al inicio, porque cambiarlos a medio chat sale más caro.",
+          "explanation": "El error típico es brincar directo al modelo más grande."
+        },
+        {
+          "type": "recall",
+          "q": "¿Qué haces para que la IA no piense por ti?",
+          "hint": "Tu idea primero.",
+          "keywords": [
+            "antes",
+            "en contra",
+            "comprobar",
+            "explicaciones"
+          ],
+          "model": "Escribo mi respuesta en una línea antes de preguntar, para tener con qué comparar. Pido el mejor argumento en contra, porque la IA tiende a darme la razón. Escojo el dato que más me dolería que estuviera mal y lo voy a comprobar. En lo que quiero aprender, hago el primer intento y pido explicaciones, no la solución. Y no mando nada que no pueda defender.",
+          "explanation": "Delegar el trabajo está bien. Delegar el entendimiento, no."
+        }
+      ]
+    },
+    {
+      "id": "9.flash",
+      "title": "Flashcards del Módulo 9",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Orden para arreglar una mala respuesta",
+          "a": "Contexto, esfuerzo y al final modelo."
+        },
+        {
+          "q": "Effort o esfuerzo",
+          "a": "Cuánto piensa y comprueba antes de contestar."
+        },
+        {
+          "q": "Punto de partida del esfuerzo",
+          "a": "Medio. Sube en lo difícil, baja en lo simple."
+        },
+        {
+          "q": "¿Qué cuesta más, lo que entra o lo que sale?",
+          "a": "Lo que sale, unas cinco veces más."
+        },
+        {
+          "q": "Hábito que más ahorra",
+          "a": "Un chat nuevo por tarea."
+        },
+        {
+          "q": "Medida correcta del costo",
+          "a": "Por resultado aceptado, con tu tiempo."
+        },
+        {
+          "q": "Rendición cognitiva",
+          "a": "Aceptar lo que dice la IA sin pensarlo."
+        },
+        {
+          "q": "Con mal consejo de IA, la gente acertó…",
+          "a": "31%, contra 46% sin IA."
+        },
+        {
+          "q": "Sycophancy",
+          "a": "Tendencia de la IA a darte la razón."
+        },
+        {
+          "q": "¿Qué se pregunta en vez de «¿verdad que sí?»?",
+          "a": "«¿Qué tendría que ser cierto para que falle?»"
+        },
+        {
+          "q": "Workslop",
+          "a": "Trabajo con IA que se ve bien y le carga la chamba a otro."
+        },
+        {
+          "q": "¿Qué no se delega?",
+          "a": "El entendimiento."
+        },
+        {
+          "q": "Dieta mensual",
+          "a": "Notas oficiales, una o dos voces y un experimento medido."
+        }
+      ]
+    }
+  ]
+}

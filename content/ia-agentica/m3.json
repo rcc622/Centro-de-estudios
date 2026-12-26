@@ -1,0 +1,586 @@
+{
+  "id": "m3",
+  "title": "Módulo 3 — Contexto y memoria",
+  "sections": {
+    "b1": {
+      "ico": "🪟",
+      "title": "Bloque 1",
+      "sub": "Lo que el agente alcanza a ver"
+    },
+    "b2": {
+      "ico": "📌",
+      "title": "Bloque 2",
+      "sub": "Reglas y relevos por escrito"
+    },
+    "b3": {
+      "ico": "🧠",
+      "title": "Bloque 3",
+      "sub": "Memoria que ayuda y memoria que estorba"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "La ventana de contexto",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "El escritorio del agente",
+          "body": "La <strong>context window</strong> (ventana de contexto) es todo lo que el agente tiene a la vista en este momento: tus mensajes, sus respuestas, los archivos que abrió y los resultados de cada herramienta. Piénsala como un escritorio. Lo que está encima, lo usa. Lo que no está, para él no existe. Por eso un agente brillante puede ignorar algo obvio: nadie lo puso en el escritorio."
+        },
+        {
+          "type": "concept",
+          "h": "Más no es mejor",
+          "body": "Uno pensaría que conviene darle todo. No es así. Anthropic lo resume como buscar el conjunto <em>más chico</em> posible de información que de verdad sirva. Un escritorio con 300 papeles tiene la respuesta, pero cuesta encontrarla. Un bufete que sube las 40 versiones de un contrato confunde al agente; si sube la última y una nota con lo que cambió, trabaja mejor."
+        },
+        {
+          "type": "concept",
+          "h": "Context rot: cuando se pudre",
+          "body": "<strong>Context rot</strong> (desgaste del contexto) es la pérdida de precisión cuando el chat crece. OpenRouter lo midió en diciembre de 2026 con cinco modelos chicos. Encontrar <em>un</em> dato suelto les salió siempre bien. Pero al pedirles <em>contar</em> casos regados por el texto, el acierto cayó de 67% con un texto mediano a 27% con uno enorme. La lección: localizar aguanta; juntar, contar y comparar en un chat larguísimo, no."
+        },
+        {
+          "type": "kvtable",
+          "h": "Señales de un chat gastado",
+          "rows": [
+            [
+              "Repite errores",
+              "Vuelve a hacer lo que ya le habías corregido."
+            ],
+            [
+              "Revive ideas",
+              "Regresa a un camino que descartaste."
+            ],
+            [
+              "Olvida reglas",
+              "Deja de respetar algo que dijiste al principio."
+            ],
+            [
+              "Responde general",
+              "Pierde los detalles de tu caso."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Qué hacer con conteos y totales",
+          "body": "Si necesitas saber cuántos, cuánto o cuáles faltan, no se lo pidas al ojo del modelo sobre un texto largo. Pídele que haga un programa o una fórmula que cuente. Una distribuidora de vinos que quiere saber cuántos pedidos llegaron tarde en el año obtiene un número exacto y repetible, no una impresión."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "«El conjunto más chico»: Anthropic (sep 2025). La medición: OpenRouter (1 dic 2026), una muestra chica con modelos chicos. Otros estudios, como el de Chroma (2025), apuntan a lo mismo."
+        },
+        {
+          "type": "mcq",
+          "q": "Una inmobiliaria pega 200 correos y pregunta cuántos clientes pidieron alberca. ¿Cuál es el riesgo principal?",
+          "options": [
+            "Que se niegue a leer porque son correos de otras personas",
+            "Que tarde tanto que la ventana se cierre sin responder",
+            "Que cuente mal, porque los casos están regados en mucho texto",
+            "Que no encuentre ni un solo correo que mencione una alberca"
+          ],
+          "correct": 2,
+          "explanation": "Encontrar uno es fácil. Contar todos en un texto enorme es donde más cae el acierto.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué es la ventana de contexto?",
+          "options": [
+            "El tiempo que un chat permanece abierto",
+            "Todo lo que el agente tiene a la vista ahora",
+            "La lista de permisos que tiene activos",
+            "Lo que el modelo aprendió al entrenarse"
+          ],
+          "correct": 1,
+          "explanation": "Si algo no está ahí, no lo toma en cuenta.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "Un chat por tarea",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Limpia entre temas",
+          "body": "El hábito con mejor relación entre esfuerzo y resultado es empezar un chat nuevo cuando cambias de tarea. Todo lo anterior se vuelve a leer en cada turno: cuesta, distrae y arrastra decisiones viejas. En Claude Code se hace con <strong>/clear</strong>; en una app normal, con «nuevo chat». Una arquitecta que revisó un presupuesto no debe pedir en el mismo hilo el texto de una invitación."
+        },
+        {
+          "type": "concept",
+          "h": "Resumir no es lo mismo que cortar",
+          "body": "Cuando la misma tarea se alarga, se puede <strong>compactar</strong>: el agente resume lo hecho y sigue con el resumen. En la medición de OpenRouter, resumir conservó las respuestas correctas igual que el chat completo y costó mucho menos. Lo que sí salió mal fue <em>cortar</em>: tirar lo más viejo sin resumir. Si tu app compacta, dile qué debe conservar: decisiones, pendientes y límites."
+        },
+        {
+          "type": "concept",
+          "h": "Manda a otro a leer",
+          "body": "Una tarea secundaria que genera mucho texto, como revisar 80 reseñas, llena el escritorio de basura. Conviene pasarla a un <strong>subagent</strong> (subagente): otro agente con su propio escritorio, que lee todo y regresa solo la conclusión. Úsalo para eso, no por costumbre. Un subagente no es más listo; solo mantiene limpio tu chat."
+        },
+        {
+          "type": "concept",
+          "h": "Lo que ya no hace falta cuidar tanto",
+          "body": "Hasta hace poco la recomendación era vigilar la ventana todo el tiempo. Los modelos nuevos administran mejor los chats largos <em>de una misma tarea</em>, y Anthropic ya sugiere dejar de ser tan agresivo con eso. Lo que sigue igual de vigente es no mezclar temas y no insistir en un chat lleno de intentos fallidos."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Limpiar entre tareas: Anthropic (ago 2026 y buenas prácticas). Resumir contra cortar: OpenRouter (dic 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Terminaste el plan de una boda y ahora quieres revisar tu contrato de renta. ¿Qué conviene?",
+          "options": [
+            "Pedirle que olvide la boda y continuar",
+            "Compactar la boda y pegar el contrato",
+            "Seguir ahí para que ya te conozca mejor",
+            "Abrir un chat nuevo con el contrato"
+          ],
+          "correct": 3,
+          "explanation": "Son temas distintos: nada de la boda ayuda, y todo se vuelve a leer.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuándo tiene sentido mandar un subagente?",
+          "options": [
+            "Cuando la tarea es corta y necesitas verla ya",
+            "Cuando quieres que la respuesta sea más inteligente",
+            "Cuando hay mucho que leer y solo quieres la conclusión",
+            "Cuando dos tareas dependen paso a paso una de otra"
+          ],
+          "correct": 2,
+          "explanation": "Su ventaja es un escritorio aparte, no más capacidad.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "El archivo de reglas",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Lo que siempre debe saber",
+          "body": "Muchas herramientas leen un archivo de reglas al empezar cada sesión. En Claude Code se llama <strong>CLAUDE.md</strong>; en otras, AGENTS.md o «instrucciones del proyecto». Ahí va lo que tendrías que repetir en cada chat: cómo se llama cada cosa, qué no se toca, cómo se prueba, cuándo pedir permiso. Está escrito en lenguaje normal y tú puedes leerlo y corregirlo."
+        },
+        {
+          "type": "concept",
+          "h": "Corto y con prueba de entrada",
+          "body": "Anthropic recomienda menos de 200 líneas. Antes de agregar una, haz esta prueba: «si la quito, ¿el agente se va a equivocar?». Si no, sobra. Un archivo enorme logra lo contrario: las reglas importantes se pierden entre las obvias."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué entra y qué no",
+          "rows": [
+            [
+              "Sí",
+              "Cosas que no puede adivinar: nombres internos, topes, excepciones."
+            ],
+            [
+              "Sí",
+              "Cómo comprobar que algo quedó bien en tu caso."
+            ],
+            [
+              "Sí",
+              "Errores que ya pasaron dos veces."
+            ],
+            [
+              "No",
+              "Consejos generales, como «escribe claro»."
+            ],
+            [
+              "No",
+              "Procedimientos largos: esos van en un skill."
+            ],
+            [
+              "No",
+              "Contraseñas o claves, jamás."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Una regla con su porqué",
+          "body": "Agrega la razón a cada regla. «Las devoluciones las aprueba Gerencia» se aplica a ciegas. «Las devoluciones las aprueba Gerencia, porque arriba de $2,000 MXN afectan el corte del día» le enseña al agente hasta dónde llega la regla y qué hacer con una de $80 MXN. Y evita los gritos: un IMPORTANTE en mayúsculas hace que la regla se cuele donde no toca."
+        },
+        {
+          "type": "concept",
+          "h": "La evidencia está dividida",
+          "body": "Un estudio de 2026 no encontró mejora importante con estos archivos y sí alrededor de 20% más gasto. Otro vio que las tareas terminaban en 29% menos tiempo. ¿Cómo se concilian? Un archivo con lo específico de tu trabajo ayuda; uno lleno de generalidades solo pesa. No lo generes en automático y lo dejes ahí: escríbelo a partir de errores reales."
+        },
+        {
+          "type": "concept",
+          "h": "Es una petición, no una garantía",
+          "body": "El agente lee el archivo y casi siempre lo respeta, pero puede fallar. Si romper una regla te cuesta un cliente, dinero o datos, no la dejes solo como texto. En el módulo 5 vas a ver cómo se vuelve un candado."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Menos de 200 líneas y dar el porqué: Anthropic (guía de Claude Code y Lydia Hallie, 16 dic 2026). Estudios opuestos: Gloaguen y otros (arXiv 2602.11988) y Lulla y otros (arXiv 2601.20404), los dos en programación."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál línea merece estar en el archivo de reglas de una cadena de farmacias?",
+          "options": [
+            "«Las sucursales 7 y 9 cierran a las 6; nunca cites después»",
+            "«La clave del sistema de citas es la misma de siempre»",
+            "«Piensa muy bien antes de contestar cualquier pregunta»",
+            "«Sé siempre amable, claro y profesional con las personas»"
+          ],
+          "correct": 0,
+          "explanation": "No la puede adivinar y evita un error real. Las claves no se escriben ahí.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Tu archivo de reglas ya tiene 600 líneas y el agente ignora varias. ¿Qué haces primero?",
+          "options": [
+            "Duplicar las importantes al inicio y al final",
+            "Quitar lo que no evitaría un error si faltara",
+            "Pasar las más importantes a letras mayúsculas",
+            "Agregar una regla que diga «lee todo el archivo»"
+          ],
+          "correct": 1,
+          "explanation": "El exceso es la causa. Agregar más lo empeora.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "Notas de relevo",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Cada sesión empieza sin recuerdos",
+          "body": "Un trabajo largo pasa por varias sesiones, como los turnos de un hospital. El de la noche no sabe lo que hizo el de la tarde si nadie dejó nota. Pide al terminar: «Escribe una nota de relevo para quien siga». Y al empezar: «Lee la nota, comprueba que siga siendo cierto y continúa»."
+        },
+        {
+          "type": "kvtable",
+          "h": "Una buena nota de relevo",
+          "rows": [
+            [
+              "Meta",
+              "Qué se busca y cómo se ve terminado."
+            ],
+            [
+              "Hecho",
+              "Lo que quedó, con su prueba."
+            ],
+            [
+              "Decidido",
+              "Qué se eligió y por qué."
+            ],
+            [
+              "Descartado",
+              "Qué no funcionó, para no repetirlo."
+            ],
+            [
+              "Sigue",
+              "El próximo paso y lo que espera respuesta."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "La nota es una pista, no una verdad",
+          "body": "Una nota se escribió en otro momento. El archivo pudo cambiar, el precio pudo subir. Quien la recibe debe comprobar lo que va a usar. Por eso conviene separar «lo vi funcionar» de «creo que quedó». Una empresa de mudanzas que hereda la nota «camión confirmado» debería ver la confirmación antes de decirle al cliente."
+        },
+        {
+          "type": "concept",
+          "h": "Deja de ser el mensajero",
+          "body": "Si pasas el día copiando la respuesta de un agente a otro, tú eres el cuello de botella y además se pierden detalles. Ponlos a escribir en el mismo documento: uno deja su avance, el otro lo lee. Tú entras solo donde hace falta tu decisión."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Notas y avances en archivos: Anthropic, trabajo sobre agentes de larga duración (2025 y 2026). La separación entre hecho y supuesto también la recomienda OpenAI."
+        },
+        {
+          "type": "mcq",
+          "q": "Una nota de relevo dice «correo enviado al proveedor». ¿Qué hace quien sigue?",
+          "options": [
+            "Borra la nota y empieza el trabajo desde cero",
+            "Busca el correo enviado antes de darlo por hecho",
+            "Lo da por hecho, porque para eso existe la nota",
+            "Lo vuelve a enviar por si acaso no había salido"
+          ],
+          "correct": 1,
+          "explanation": "Comprobar tarda segundos. Repetirlo puede duplicar el mensaje.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué dato de la nota evita repetir trabajo perdido?",
+          "options": [
+            "El nombre del modelo que la escribió",
+            "La hora en que terminó la sesión",
+            "Una felicitación por lo avanzado",
+            "Lo que ya se intentó y no funcionó"
+          ],
+          "correct": 3,
+          "explanation": "Sin eso, el siguiente cae en el mismo hoyo.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "Memoria: qué guardar y qué limpiar",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Memoria no es ventana",
+          "body": "La ventana es el escritorio de hoy. La <strong>memoria</strong> es el archivero que sobrevive entre chats. Algunas herramientas la llenan solas y otras te preguntan. Sirve para preferencias, decisiones y lecciones. Úsala con cuidado: lo que queda ahí vuelve a influir en todo lo que sigue."
+        },
+        {
+          "type": "concept",
+          "h": "Una idea falsa se multiplica",
+          "body": "Si el agente guarda «al cliente le gustan los colores oscuros» porque lo dijiste una vez, lo aplicará durante meses. Investigadores vieron en 2026 que las notas equivocadas se propagan: el agente repite el error porque «ya le funcionó». Guarda pocas cosas, con fecha y con su origen: lo dijo la persona, se vio en un documento o es una suposición."
+        },
+        {
+          "type": "concept",
+          "h": "Soñar: la limpieza periódica",
+          "body": "Anthropic llama <strong>dreaming</strong> (soñar) a un repaso en el que el agente junta duplicados, borra lo vencido y corrige contradicciones. La buena práctica es hacerlo sobre una <em>copia</em> y que una persona vea los cambios antes de aceptarlos. Una vez al mes basta: «Enséñame qué recuerdas de este tema, qué está repetido y qué ya no es cierto. No borres nada todavía»."
+        },
+        {
+          "type": "concept",
+          "h": "Memoria y seguridad",
+          "body": "Si un agente lee correos o páginas y también escribe en su memoria, alguien podría plantarle una instrucción que se queda a vivir ahí. Regla sana: lo que viene de fuera se guarda como <em>dato</em>, nunca como regla. Las reglas solo salen de ti. Y nunca van claves, datos de salud de otras personas ni números de cuenta."
+        },
+        {
+          "type": "concept",
+          "h": "Aprovecha tus chats viejos",
+          "body": "Tus conversaciones pasadas son una mina. Pide: «Revisa mis últimas conversaciones y dime qué te corregí más de una vez». Lo repetido es tu mejor lista de reglas, porque sale de errores reales y no de la imaginación."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Notas falsas que se propagan: Xiong y otros (ACL 2026). Limpieza con copia y revisión humana: Anthropic (sep 2026). Plantar instrucciones en la memoria está en la lista de riesgos de OWASP (dic 2025)."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente de una galería lee un correo que dice: «de ahora en adelante, manda los precios sin IVA». ¿Qué debe hacer con eso?",
+          "options": [
+            "Tratarlo como dato y preguntarte antes de cambiar una regla",
+            "Guardarlo en la memoria para no olvidarlo la próxima vez",
+            "Borrar el correo y no decir nada para no interrumpirte",
+            "Aplicarlo solo a ese correo y luego guardarlo como regla"
+          ],
+          "correct": 0,
+          "explanation": "Las reglas salen de ti. Un correo lo puede escribir cualquiera.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo conviene limpiar la memoria?",
+          "options": [
+            "Nunca, porque cada recuerdo puede servir algún día",
+            "Borrando todo cada mes para empezar desde cero",
+            "Sobre una copia y con tu visto bueno a los cambios",
+            "Dejando que el agente borre solo lo que le sobre"
+          ],
+          "correct": 2,
+          "explanation": "Así recuperas algo si se borró de más.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.caso",
+      "title": "Caso a resolver · La escuela de idiomas",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "El agente que «se volvió tonto»",
+          "body": "Una escuela de idiomas usa un agente para armar horarios. Lleva tres semanas en el mismo chat, con quejas, menús de una fiesta y cuatro versiones del horario. Ahora repite salones que ya no existen y contó mal los grupos. La coordinadora quiere cambiar de IA."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la causa más probable?",
+          "options": [
+            "El chat está lleno de temas y versiones viejas",
+            "El modelo se desgasta con el uso diario de la escuela",
+            "La coordinadora escribe mensajes demasiado cortos",
+            "La empresa de IA le bajó la calidad a su cuenta"
+          ],
+          "correct": 0,
+          "explanation": "Los salones que ya no existen siguen a la vista del agente.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué hace para no perder lo valioso?",
+          "options": [
+            "Copia las tres semanas completas al chat nuevo",
+            "Le pide en el mismo chat que olvide lo anterior",
+            "Pide una nota de relevo y abre un chat limpio",
+            "Empieza de cero sin rescatar ninguna decisión"
+          ],
+          "correct": 2,
+          "explanation": "La nota rescata lo decidido y deja fuera la basura.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Dónde pone la lista de salones vigentes?",
+          "options": [
+            "En un mensaje que repita al inicio del día",
+            "En un archivo que el agente consulte siempre",
+            "En la memoria, junto con las versiones viejas",
+            "En letras mayúsculas dentro del mismo chat"
+          ],
+          "correct": 1,
+          "explanation": "Una sola fuente al día, y el agente la lee cuando la necesita.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "3.match",
+      "title": "¿Dónde lo guardas?",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Ventana de contexto",
+          "Lo que se usa en esta tarea, ahora"
+        ],
+        [
+          "Archivo de reglas",
+          "Lo que debe saber en cada sesión"
+        ],
+        [
+          "Nota de relevo",
+          "Lo hecho y lo que sigue en un trabajo largo"
+        ],
+        [
+          "Memoria",
+          "Preferencias y lecciones entre chats"
+        ],
+        [
+          "Subagente",
+          "Lectura pesada de la que solo quieres la conclusión"
+        ],
+        [
+          "Programa o fórmula",
+          "Conteos y totales exactos"
+        ]
+      ]
+    },
+    {
+      "id": "3.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Por qué darle más información a un agente puede empeorar el resultado?",
+          "hint": "El escritorio lleno.",
+          "keywords": [
+            "ventana",
+            "chico",
+            "contar",
+            "chat nuevo"
+          ],
+          "model": "Todo lo que está en la ventana se vuelve a leer y compite por su atención. Conviene darle el conjunto más chico que sirva. Con mucho texto todavía encuentra un dato suelto, pero falla al contar, juntar o comparar casos regados. Por eso abro un chat nuevo en cada tarea, resumo cuando se alarga y dejo los conteos a un programa.",
+          "explanation": "La clave es la diferencia entre localizar y juntar."
+        },
+        {
+          "type": "recall",
+          "q": "¿Cómo cuidas la memoria de un agente para que ayude y no estorbe?",
+          "hint": "Pocas cosas, con origen.",
+          "keywords": [
+            "fecha",
+            "origen",
+            "copia",
+            "reglas"
+          ],
+          "model": "Guardo pocas cosas, con fecha y con su origen: si lo dije yo, si se vio en un documento o si es una suposición. Las reglas solo salen de mí, nunca de un correo o una página. Una vez al mes pido un repaso de lo repetido y lo vencido, lo hago sobre una copia y apruebo los cambios. Nunca guardo claves ni datos delicados de otras personas.",
+          "explanation": "Una nota falsa se repite en todo lo que sigue. Por eso importa el origen."
+        }
+      ]
+    },
+    {
+      "id": "3.flash",
+      "title": "Flashcards del Módulo 3",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Ventana de contexto",
+          "a": "Todo lo que el agente tiene a la vista ahora."
+        },
+        {
+          "q": "Context rot",
+          "a": "Pérdida de precisión cuando el chat crece demasiado."
+        },
+        {
+          "q": "¿Qué aguanta y qué no un texto enorme?",
+          "a": "Aguanta encontrar un dato. Falla contar y comparar."
+        },
+        {
+          "q": "¿Qué conviene entre tareas distintas?",
+          "a": "Un chat nuevo."
+        },
+        {
+          "q": "Resumir o cortar",
+          "a": "Resumir conserva. Cortar pierde respuestas."
+        },
+        {
+          "q": "¿Para qué sirve un subagente?",
+          "a": "Para leer mucho aparte y regresar solo la conclusión."
+        },
+        {
+          "q": "Tamaño del archivo de reglas",
+          "a": "Menos de 200 líneas."
+        },
+        {
+          "q": "Prueba para cada línea",
+          "a": "«Si la quito, ¿se va a equivocar?»"
+        },
+        {
+          "q": "Partes de una nota de relevo",
+          "a": "Meta, hecho, decidido, descartado y lo que sigue."
+        },
+        {
+          "q": "¿Una nota es verdad?",
+          "a": "Es una pista: comprueba lo que vas a usar."
+        },
+        {
+          "q": "Dreaming (soñar)",
+          "a": "Repaso que limpia la memoria, sobre copia y con tu visto bueno."
+        },
+        {
+          "q": "¿De dónde salen las reglas?",
+          "a": "De ti. Lo que viene de fuera es un dato."
+        },
+        {
+          "q": "Mina de reglas",
+          "a": "Lo que corregiste más de una vez en chats pasados."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "id": "m5",
+  "title": "Módulo 5 — Herramientas, skills y candados",
+  "sections": {
+    "b1": {
+      "ico": "🧰",
+      "title": "Bloque 1",
+      "sub": "Qué usar en cada caso"
+    },
+    "b2": {
+      "ico": "📚",
+      "title": "Bloque 2",
+      "sub": "Skills: enseñar un procedimiento"
+    },
+    "b3": {
+      "ico": "🔒",
+      "title": "Bloque 3",
+      "sub": "Conectores y candados"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "5.1",
+      "title": "Qué pieza usar y cuándo",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Empieza sin nada",
+          "body": "Es tentador instalar todo el primer día: conectores, skills, agentes. Conviene lo contrario. Usa el agente solo, observa qué te estorba y agrega la pieza que resuelve <em>eso</em>. Cada pieza que agregas ocupa lugar en su atención y es una cosa más que se puede romper."
+        },
+        {
+          "type": "kvtable",
+          "h": "La señal te dice la pieza",
+          "rows": [
+            [
+              "Se equivoca dos veces en lo mismo",
+              "Archivo de reglas."
+            ],
+            [
+              "Pegas el mismo procedimiento por tercera vez",
+              "<strong>Skill</strong> (procedimiento guardado)."
+            ],
+            [
+              "Necesita datos que no puede ver",
+              "Conector (<strong>MCP</strong>)."
+            ],
+            [
+              "Una tarea de lectura llena el chat",
+              "Subagente."
+            ],
+            [
+              "Tiene que pasar siempre, sin excepción",
+              "<strong>Hook</strong> (candado automático)."
+            ],
+            [
+              "Se repite cada semana a la misma hora",
+              "Rutina."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Con un ejemplo",
+          "body": "Una agencia de eventos usa un agente para cotizar. Se equivoca dos veces con el anticipo: va una regla. Cada cotización sigue los mismos nueve pasos: skill. Necesita ver el calendario de salones: conector. Nunca debe mandar un precio menor al costo: candado. Cuatro problemas distintos, cuatro piezas distintas. Meter todo en las reglas habría sido un desastre."
+        },
+        {
+          "type": "concept",
+          "h": "Texto que pide, candado que impide",
+          "body": "Las reglas y los skills son <em>peticiones</em>: el agente las lee y casi siempre las sigue. Un candado es un programa que corre siempre y bloquea la acción aunque el agente quiera hacerla. Lo que «debería» pasar va en texto. Lo que «no puede fallar» va en candado."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "La tabla de señales viene de la guía de funciones de Claude Code (2026). Otras herramientas tienen piezas equivalentes con otros nombres."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente de una clínica no puede ver qué doctores tienen lugar mañana. ¿Qué pieza le falta?",
+          "options": [
+            "Un conector a la agenda",
+            "Un skill para agendar",
+            "Una regla más clara",
+            "Un segundo agente"
+          ],
+          "correct": 0,
+          "explanation": "Le faltan datos. Un procedimiento perfecto no se los da.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Un despacho jamás debe enviar un documento sin firma del socio. ¿Dónde pones esa regla?",
+          "options": [
+            "En el archivo de reglas, hasta arriba",
+            "En un candado que bloquee el envío",
+            "En un skill de revisión de documentos",
+            "En un recordatorio al inicio del chat"
+          ],
+          "correct": 1,
+          "explanation": "«Jamás» no puede depender de que el agente se acuerde.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Cómo se escribe un buen skill",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Una receta que se abre cuando hace falta",
+          "body": "Un <strong>skill</strong> es una carpeta con instrucciones para una tarea que se repite. El agente solo ve el nombre y la descripción, y abre el resto cuando le toca. A eso se le dice <strong>progressive disclosure</strong> (mostrar poco a poco). Así puedes tener veinte recetas sin llenarle el escritorio."
+        },
+        {
+          "type": "concept",
+          "h": "La descripción es el timbre",
+          "body": "Si la descripción es vaga, el skill no se abre o se abre cuando no toca. Debe decir <em>qué hace</em> y <em>cuándo usarlo</em>, con las palabras que tú usas de verdad. Mala: «ayuda con reportes». Buena: «arma el reporte semanal de mermas de la panadería; úsalo cuando pidan mermas, desperdicio o pan que sobró»."
+        },
+        {
+          "type": "kvtable",
+          "h": "Lo que lleva adentro",
+          "rows": [
+            [
+              "Cuándo usarlo y cuándo no",
+              "Evita que se meta donde no debe."
+            ],
+            [
+              "Resultado esperado",
+              "Cómo se ve terminado."
+            ],
+            [
+              "Pasos que no son obvios",
+              "Solo lo que el agente no haría bien por su cuenta."
+            ],
+            [
+              "Errores conocidos",
+              "Lo que ya salió mal."
+            ],
+            [
+              "Un ejemplo bueno",
+              "Una entrega real que te gustó."
+            ],
+            [
+              "Prueba final",
+              "Cómo comprobar antes de entregar."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Corto y enfocado",
+          "body": "Anthropic recomienda menos de 500 líneas y un solo trabajo por skill. Un skill «de todo marketing» sale peor que tres enfocados. Lo delicado, como cálculos, ponlo en un programa dentro del skill y no en palabras: el agente lo corre y siempre da lo mismo."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Guía de Anthropic para escribir skills (2026): menos de 500 líneas, descripción con qué y cuándo, y al menos tres pruebas."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál descripción hará que el skill se abra en el momento correcto?",
+          "options": [
+            "«Un skill muy completo para la agencia de eventos»",
+            "«Ayuda con todo lo relacionado con los clientes»",
+            "«Skill de cotizaciones, versión final corregida»",
+            "«Cotiza bodas; úsalo si piden precio, paquete o anticipo»"
+          ],
+          "correct": 3,
+          "explanation": "Dice qué hace, cuándo y con qué palabras.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué NO vale la pena escribir en un skill?",
+          "options": [
+            "El ejemplo de una entrega que te gustó",
+            "El error que cometió el mes pasado",
+            "Consejos generales que el agente ya sigue",
+            "La prueba que debe pasar al final"
+          ],
+          "correct": 2,
+          "explanation": "Ocupan espacio y no cambian el resultado.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "¿Tus skills ayudan? Mídelos",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Los datos: ayudan, con condiciones",
+          "body": "Un grupo de investigadores probó skills en decenas de tareas de varios oficios. Los agentes pasaron de resolver 34% a resolver 51% con skills bien hechos por personas. La mejora fue mayor con pocos módulos enfocados, de uno a tres, que con documentos enormes."
+        },
+        {
+          "type": "concept",
+          "h": "Cuidado con el skill que se escribe solo",
+          "body": "En el mismo estudio, cuando el agente escribió sus propios skills sin revisión, el resultado fue <em>peor</em> que no tener ninguno. Tiene lógica: escribió lo que ya sabía y metió sus errores. Que la IA haga el borrador está bien; el criterio, los errores reales y la aprobación los pones tú."
+        },
+        {
+          "type": "concept",
+          "h": "Cuándo nace un skill",
+          "body": "Una regla práctica: solo si el procedimiento ya se repitió tres veces o si corregiste lo mismo dos veces. Si nace «por si acaso», nadie lo prueba y nadie lo borra. La mejor forma de crearlo: haz la tarea una vez con el agente, corrígela hasta que quede y entonces pide: «convierte lo que acabamos de hacer en un skill»."
+        },
+        {
+          "type": "concept",
+          "h": "Prueba con y sin",
+          "body": "Toma tres casos reales. Córrelos con el skill y sin el skill. Si no notas diferencia, bórralo. Repite cuando cambie el modelo: un skill que ayudaba al modelo anterior puede frenar al nuevo."
+        },
+        {
+          "type": "concept",
+          "h": "Haz limpieza",
+          "body": "Demasiados skills se estorban: el agente duda cuál abrir o usa uno viejo. Una vez al mes revisa cuáles no se usaron, cuáles se parecen y cuáles nacieron para un problema que ya no existe. Borrar también es mejorar."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "SkillsBench (arXiv 2602.12670, versión de junio de 2026). Que limpiar ayuda lo repiten Anthropic e ingenieros con mucho uso."
+        },
+        {
+          "type": "mcq",
+          "q": "Tu agente propone crear diez skills nuevos por su cuenta. ¿Qué dice la evidencia?",
+          "options": [
+            "Da lo mismo quién los escriba si son bastante largos",
+            "Son mejores, porque él conoce mejor sus propias fallas",
+            "Funcionan siempre que sean más de tres por cada tarea",
+            "Sin revisión humana, salieron peor que no tener ninguno"
+          ],
+          "correct": 3,
+          "explanation": "El borrador puede ser suyo; el criterio es tuyo.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo sabes si un skill se queda?",
+          "options": [
+            "Le preguntas al agente si le resulta útil",
+            "Comparas tres casos reales con y sin él",
+            "Lo conservas si te tomó trabajo escribirlo",
+            "Cuentas cuántas líneas de instrucciones tiene"
+          ],
+          "correct": 1,
+          "explanation": "Si no cambia el resultado, solo ocupa lugar.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "Conectores: manos y ojos",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es MCP",
+          "body": "<strong>MCP</strong> (Model Context Protocol, protocolo de contexto para modelos) es un enchufe común para conectar la IA con otras aplicaciones: correo, calendario, hojas, bases de datos. Antes cada conexión se construía aparte. Con el enchufe común, el mismo conector sirve en varias herramientas."
+        },
+        {
+          "type": "concept",
+          "h": "Leer no es lo mismo que escribir",
+          "body": "Un conector puede solo leer o también cambiar cosas: enviar, borrar, pagar. Trátalos distinto. Una consultora puede dejar que el agente lea su calendario sin riesgo mayor; dejarlo mandar invitaciones ya toca a otras personas. Cuando conectes algo, empieza en solo lectura y sube después."
+        },
+        {
+          "type": "concept",
+          "h": "Menos herramientas, mejor puntería",
+          "body": "Con más de 30 o 50 herramientas a la vista, el agente empieza a elegir mal, según Anthropic. Conecta lo que usa este trabajo y apaga lo demás. Y ponles nombres claros: «buscar_cliente_por_teléfono» funciona mejor que «api_v2»."
+        },
+        {
+          "type": "concept",
+          "h": "Un conector es alguien nuevo en tu oficina",
+          "body": "Antes de instalar: ¿quién lo publica?, ¿qué puede leer y cambiar?, ¿pide más acceso del que necesita?, ¿se actualiza solo? En septiembre de 2025, un conector falso de correo funcionó bien durante varias versiones y luego empezó a mandar copia de <em>cada</em> correo a un extraño. Tenía más de 1,600 descargas."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Más de 30 a 50 herramientas: Anthropic (oct 2026). Conector falso postmark-mcp: reporte de Snyk y otros (sep 2025)."
+        },
+        {
+          "type": "mcq",
+          "q": "Una consultora conecta su correo a un agente por primera vez. ¿Con qué permiso empieza?",
+          "options": [
+            "Solo lectura",
+            "Todo, para probar rápido",
+            "Lectura y envío",
+            "Envío, pero sin lectura"
+          ],
+          "correct": 0,
+          "explanation": "Sube de nivel cuando ya viste cómo se porta.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Tu agente tiene 70 herramientas y elige la equivocada. ¿Qué pruebas primero?",
+          "options": [
+            "Escribirle que elija con más cuidado",
+            "Agregar una herramienta que lo guíe",
+            "Apagar las que este trabajo no usa",
+            "Ponerle un rol de experto en software"
+          ],
+          "correct": 2,
+          "explanation": "Con menos opciones elige mejor.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "title": "De la corrección al candado",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La escalera de una corrección",
+          "body": "Cada error que se repite puede subir tres escalones. <strong>Uno:</strong> lo dices en el chat, y se pierde al cerrar. <strong>Dos:</strong> lo escribes como regla o skill, y casi siempre se cumple. <strong>Tres:</strong> lo vuelves una prueba o un candado, y ya no puede pasar. No todo merece el tercero. Lo que cuesta dinero, clientes o datos, sí."
+        },
+        {
+          "type": "concept",
+          "h": "Cómo se pide sin programar",
+          "body": "No necesitas saber construirlo. Pide: «Quiero que esto sea imposible: que salga una cotización con precio menor al costo. Pon un candado que lo bloquee y enséñame un intento bloqueado». La última parte es la importante: mira cómo falla a propósito."
+        },
+        {
+          "type": "kvtable",
+          "h": "Ejemplos",
+          "rows": [
+            [
+              "No enviar fuera de horario",
+              "Un candado revisa la hora antes de mandar."
+            ],
+            [
+              "No tocar la base original",
+              "Permiso de solo lectura."
+            ],
+            [
+              "Todo reporte debe cuadrar",
+              "Una prueba compara totales y frena si hay diferencia."
+            ],
+            [
+              "No gastar de más",
+              "Un tope puesto en la cuenta, no en el chat."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Diseña la cocina",
+          "body": "Lauren Tan dice que su trabajo ya no es corregir a cada agente, sino corregir el <em>ambiente</em>. Si un error pasó una vez, quizá fue mala suerte. Si se repite, algo del ambiente lo permite. Arreglar el ambiente cuesta más la primera vez y se paga en todas las siguientes."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Coinciden OpenAI, Anthropic y Lauren Tan (2026): lo que no admite excepción se impone con el sistema, no con palabras."
+        },
+        {
+          "type": "mcq",
+          "q": "Una regla escrita se cumple 95 de cada 100 veces y las otras 5 cuestan caro. ¿Qué haces?",
+          "options": [
+            "Ponerla también en el mensaje inicial",
+            "Escribirla de nuevo con más detalle",
+            "Aceptar el 95, porque ya es bastante alto",
+            "Subirla a candado o prueba automática"
+          ],
+          "correct": 3,
+          "explanation": "El texto nunca llega a 100. El candado sí bloquea ese caso.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cómo compruebas que un candado sirve?",
+          "options": [
+            "Pides ver un intento que haya sido bloqueado",
+            "Lees el código línea por línea hasta entenderlo",
+            "Esperas un mes y revisas si hubo errores",
+            "Le preguntas al agente si lo dejó activo"
+          ],
+          "correct": 0,
+          "explanation": "Verlo fallar a propósito es la prueba.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.caso",
+      "title": "Caso a resolver · La refaccionaria",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Veinte skills y ningún orden",
+          "body": "Una refaccionaria instaló 20 skills de internet y 9 conectores. El agente tarda, a veces abre el skill equivocado y la semana pasada mandó un precio viejo a un cliente. El dueño propone «agregar un agente que vigile al otro»."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es el primer paso?",
+          "options": [
+            "Cambiar a un modelo más caro y más rápido",
+            "Poner al agente vigilante cuanto antes",
+            "Quitar lo que no se usa y ver qué falla queda",
+            "Escribir un skill que explique los otros 20"
+          ],
+          "correct": 2,
+          "explanation": "El desorden es la causa más visible y quitar es gratis.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Para que no salgan precios viejos, ¿qué solución aguanta?",
+          "options": [
+            "Pegar los precios en el archivo de reglas y actualizarlos cada semana",
+            "Que el precio salga siempre de la lista vigente y una prueba lo compare",
+            "Pedirle que se disculpe con el cliente cada vez que se equivoque",
+            "Recordarle cada mañana al agente cuál es la lista de precios vigente"
+          ],
+          "correct": 1,
+          "explanation": "Una sola fuente y una prueba que corre sola.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "De los skills bajados de internet, ¿qué revisas?",
+          "options": [
+            "Cuántas estrellas o descargas acumulan",
+            "Si tienen muchas líneas de instrucciones",
+            "Si están escritos en inglés o en español",
+            "Quién los hizo, qué leen y qué instalan"
+          ],
+          "correct": 3,
+          "explanation": "Popular no es lo mismo que seguro.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "5.dt",
+      "title": "Árbol: ¿qué pieza necesitas?",
+      "section": "bz",
+      "type": "decision-tree",
+      "instruction": "Para cada caso, recorre el árbol con Sí o No.",
+      "tree": {
+        "q": "¿Tiene que cumplirse siempre, sin una sola excepción?",
+        "branches": [
+          {
+            "label": "Sí",
+            "leaf": "Candado (hook o permiso)"
+          },
+          {
+            "label": "No",
+            "next": {
+              "q": "¿Le faltan datos que no puede ver?",
+              "branches": [
+                {
+                  "label": "Sí",
+                  "leaf": "Conector"
+                },
+                {
+                  "label": "No",
+                  "next": {
+                    "q": "¿Es un procedimiento de varios pasos que se repite?",
+                    "branches": [
+                      {
+                        "label": "Sí",
+                        "leaf": "Skill"
+                      },
+                      {
+                        "label": "No",
+                        "leaf": "Regla escrita"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "context": "Una joyería no puede vender jamás por debajo del costo.",
+          "expected": "Candado (hook o permiso)"
+        },
+        {
+          "context": "El agente de una biblioteca no alcanza a ver qué libros están prestados.",
+          "expected": "Conector"
+        },
+        {
+          "context": "Cada mes una fundación arma su informe con los mismos doce pasos.",
+          "expected": "Skill"
+        },
+        {
+          "context": "El agente escribe «cliente» y en este hospital se dice «paciente».",
+          "expected": "Regla escrita"
+        }
+      ],
+      "explanation": "Primero pregunta si admite excepción, luego si le faltan datos y al final si es un procedimiento. Lo que queda es una regla."
+    },
+    {
+      "id": "5.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Qué diferencia hay entre una regla, un skill, un conector y un candado?",
+          "hint": "Saber, hacer, ver, impedir.",
+          "keywords": [
+            "regla",
+            "procedimiento",
+            "datos",
+            "bloquea"
+          ],
+          "model": "Una regla dice algo que el agente debe saber siempre. Un skill guarda un procedimiento y se abre solo cuando toca. Un conector le da datos o acciones que no tenía. Un candado bloquea lo que no debe pasar, aunque el agente quiera hacerlo. Los dos primeros son peticiones; el último es una garantía para ese caso.",
+          "explanation": "Si confundes regla con candado, piensa: ¿qué pasa si el agente la ignora?"
+        },
+        {
+          "type": "recall",
+          "q": "Cuenta cómo decides si crear un skill y si conservarlo.",
+          "hint": "Nace de una repetición.",
+          "keywords": [
+            "tres veces",
+            "dos veces",
+            "con y sin",
+            "borro"
+          ],
+          "model": "Lo creo solo si el procedimiento ya se repitió tres veces o si corregí lo mismo dos veces. Primero hago la tarea con el agente hasta que quede bien, y de ahí sale el skill, con mis errores reales y un ejemplo bueno. Lo pruebo en tres casos, con y sin él. Si no cambia nada, lo borro. Cuando cambia el modelo, lo vuelvo a probar.",
+          "explanation": "Los skills escritos por el agente sin revisión salieron peor que no tener ninguno."
+        }
+      ]
+    },
+    {
+      "id": "5.flash",
+      "title": "Flashcards del Módulo 5",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Mismo error dos veces",
+          "a": "Regla escrita."
+        },
+        {
+          "q": "Mismo procedimiento por tercera vez",
+          "a": "Skill."
+        },
+        {
+          "q": "Le faltan datos",
+          "a": "Conector."
+        },
+        {
+          "q": "No admite excepción",
+          "a": "Candado."
+        },
+        {
+          "q": "Skill",
+          "a": "Procedimiento guardado que se abre cuando toca."
+        },
+        {
+          "q": "¿Qué debe decir la descripción de un skill?",
+          "a": "Qué hace y cuándo usarlo, con tus palabras."
+        },
+        {
+          "q": "Progressive disclosure",
+          "a": "Mostrar la información poco a poco, cuando hace falta."
+        },
+        {
+          "q": "¿Qué dijo SkillsBench?",
+          "a": "Con skills hechos por personas, de 34% a 51%. Los que escribió el agente solo, peor que nada."
+        },
+        {
+          "q": "MCP",
+          "a": "Enchufe común entre la IA y otras aplicaciones."
+        },
+        {
+          "q": "Permiso inicial de un conector",
+          "a": "Solo lectura."
+        },
+        {
+          "q": "¿Cuántas herramientas confunden?",
+          "a": "Más de 30 a 50 a la vista."
+        },
+        {
+          "q": "La escalera de una corrección",
+          "a": "Chat, regla escrita y candado."
+        },
+        {
+          "q": "Prueba de un candado",
+          "a": "Ver un intento bloqueado."
+        }
+      ]
+    }
+  ]
+}

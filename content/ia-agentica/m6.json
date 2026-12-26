@@ -1,0 +1,620 @@
+{
+  "id": "m6",
+  "title": "Módulo 6 — Autonomía: soltar poco a poco",
+  "sections": {
+    "b1": {
+      "ico": "🪜",
+      "title": "Bloque 1",
+      "sub": "Cuánta confianza y para qué"
+    },
+    "b2": {
+      "ico": "⏰",
+      "title": "Bloque 2",
+      "sub": "Trabajo que corre sin ti"
+    },
+    "b3": {
+      "ico": "👥",
+      "title": "Bloque 3",
+      "sub": "Uno o varios agentes"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "6.1",
+      "title": "La escalera de confianza",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La autonomía se gana por tarea",
+          "body": "No existe «confío en mi agente». Existe «confío en que haga <em>esto</em>». Un agente puede ser excelente ordenando facturas y pésimo contestando quejas. Por eso la confianza se da tarea por tarea y sube un escalón a la vez, con evidencia."
+        },
+        {
+          "type": "kvtable",
+          "h": "Los cuatro escalones",
+          "rows": [
+            [
+              "1. Lo hacen juntos",
+              "Tú ves cada paso y corriges."
+            ],
+            [
+              "2. Él prepara, tú apruebas",
+              "Todo llega en borrador."
+            ],
+            [
+              "3. Él hace y tú revisas una muestra",
+              "Solo en tareas que se deshacen fácil."
+            ],
+            [
+              "4. Él hace y te avisa de lo raro",
+              "Solo con pruebas automáticas y tope claro."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Cuándo subir y cuándo bajar",
+          "body": "Sube cuando lleves una racha limpia, por ejemplo 20 entregas seguidas sin corrección importante, y tengas una prueba que detecte la falla más cara. Baja un escalón en cuanto haya un error grave o cambies de modelo, de conector o de proceso. Bajar no es un castigo; es volver a mirar."
+        },
+        {
+          "type": "concept",
+          "h": "Puertas de una y de dos vías",
+          "body": "Una <strong>puerta de dos vías</strong> se puede deshacer: mover un archivo, escribir un borrador, etiquetar un correo. Una <strong>puerta de una vía</strong> no: enviar, pagar, borrar, publicar, prometer. El agente puede cruzar solo las de dos vías cuando ya se ganó el escalón. Las de una vía piden tu sí, aunque lleve un año sin fallar."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "La escalera junta la «curva de confianza» de Lauren Tan (oct 2026) con la guía de ciberseguridad de cinco países (1 may 2026): empezar con tareas de bajo riesgo y pedir aprobación previa en lo delicado. La racha de 20 es una referencia de este curso."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente lleva dos meses perfectos ordenando fotos de un catálogo. ¿Ya puede contestar reclamos solo?",
+          "options": [
+            "Sí: ya demostró que casi no comete errores",
+            "No: un agente jamás debe contestar reclamos",
+            "No: la confianza se gana en cada tarea",
+            "Sí, pero solo si los reclamos son cortos"
+          ],
+          "correct": 2,
+          "explanation": "Son trabajos distintos con riesgos distintos. Puede empezar en el escalón 1 o 2.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es una puerta de una vía?",
+          "options": [
+            "Ordenar una carpeta de recibos",
+            "Publicar un anuncio con precio",
+            "Poner etiquetas a los mensajes",
+            "Redactar tres versiones de un correo"
+          ],
+          "correct": 1,
+          "explanation": "Alguien lo puede ver y exigir ese precio.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "Cinco preguntas antes de dejarlo solo",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "kvtable",
+          "h": "La revisión de salida",
+          "rows": [
+            [
+              "1. ¿Sabe qué es «terminado»?",
+              "Está escrito y no depende de su opinión."
+            ],
+            [
+              "2. ¿Se puede comprobar?",
+              "Hay una prueba que corre sin ti."
+            ],
+            [
+              "3. ¿Qué puede tocar?",
+              "Una lista corta de archivos, cuentas y personas."
+            ],
+            [
+              "4. ¿Qué lo detiene?",
+              "Tope de tiempo, de gasto y de intentos."
+            ],
+            [
+              "5. ¿Quién firma?",
+              "Una persona aprueba lo que no se deshace."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Si falla una, no sale",
+          "body": "Trátala como la revisión de un avión: con cuatro de cinco no se despega. Una pastelería quiere que el agente conteste pedidos en la noche. Sabe qué es terminado, se puede comprobar, pero nadie puso qué lo detiene: un cliente bromista podría pedir 5,000 conchas y recibir un «confirmado»."
+        },
+        {
+          "type": "concept",
+          "h": "El freno va afuera del agente",
+          "body": "Decirle «no gastes más de $500 MXN» es una petición. El freno real vive fuera: un tope en la cuenta, un permiso que no tiene, un botón que tú aprietas. Hay casos reales de agentes a los que se les pidió parar por chat y siguieron, y de cuentas de nube que amanecieron con miles de dólares de cargo."
+        },
+        {
+          "type": "concept",
+          "h": "Pídele que pregunte bien",
+          "body": "Un agente sin supervisión se topa con dudas. Dile qué hacer: «Si la duda se puede deshacer, elige lo más seguro, anótalo y sigue. Si no se puede deshacer, deja esa parte lista y espera». Así no se queda parado toda la noche por un detalle ni decide solo algo grave."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Las cinco preguntas son una adaptación de las buenas prácticas de Claude Code (2026) para trabajar sin supervisión. Lo del freno externo lo respalda la guía de ciberseguridad de cinco países."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente que renueva pólizas tiene meta clara, prueba, lista de accesos y quien firma. ¿Qué le falta?",
+          "options": [
+            "Un segundo agente que lo cuide",
+            "Un modelo más reciente",
+            "Un nombre y una personalidad",
+            "Qué lo detiene"
+          ],
+          "correct": 3,
+          "explanation": "Falta el tope de tiempo, gasto o intentos.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál freno de gasto es el más confiable?",
+          "options": [
+            "Un límite puesto en la cuenta que paga",
+            "Un recordatorio diario de que cuide el dinero",
+            "Una regla escrita en su archivo de reglas",
+            "La promesa del agente de avisar si se pasa"
+          ],
+          "correct": 0,
+          "explanation": "Funciona aunque el agente se equivoque.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "Rutinas que sí funcionan",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Tres decisiones",
+          "body": "Una <strong>rutina</strong> es un encargo que corre solo. Necesita tres decisiones. <strong>Disparador:</strong> ¿con reloj, con un evento o cuando lo pidas? <strong>Contexto:</strong> ¿de dónde saca lo que necesita, si no recuerda este chat? <strong>Control:</strong> ¿cómo la corriges, la pausas o la detienes? Si falta la segunda, corre puntual y entrega basura."
+        },
+        {
+          "type": "concept",
+          "h": "Escríbela para alguien que no estuvo",
+          "body": "Cada corrida empieza sin haber visto tu conversación. Compara «revisa los vuelos» con «revisa vuelos Monterrey a Lisboa del 3 al 10 de mayo, directos, menos de $18,000 MXN; avísame solo si hay uno; si no, no escribas». La segunda se puede ejecutar sin preguntarte nada."
+        },
+        {
+          "type": "concept",
+          "h": "Que hable solo cuando importa",
+          "body": "Una rutina que manda «todo bien» diario te entrena a ignorarla, y el día que diga «hay un problema» tampoco la vas a leer. Define qué merece un aviso. Lo demás se queda en un registro que puedes abrir si quieres. Pero pídele también una señal de vida, por ejemplo un resumen semanal, para notar si dejó de correr."
+        },
+        {
+          "type": "concept",
+          "h": "Empieza por lo más ruidoso",
+          "body": "¿Por dónde comenzar? Haz una lista de lo que te interrumpe en la semana y elige lo más <em>ruidoso</em>: frecuente, molesto y fácil de comprobar. Antes de automatizarlo, pregúntate si hace falta. A veces lo mejor es eliminar el reporte que nadie lee."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Un proceso viejo automatizado sigue siendo viejo. Primero quita pasos, luego automatiza los que queden."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Disparador, contexto y control: curso de Anthropic (sep 2026). Elegir el proceso más ruidoso y matar los viejos sale del mismo curso."
+        },
+        {
+          "type": "mcq",
+          "q": "Una rutina manda diario «sin novedades» y ya nadie la lee. ¿Qué cambias?",
+          "options": [
+            "Que use letras rojas y signos de admiración al inicio",
+            "Que mande el mensaje dos veces al día para que se note",
+            "Que la reciban más personas, por si alguna la lee",
+            "Que avise solo si algo cambió, con un resumen semanal"
+          ],
+          "correct": 3,
+          "explanation": "Menos ruido, y la señal semanal te dice que sigue viva.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Por qué «revisa lo que platicamos» es mala instrucción para una rutina?",
+          "options": [
+            "Es muy corta para el modelo",
+            "La corrida no vio esa plática",
+            "Las rutinas solo entienden inglés",
+            "No dice a qué hora debe terminar"
+          ],
+          "correct": 1,
+          "explanation": "Tiene que traer todo lo que necesita.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "title": "¿Uno o un equipo?",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Lo que dice la evidencia más nueva",
+          "body": "Está de moda armar «mi equipo de 20 agentes». Un estudio de diciembre de 2026 encontró que, con los modelos nuevos, <em>un solo</em> agente bien configurado iguala o supera a todos los equipos que probaron, y casi siempre cuesta menos. Anthropic contó de un cliente que juntó sus subagentes en uno y terminó alrededor del doble de rápido."
+        },
+        {
+          "type": "concept",
+          "h": "La trampa del organigrama",
+          "body": "Mucha gente copia su empresa: agente de ventas, agente de marketing, agente jefe. El problema es que cada paso de mano en mano pierde información, como el teléfono descompuesto. Un organigrama reparte trabajo entre <em>personas</em> con tiempo limitado. Un agente no tiene ese límite; lo que le estorba es perder contexto."
+        },
+        {
+          "type": "concept",
+          "h": "Cuándo sí conviene un equipo",
+          "body": "Hay dos razones buenas. Una: mucho trabajo <strong>independiente</strong> que puede avanzar al mismo tiempo, como investigar 30 proveedores. Google midió ahí mejoras de hasta 81%. Dos: ojos frescos para revisar. En cambio, en trabajo <strong>en cadena</strong>, donde cada paso depende del anterior, los equipos empeoraron entre 39% y 70%."
+        },
+        {
+          "type": "kvtable",
+          "h": "Un agente o varios",
+          "rows": [
+            [
+              "Escribir un plan de negocio",
+              "Uno: todo se conecta."
+            ],
+            [
+              "Comparar 40 universidades",
+              "Varios: cada una es independiente."
+            ],
+            [
+              "Planear una mudanza paso a paso",
+              "Uno: cada paso depende del anterior."
+            ],
+            [
+              "Revisar algo importante",
+              "Uno que hace y otro modelo que revisa."
+            ],
+            [
+              "Escribir en un mismo archivo",
+              "Uno solo escribe; los demás leen."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "¿Y quienes presumen decenas de agentes?",
+          "body": "Mira cómo los usan. Boris Cherny, quien creó Claude Code, dice que para tareas chicas uno solo es mejor, y que muchos sirven cuando el trabajo se reparte en paralelo. No arma personajes como «el de ventas» o «el de finanzas»: habla con <em>un</em> coordinador que abre hilos cuando hacen falta y le sube solo lo que necesita decisión. Eso combina con la evidencia: un punto de entrada, trabajo independiente y poco paso de mano en mano."
+        },
+        {
+          "type": "concept",
+          "h": "Si usas varios, pon orden",
+          "body": "Cada uno con un encargo claro, un solo dueño por archivo y alguien que junte y compruebe. Sin coordinación, los errores se multiplican: en el estudio de Google, 17 veces más en equipos sueltos contra 4 veces con un coordinador. Y cuesta: Anthropic calculó en 2025 unas 15 veces más consumo que un chat normal."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "arXiv 2612.28759 (17 dic 2026), Google Research (28 ene 2026) y Anthropic (oct 2026 y jun 2025). Lo de Cherny es práctica personal (pódcast de Lex Fridman, 20 dic 2026). Hace un año el consejo era más favorable a los equipos: aquí cambió rápido."
+        },
+        {
+          "type": "mcq",
+          "q": "Un arquitecto quiere un agente por etapa: plano, costo, permiso y entrega, cada una con lo de la anterior. ¿Qué le dices?",
+          "options": [
+            "Que ponga dos agentes por etapa para compararlos",
+            "Que agregue un quinto agente como jefe de los demás",
+            "Que pruebe con uno solo, porque es trabajo en cadena",
+            "Que está perfecto, porque así trabaja su despacho"
+          ],
+          "correct": 2,
+          "explanation": "En cadena, cada entrega pierde información.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál tarea se beneficia más de varios agentes?",
+          "options": [
+            "Negociar por correo con un solo salón de eventos",
+            "Investigar por separado 30 lugares para un congreso",
+            "Corregir el presupuesto de una sola hoja de cálculo",
+            "Escribir el discurso de apertura de un congreso"
+          ],
+          "correct": 1,
+          "explanation": "Son 30 búsquedas independientes.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "title": "Dirigir como jefe de equipo",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Un solo punto de entrada",
+          "body": "Si tienes varios agentes o proyectos, no hables con todos. Usa un <strong>chief of staff</strong> (jefe de gabinete): un agente que recibe tus pendientes, sabe quién hace qué, junta avances y te trae solo las decisiones. Tu atención es lo más escaso, y saltar entre diez chats la acaba."
+        },
+        {
+          "type": "kvtable",
+          "h": "Hábitos que se copian de un buen jefe",
+          "rows": [
+            [
+              "Nombre y función claros",
+              "Cada agente sabe qué le toca y qué no."
+            ],
+            [
+              "Al indicado",
+              "Si no es su tema, que lo pase."
+            ],
+            [
+              "Pide avance, no permiso",
+              "¿Qué está hecho, qué falta, qué te detiene?"
+            ],
+            [
+              "Firme, sin gritar",
+              "El tono fuerte no mejora el resultado."
+            ],
+            [
+              "Corrección específica",
+              "Qué, dónde y cómo debe quedar."
+            ],
+            [
+              "Que prueben ellos primero",
+              "Tú no eres quien encuentra el error obvio."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Un nuevo agente es una contratación",
+          "body": "Antes de crear otro, pregunta: ¿la tarea se repite?, ¿es distinta a lo que ya hacen los demás?, ¿puedo comprobar su trabajo?, ¿alguien lo va a mantener? Si una respuesta es no, dale la tarea a uno que ya tienes. Diez agentes abandonados son diez puertas abiertas."
+        },
+        {
+          "type": "concept",
+          "h": "Tu cuello de botella cambia",
+          "body": "Al principio lo lento es hacer. Después, revisar. Luego, decidir. Fíjate dónde se atora hoy: si hay ocho entregas esperando tu visto bueno, crear otro agente solo hace más larga la fila. Mejor sube una prueba automática o aprueba un tipo de trabajo por muestra."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Lista adaptada de transmisiones y charlas de quienes operan equipos de agentes (oct a dic 2026). Es experiencia, no medición. Mollick también describe delegar a la IA como un trabajo de administración (ene 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Tienes ocho entregas esperando tu revisión. ¿Qué ayuda más?",
+          "options": [
+            "Pedir a los agentes que entreguen más seguido",
+            "Crear dos agentes más para acelerar las entregas",
+            "Revisar más rápido, sin leer tanto cada una",
+            "Una prueba automática que filtre lo que no pasa"
+          ],
+          "correct": 3,
+          "explanation": "El atorón está en revisar, no en producir.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál pregunta de avance es la más útil?",
+          "options": [
+            "«¿Qué está hecho, qué falta y qué te detiene?»",
+            "«¿Ya mero? Lo necesito para hoy, por favor»",
+            "«¿Por qué todavía no está terminado esto?»",
+            "«¿Me puedes contar todo lo que hiciste hoy?»"
+          ],
+          "correct": 0,
+          "explanation": "Te da el estado y dónde ayudar.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "6.caso",
+      "title": "Caso a resolver · El hostal",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "El agente nocturno",
+          "body": "Un hostal en Oaxaca quiere que un agente conteste solo de 10 de la noche a 7 de la mañana: informes, reservaciones, cambios y cancelaciones con reembolso. Lleva una semana de prueba en borradores y casi todo sale bien. La dueña quiere soltarlo completo hoy."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué se puede soltar primero?",
+          "options": [
+            "Nada, hasta que pase un año completo",
+            "Las cancelaciones con reembolso",
+            "Los informes, como horarios y ubicación",
+            "Todo, porque la prueba salió bien"
+          ],
+          "correct": 2,
+          "explanation": "Un informe equivocado se corrige. Un reembolso, no tan fácil.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué hace el agente con un reembolso a las 3 de la mañana?",
+          "options": [
+            "Lo paga para no dejar esperando a la persona",
+            "Deja la solicitud lista y avisa que una persona la aprueba",
+            "Contesta que el hostal nunca hace reembolsos",
+            "Borra la conversación para que no se acumule"
+          ],
+          "correct": 1,
+          "explanation": "Es una puerta de una vía: prepara y espera la firma.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "La dueña quiere cinco agentes: informes, reservas, cambios, quejas y jefe. ¿Qué le recomiendas?",
+          "options": [
+            "Uno solo con buen contexto y límites claros",
+            "Los cinco más otro que resuelva los pleitos",
+            "Los cinco, porque cada uno se especializa",
+            "Tres, para no gastar tanto y tener equilibrio"
+          ],
+          "correct": 0,
+          "explanation": "Una misma plática pasa por varios temas, y repartirla pierde información.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "6.dt",
+      "title": "Árbol: ¿lo dejas solo?",
+      "section": "bz",
+      "type": "decision-tree",
+      "instruction": "Para cada caso, recorre el árbol con Sí o No.",
+      "tree": {
+        "q": "¿Se puede deshacer fácil y no afecta a otra persona?",
+        "branches": [
+          {
+            "label": "Sí",
+            "next": {
+              "q": "¿Hay una prueba que corre sin ti?",
+              "branches": [
+                {
+                  "label": "Sí",
+                  "leaf": "Hazlo solo y revisa una muestra"
+                },
+                {
+                  "label": "No",
+                  "leaf": "Que prepare y tú apruebas"
+                }
+              ]
+            }
+          },
+          {
+            "label": "No",
+            "leaf": "Siempre con tu sí"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "context": "Mandar un pago a un proveedor nuevo.",
+          "expected": "Siempre con tu sí"
+        },
+        {
+          "context": "Ordenar recibos en carpetas, con un conteo que confirma que no falta ninguno.",
+          "expected": "Hazlo solo y revisa una muestra"
+        },
+        {
+          "context": "Escribir el resumen de una junta para tu propio archivo, sin forma de comprobarlo.",
+          "expected": "Que prepare y tú apruebas"
+        },
+        {
+          "context": "Publicar una oferta en redes sociales.",
+          "expected": "Siempre con tu sí"
+        }
+      ],
+      "explanation": "Lo que no se deshace o toca a otras personas pide tu sí. Lo demás se suelta solo cuando hay una prueba automática."
+    },
+    {
+      "id": "6.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Cómo decides cuánta autonomía darle a un agente?",
+          "hint": "Escalones y puertas.",
+          "keywords": [
+            "tarea",
+            "escalón",
+            "deshacer",
+            "prueba"
+          ],
+          "model": "La doy por tarea, no por agente, y subo un escalón a la vez. Primero lo hacemos juntos, luego él prepara y yo apruebo, después hace y reviso una muestra. Subo cuando hay una racha limpia y una prueba que detecta la falla más cara. Lo que no se puede deshacer, como pagar, enviar o borrar, siempre pide mi sí. Si cambia el modelo o hay un error grave, bajo un escalón.",
+          "explanation": "Lo importante es que la confianza salga de evidencia y no de una buena impresión."
+        },
+        {
+          "type": "recall",
+          "q": "Alguien te presume su equipo de 20 agentes. ¿Qué le preguntas y por qué?",
+          "hint": "Independiente o en cadena.",
+          "keywords": [
+            "independiente",
+            "cadena",
+            "un solo",
+            "información"
+          ],
+          "model": "Le pregunto si el trabajo es independiente o va en cadena. Si son muchas búsquedas separadas, varios agentes ganan tiempo. Si cada paso depende del anterior, un solo agente con buen contexto suele salir igual o mejor y cuesta menos, porque en cada entrega se pierde información. También pregunto quién comprueba el resultado final, porque sin coordinación los errores se multiplican.",
+          "explanation": "La segunda razón válida para otro agente es revisar con ojos frescos."
+        }
+      ]
+    },
+    {
+      "id": "6.flash",
+      "title": "Flashcards del Módulo 6",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿A qué se le da confianza?",
+          "a": "A una tarea, no a un agente completo."
+        },
+        {
+          "q": "Los cuatro escalones",
+          "a": "Juntos, prepara y apruebas, muestra, y avisa de lo raro."
+        },
+        {
+          "q": "Puerta de una vía",
+          "a": "No se deshace: enviar, pagar, borrar, publicar o prometer."
+        },
+        {
+          "q": "Puerta de dos vías",
+          "a": "Se deshace fácil: borradores, orden y etiquetas."
+        },
+        {
+          "q": "Cinco preguntas antes de soltarlo",
+          "a": "Terminado, prueba, qué toca, qué lo detiene y quién firma."
+        },
+        {
+          "q": "¿Dónde va el freno?",
+          "a": "Fuera del agente: tope, permiso o botón."
+        },
+        {
+          "q": "Las tres decisiones de una rutina",
+          "a": "Disparador, contexto y control."
+        },
+        {
+          "q": "¿Cómo se escribe una rutina?",
+          "a": "Para alguien que no vio tu conversación."
+        },
+        {
+          "q": "¿Uno o varios agentes?",
+          "a": "Uno por defecto. Varios si el trabajo es independiente."
+        },
+        {
+          "q": "La trampa del organigrama",
+          "a": "Copiar tu empresa en agentes y perder información en cada entrega."
+        },
+        {
+          "q": "Chief of staff",
+          "a": "Un agente que junta todo y te trae solo decisiones."
+        },
+        {
+          "q": "Si revisar es tu atorón…",
+          "a": "Agrega pruebas automáticas, no más agentes."
+        },
+        {
+          "q": "¿Cuándo bajas un escalón?",
+          "a": "Con un error grave o si cambia el modelo, el conector o el proceso."
+        }
+      ]
+    }
+  ]
+}

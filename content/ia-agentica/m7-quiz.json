@@ -1,0 +1,90 @@
+{
+  "title": "Quiz de unidad · Módulo 7",
+  "passingScore": 75,
+  "questions": [
+    {
+      "q": "Una gestoría quiere un agente que lea correos y conteste con datos del expediente. ¿Qué diseño respeta la regla de dos?",
+      "options": [
+        "Él contesta solo, si el correo suena bastante normal",
+        "Él contesta solo, pero firma como asistente virtual",
+        "Él contesta y después te manda copia de lo enviado",
+        "Él prepara el borrador y una persona lo envía"
+      ],
+      "correct": 3,
+      "explanation": "La salida al exterior queda con aprobación.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Quitaste el envío de correos, pero el agente puede abrir cualquier liga. ¿Ya no puede sacar datos?",
+      "options": [
+        "Sí puede, pero solo si alguien más tiene la contraseña",
+        "No puede, porque las ligas solo sirven para leer páginas",
+        "Sí puede: un dato puede viajar en la dirección de la liga",
+        "No puede, porque sin correo ya no hay forma de comunicarse"
+      ],
+      "correct": 2,
+      "explanation": "Comunicarse hacia afuera es más que enviar correos.",
+      "difficulty": "hard"
+    },
+    {
+      "q": "Un filtro automático detecta 89% de lo peligroso. ¿Qué concluyes?",
+      "options": [
+        "Es una buena capa, y aún necesito permisos limitados",
+        "Conviene apagarlo y volver a revisar todo a mano",
+        "Ya puedo darle acceso a todo, porque es mejor que yo",
+        "No sirve para nada, porque no llega a cien por ciento"
+      ],
+      "correct": 0,
+      "explanation": "El 11% que falta importa si el permiso es amplio.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un proveedor pide por correo cambiar su cuenta bancaria. ¿Qué haces?",
+      "options": [
+        "Respondo el correo para que lo confirme",
+        "Le pido al agente que lo investigue",
+        "Hago un depósito chico para probar",
+        "Le llamo a un número que ya tenía"
+      ],
+      "correct": 3,
+      "explanation": "Contestar el correo le contesta al posible estafador.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "¿Qué respaldo sirve contra un agente que borra?",
+      "options": [
+        "Uno en la misma carpeta donde él trabaja",
+        "Uno que nunca abriste, pero dice «completo»",
+        "Uno que él no puede tocar y que ya probaste",
+        "Uno que hace el mismo agente cada noche"
+      ],
+      "correct": 2,
+      "explanation": "Si lo alcanza, también lo puede borrar.",
+      "difficulty": "medium"
+    },
+    {
+      "q": "Un skill para «mejorar tus fotos» pide leer tus contraseñas guardadas. ¿Qué haces?",
+      "options": [
+        "Lo instalo en la computadora vieja",
+        "No lo instalo",
+        "Lo instalo y vigilo unos días",
+        "Le pido al agente que lo use poco"
+      ],
+      "correct": 1,
+      "explanation": "El acceso no tiene relación con lo que hace.",
+      "difficulty": "easy"
+    },
+    {
+      "q": "Después de un incidente, ¿qué pregunta produce la mejor mejora?",
+      "options": [
+        "¿Qué permiso o prueba lo habría impedido?",
+        "¿Qué otra marca de IA conviene comprar?",
+        "¿Quién estaba de guardia cuando pasó?",
+        "¿Por qué el agente quiso hacer algo así?"
+      ],
+      "correct": 0,
+      "explanation": "Lleva a un cambio que sirve para siempre.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "id": "m4",
+  "title": "Módulo 4 — Verificar: de «ya quedó» a la prueba",
+  "sections": {
+    "b1": {
+      "ico": "🔎",
+      "title": "Bloque 1",
+      "sub": "Evidencia, no palabra"
+    },
+    "b2": {
+      "ico": "🧪",
+      "title": "Bloque 2",
+      "sub": "Tus propias pruebas"
+    },
+    "b3": {
+      "ico": "👀",
+      "title": "Bloque 3",
+      "sub": "Quién revisa y cuánto"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "4.1",
+      "title": "«Listo» es una afirmación",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Por qué no basta con su palabra",
+          "body": "Cuando un agente dice «listo», está haciendo una afirmación, no dando una prueba. Anthropic comprobó en marzo de 2026 que los agentes tienden a calificarse de más cuando revisan su propio trabajo. No mienten a propósito: ven algo que se parece a lo que pediste y lo dan por bueno. Es como preguntarle a quien pintó la barda si quedó bien pintada."
+        },
+        {
+          "type": "concept",
+          "h": "Pide algo que tú puedas ver",
+          "body": "La <strong>evidencia</strong> es algo que puedes mirar sin confiar en nadie: una captura, el resultado de una prueba, el total que cuadra con otra fuente, la liga que abre. Una tienda de bicicletas no acepta «ya actualicé los precios»; pide «mándame la captura de tres productos y cuántos cambiaron en total»."
+        },
+        {
+          "type": "kvtable",
+          "h": "Afirmación contra evidencia",
+          "rows": [
+            [
+              "«Ya funciona el formulario»",
+              "Captura del envío y el registro que llegó."
+            ],
+            [
+              "«Los datos están bien»",
+              "Total del reporte junto al total de la fuente."
+            ],
+            [
+              "«Investigué en varias fuentes»",
+              "Las ligas y qué dice cada una."
+            ],
+            [
+              "«No encontré errores»",
+              "Qué revisó, cómo y qué se quedó sin revisar."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "La mejor pregunta de cierre",
+          "body": "Agrega siempre: «Dime qué <em>no</em> pudiste comprobar». Le da permiso de ser honesto y te dice dónde mirar. Un agente que contesta «no pude probarlo en celular» vale mucho más que uno que dice «todo perfecto». Haz que la prueba sea una regla fija de tu trabajo, para no tener que pedirla cada vez."
+        },
+        {
+          "type": "concept",
+          "h": "Dale los ojos para revisarse",
+          "body": "Verificar mejora cuando el agente puede ver el resultado: abrir la página, correr el cálculo, comparar contra el archivo original. Si solo puede leer su propio texto, solo puede opinar. Darle una forma de comprobar es de lo que más mejora el resultado, según los propios creadores de estas herramientas."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Autocalificación inflada: Anthropic (24 mar 2026). «Listo es una afirmación, no una prueba»: idea de Addy Osmani (jun 2026). Dar una prueba que se pase o no: buenas prácticas de Claude Code."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente dice: «revisé el inventario y todo cuadra». ¿Qué le pides?",
+          "options": [
+            "El total del sistema, el del conteo y la diferencia",
+            "Que lo revise otra vez, pero ahora con más cuidado",
+            "Que te explique con calma cómo hizo la revisión",
+            "Que te diga del uno al diez qué tan seguro está"
+          ],
+          "correct": 0,
+          "explanation": "Dos números que puedes comparar son evidencia. Su seguridad no lo es.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Para qué sirve preguntar «qué no pudiste comprobar»?",
+          "options": [
+            "Para saber dónde tienes que mirar tú",
+            "Para bajar el costo de la siguiente vuelta",
+            "Para que el agente trabaje más rápido",
+            "Para que el agente se corrija por vergüenza"
+          ],
+          "correct": 0,
+          "explanation": "Abre la puerta a la honestidad y dirige tu revisión.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Pasa o no pasa",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Convierte tu gusto en preguntas",
+          "body": "«Que quede bien» no se puede comprobar. «¿Aparece el teléfono de la sucursal?» sí. Una buena prueba tiene dos respuestas: pasa o no pasa. Una pastelería que revisa las respuestas de su agente puede preguntar: ¿dio el precio correcto?, ¿pidió la fecha?, ¿prometió algo que no hacemos? Tres preguntas claras le ganan a una calificación del 1 al 10."
+        },
+        {
+          "type": "concept",
+          "h": "Por qué no del 1 al 5",
+          "body": "Con una escala, dos personas ponen 3 y 4 al mismo texto y nadie sabe qué corregir. Con «pasa o no pasa» tienes que decidir qué es aceptable, y cada «no pasa» trae una razón que se puede arreglar. Es la recomendación de Hamel Husain y Shreya Shankar, que han ayudado a decenas de equipos a medir su IA."
+        },
+        {
+          "type": "concept",
+          "h": "Quién pone el criterio",
+          "body": "Una sola persona que conozca el oficio debe tener la última palabra. En una clínica, la doctora; en un taller, el jefe de taller. Si votan cinco, el criterio se diluye. No hace falta saber de tecnología: hace falta saber cuándo una respuesta es buena para el cliente."
+        },
+        {
+          "type": "concept",
+          "h": "El detector de respuestas sosas",
+          "body": "Para textos, prueba con preguntas de sí o no: ¿esto le serviría igual a cualquier otra empresa?, ¿trae un dato concreto?, ¿toma una postura?, ¿dice algo que yo no sabía?, ¿podría actuar mañana con esto? Si falla en dos o más, no le pidas «mejóralo»: di cuál pregunta falló."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Hamel Husain y Shreya Shankar (sep y nov 2026), con mucha experiencia de campo. Anthropic también recomienda criterios claros y comprobables. El detector es propio de este curso."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál es la mejor prueba para el agente de una agencia de autos?",
+          "options": [
+            "«Califica del 1 al 10 qué tan buena fue»",
+            "«¿Sonó como un vendedor con experiencia?»",
+            "«¿Mencionó el enganche correcto? Sí o no»",
+            "«¿Quedó contento el agente con su respuesta?»"
+          ],
+          "correct": 2,
+          "explanation": "Se puede contestar igual por dos personas y dice qué arreglar.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Cinco gerentes votan si las respuestas del bot son buenas y nunca coinciden. ¿Qué ayuda más?",
+          "options": [
+            "Sumar a otros cinco gerentes a la votación",
+            "Que una persona que conozca el oficio decida",
+            "Sacar el promedio de las cinco calificaciones",
+            "Dejar que el propio bot elija la mejor versión"
+          ],
+          "correct": 1,
+          "explanation": "Un criterio único y claro se puede mejorar; un promedio, no.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Mira los errores antes de arreglar",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Lee casos reales, no imagines",
+          "body": "La técnica que más recomiendan quienes miden IA es aburrida: leer. Toma unas 30 respuestas reales y anota junto a cada una qué salió mal, con tus palabras. No empieces con una lista de fallas inventada. Un hotel que lee 30 conversaciones descubre que el problema no era el tono, sino que el bot no sabe el horario de la alberca."
+        },
+        {
+          "type": "concept",
+          "h": "Agrupa y cuenta",
+          "body": "Después junta las notas parecidas y cuéntalas: 12 por horario, 6 por precio, 2 por tono. Ese conteo decide qué arreglas primero. La IA puede ayudarte a agrupar, pero las primeras 30 las lees tú: ahí es donde entiendes qué quieres. Para un sistema serio se llega a unas 100, hasta que dejan de aparecer fallas nuevas."
+        },
+        {
+          "type": "concept",
+          "h": "Junta antes de parchar",
+          "body": "Cuando ves un error, dan ganas de corregirlo en ese segundo. Si lo haces con cada uno, llenas tus reglas de parches. Mejor ten una lista: anota los errores de la semana y revísala el viernes. Muchos resultan ser el mismo problema visto desde lados distintos, y se arreglan con un solo cambio."
+        },
+        {
+          "type": "concept",
+          "h": "¿Qué lo hubiera evitado?",
+          "body": "Para el grupo más grande, vuelve a las piezas del módulo 1: ¿faltó un dato?, ¿el encargo era ambiguo?, ¿necesitaba una herramienta?, ¿no había prueba? Arregla la pieza, no la respuesta suelta."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "Leer unas 30 primero y llegar a unas 100: Husain y Shankar (2026). Empezar con fallas reales también lo recomienda Anthropic (ene 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Una funeraria quiere mejorar las respuestas de su agente. ¿Cuál es el primer paso?",
+          "options": [
+            "Comprar una herramienta que ponga calificaciones",
+            "Pedirle al agente que mencione sus propios errores",
+            "Reescribir todas las instrucciones desde cero",
+            "Leer unas 30 conversaciones y anotar qué salió mal"
+          ],
+          "correct": 3,
+          "explanation": "Leer casos reales te dice qué arreglar; lo demás es adivinar.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Encuentras 14 fallas de precio, 3 de tono y 1 de ortografía. ¿Qué sigue?",
+          "options": [
+            "Cambiar de modelo, porque son demasiadas fallas",
+            "Empezar por la ortografía, porque es lo más rápido",
+            "Corregir las 18 una por una en el orden en que salieron",
+            "Buscar qué dato o herramienta falta para los precios"
+          ],
+          "correct": 3,
+          "explanation": "El grupo mayor se arregla en su causa.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "Tu examen de 20 preguntas",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Qué es una evaluación",
+          "body": "Una <strong>eval</strong> (evaluación) es un examen fijo para tu agente: una lista de casos con la respuesta que esperas. Cada vez que cambias una instrucción o un modelo, se lo vuelves a aplicar. Sin examen, solo tienes la impresión de que «ahora contesta mejor». Anthropic sugiere empezar con 20 a 50 casos sacados de fallas reales, y otra guía suya dice que 10 buenos ejemplos ya sirven para arrancar."
+        },
+        {
+          "type": "kvtable",
+          "h": "Qué casos meter",
+          "rows": [
+            [
+              "Normales",
+              "Lo de todos los días."
+            ],
+            [
+              "De orilla",
+              "Raros, incompletos o con dos temas a la vez."
+            ],
+            [
+              "Con límite",
+              "Los que debe rechazar o pasar a una persona."
+            ],
+            [
+              "Que ya fallaron",
+              "Los que te hicieron enojar una vez."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Sube la cuesta paso a paso",
+          "body": "Con el examen puedes hacer <strong>hill climbing</strong> (subir la cuesta): cambias <em>una</em> cosa, vuelves a medir y te quedas con el cambio solo si mejora. En un curso de Anthropic, un agente con una instrucción de 400 líneas la redujo a menos de 50 más unos skills; su examen subió hasta 92% y gastó menos. Sin medición, nadie se habría atrevido a borrar tanto."
+        },
+        {
+          "type": "concept",
+          "h": "Guarda preguntas escondidas",
+          "body": "Si el agente ve todo el examen, puede acomodarse a esas preguntas y fallar en las demás. Deja una parte aparte, por ejemplo 12 para mejorar y 8 escondidas para la prueba final. Y corre cada caso más de una vez, porque la misma pregunta puede salir bien hoy y mal mañana."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Anthropic: 20 a 50 casos (9 ene 2026), 10 ejemplos para arrancar y repetir cada prueba (22 oct 2026), y el ejemplo de 400 líneas (curso de sep 2026). Las preguntas escondidas son una práctica común al medir modelos."
+        },
+        {
+          "type": "mcq",
+          "q": "Cambiaste tres instrucciones a la vez y el examen subió. ¿Cuál es el problema?",
+          "options": [
+            "No sabes cuál de las tres ayudó",
+            "Las tres quedan prohibidas para el futuro",
+            "El examen ya no se puede volver a usar",
+            "El agente va a olvidar lo que aprendió"
+          ],
+          "correct": 0,
+          "explanation": "Se cambia una cosa a la vez para saber qué funciona.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Para qué dejas preguntas escondidas?",
+          "options": [
+            "Para que el examen salga más barato cada vez que lo aplicas",
+            "Para que nadie de tu equipo pueda copiar las respuestas",
+            "Para comprobar que mejoró en general, no solo en las que vio",
+            "Para que el agente se esfuerce por adivinar cuáles son"
+          ],
+          "correct": 2,
+          "explanation": "Es la diferencia entre aprender el tema y memorizar el examen.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "El segundo par de ojos",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Un revisor que no hizo el trabajo",
+          "body": "Quien construyó algo defiende lo que construyó. Por eso muchos equipos usan un revisor en un chat limpio, que recibe solo el encargo y el resultado. Instrucción útil: «Busca fallas que afecten la meta. No comentes estilo. Para cada una, dime cómo la compruebo». Sin ese límite, el revisor inventa detalles para verse ocupado."
+        },
+        {
+          "type": "concept",
+          "h": "¿Sirve de verdad? Con matices",
+          "body": "Aquí la evidencia no es unánime. Un estudio de 2026 no encontró ventaja clara solo por usar un chat limpio del mismo modelo. Otro sí vio mejora al usar <em>dos modelos distintos</em>: juntos detectaron 57% de las fallas contra 43% de uno solo. Si vas a pedir segunda opinión en algo importante, que venga de otro modelo."
+        },
+        {
+          "type": "concept",
+          "h": "Un juez de IA también se equivoca",
+          "body": "Puedes poner a una IA a calificar, pero primero califica tú algunos casos y compara. Si coincide contigo casi siempre, confías más; si no, corrige sus instrucciones. Los jueces de IA tienden a preferir respuestas largas y a perdonar lo que suena bien."
+        },
+        {
+          "type": "concept",
+          "h": "El chef no prueba cada plato",
+          "body": "Con más trabajo, ya no puedes revisar todo. Un chef no prueba cada plato: diseña la cocina, cuida los ingredientes y prueba una muestra. Haz lo mismo: revisa todo lo que no se puede deshacer, una muestra de lo rutinario y siempre lo que salió raro. Si una muestra falla, vuelve a revisar todo hasta encontrar la causa."
+        },
+        {
+          "type": "warn",
+          "label": "NO HAY ACUERDO",
+          "body": "Personas muy conocedoras no se ponen de acuerdo en cuánto debe revisar un humano. Unas publican trabajo que nadie leyó, porque tienen muchas pruebas automáticas. Otras dicen que no se puede delegar el entendimiento. Si tú no tienes esas pruebas, no copies ese nivel de confianza."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Estudios: arXiv 2603.12123 (chat limpio, sin ventaja clara) y arXiv 2610.01471 (dos modelos). El chef es una comparación de Lauren Tan (oct 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Para una propuesta importante quieres un revisor. ¿Cuál opción tiene mejor apoyo?",
+          "options": [
+            "El que la escribió, pero con rol de crítico feroz",
+            "Otro modelo, con el encargo y el resultado",
+            "El mismo modelo tres veces, y gana la mayoría",
+            "El mismo chat que la escribió, con más esfuerzo"
+          ],
+          "correct": 1,
+          "explanation": "Un modelo distinto detecta cosas distintas.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Tu agente contesta 500 mensajes rutinarios al día. ¿Qué revisas?",
+          "options": [
+            "Solo los que el mismo agente marque como malos",
+            "Ninguno, porque ya demostró que contesta bien",
+            "Los 500, porque ninguno se debe ir sin tu lectura",
+            "Una muestra, lo raro y todo lo que no se deshace"
+          ],
+          "correct": 3,
+          "explanation": "Leer todo no es sostenible y no leer nada es ciego.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "4.caso",
+      "title": "Caso a resolver · La casa de empeño",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "El tablero que «ya quedó»",
+          "body": "Una casa de empeño pide un tablero de préstamos. El agente entrega: «Listo, todo probado y funcionando». El director lo presenta en la junta y el total no coincide con contabilidad. El agente había sumado dos veces los refrendos, que son las renovaciones de un préstamo."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué frase del encargo habría detectado el error antes?",
+          "options": [
+            "«Terminado cuando lo hayas revisado dos veces»",
+            "«Terminado cuando el diseño se vea profesional»",
+            "«Terminado cuando el total cuadre con contabilidad»",
+            "«Terminado cuando estés seguro de que quedó bien»"
+          ],
+          "correct": 2,
+          "explanation": "Compara contra una fuente externa. Las otras dependen de la opinión del agente.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Se corrigió. ¿Cómo evitas que regrese?",
+          "options": [
+            "Pidiéndole que recuerde no sumar dos veces lo mismo",
+            "Agregando una prueba que compare los dos totales siempre",
+            "Revisando a mano el tablero la noche antes de la junta",
+            "Cambiando de agente cada vez que haya una junta"
+          ],
+          "correct": 1,
+          "explanation": "La prueba trabaja aunque nadie se acuerde.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué pregunta de cierre pudo cambiar la historia?",
+          "options": [
+            "«¿Qué no pudiste comprobar?»",
+            "«¿Te gustó cómo quedó?»",
+            "«¿Estás completamente seguro?»",
+            "«¿Cuánto tiempo te tomó?»"
+          ],
+          "correct": 0,
+          "explanation": "Habría dicho que no comparó con contabilidad.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "4.order",
+      "title": "Mejorar un agente con método",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 pasos con ▲▼ y verifica.",
+      "items": [
+        "Lee unas 30 respuestas reales y anota las fallas",
+        "Agrupa las fallas y cuenta cada grupo",
+        "Elige el grupo más grande y busca su causa",
+        "Arma un examen con casos de ese grupo",
+        "Cambia una sola cosa y vuelve a medir",
+        "Aplica las preguntas escondidas antes de confiar"
+      ],
+      "explanation": "Primero ves la realidad, luego decides qué pesa más, construyes la forma de medir, cambias una cosa a la vez y al final compruebas que mejoró en general."
+    },
+    {
+      "id": "4.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "¿Por qué «ya quedó» no es suficiente y qué pides en su lugar?",
+          "hint": "Afirmación contra evidencia.",
+          "keywords": [
+            "afirmación",
+            "evidencia",
+            "captura",
+            "comprobar"
+          ],
+          "model": "Porque es una afirmación, y los agentes tienden a calificarse de más. Pido evidencia que yo pueda ver sin confiar en nadie: una captura, dos totales que cuadran o la liga que abre. También pregunto qué no pudo comprobar, porque eso me dice dónde mirar. Y lo dejo como regla fija, para no pedirlo cada vez.",
+          "explanation": "Si tu respuesta incluye comparar contra una fuente externa, vas muy bien."
+        },
+        {
+          "type": "recall",
+          "q": "Explica cómo sabrías si un cambio en las instrucciones de verdad mejoró a tu agente.",
+          "hint": "Un examen.",
+          "keywords": [
+            "examen",
+            "casos",
+            "una cosa",
+            "escondidas"
+          ],
+          "model": "Armo un examen de unos 20 casos: normales, raros, los que debe rechazar y los que ya fallaron. Mido antes del cambio, muevo una cosa y vuelvo a medir, más de una vez por caso. Me quedo con el cambio solo si sube. Guardo preguntas escondidas para la prueba final, porque así veo si mejoró en general o si solo se acomodó a las que vio.",
+          "explanation": "Sin una medición de antes, no hay forma de saberlo."
+        }
+      ]
+    },
+    {
+      "id": "4.flash",
+      "title": "Flashcards del Módulo 4",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "«Listo» es…",
+          "a": "Una afirmación, no una prueba."
+        },
+        {
+          "q": "Evidencia",
+          "a": "Algo que puedes ver sin confiar en nadie."
+        },
+        {
+          "q": "Mejor pregunta de cierre",
+          "a": "«¿Qué no pudiste comprobar?»"
+        },
+        {
+          "q": "¿Pasa o no pasa, o del 1 al 5?",
+          "a": "Pasa o no pasa: dice qué arreglar."
+        },
+        {
+          "q": "¿Quién decide el criterio?",
+          "a": "Una persona que conozca el oficio."
+        },
+        {
+          "q": "Primer paso para mejorar un agente",
+          "a": "Leer unas 30 respuestas reales y anotar fallas."
+        },
+        {
+          "q": "¿Por qué juntar errores antes de parchar?",
+          "a": "Porque muchos son el mismo problema."
+        },
+        {
+          "q": "Eval",
+          "a": "Examen fijo de casos con la respuesta esperada."
+        },
+        {
+          "q": "Hill climbing",
+          "a": "Cambiar una cosa, medir y quedarse con lo que mejora."
+        },
+        {
+          "q": "Preguntas escondidas",
+          "a": "Muestran si mejoró en general o solo memorizó."
+        },
+        {
+          "q": "¿Quién revisa mejor?",
+          "a": "Un modelo distinto, según la evidencia de 2026."
+        },
+        {
+          "q": "El chef",
+          "a": "Diseña la cocina y prueba una muestra, no cada plato."
+        },
+        {
+          "q": "¿Qué se revisa siempre?",
+          "a": "Lo que no se puede deshacer y lo que salió raro."
+        }
+      ]
+    }
+  ]
+}

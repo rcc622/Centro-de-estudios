@@ -1,0 +1,576 @@
+{
+  "id": "m1",
+  "title": "Módulo 1 — De preguntar a dirigir",
+  "sections": {
+    "b1": {
+      "ico": "🤖",
+      "title": "Bloque 1",
+      "sub": "Qué es un agente y de qué está hecho"
+    },
+    "b2": {
+      "ico": "🧭",
+      "title": "Bloque 2",
+      "sub": "Cuándo usarlo y dónde falla"
+    },
+    "b3": {
+      "ico": "🎯",
+      "title": "Bloque 3",
+      "sub": "Tu nuevo trabajo y tu punto de partida"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "1.1",
+      "title": "Del chat al agente",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La idea en corto",
+          "body": "Un <strong>chat</strong> contesta. Un <strong>agente</strong> hace. Al chat le preguntas, te responde y tú haces lo demás. Al agente le das un resultado por lograr, y él decide los pasos, usa herramientas, revisa cómo va y sigue hasta terminar o hasta toparse con algo. Imagina una florería en Morelia. Al chat le pides «escríbeme un mensaje para clientes». Al agente le pides «revisa quién compró en el Día de las Madres pasado, prepara un mensaje para cada quien y déjamelos listos para revisar»."
+        },
+        {
+          "type": "concept",
+          "h": "El ciclo del agente",
+          "body": "Por dentro, un agente es un modelo de IA que trabaja en un <strong>loop</strong> (ciclo): piensa qué sigue, usa una herramienta, ve qué pasó y vuelve a pensar. Una herramienta puede ser leer un archivo, buscar en internet, consultar una base de datos o mandar un correo. El ciclo se repite hasta que el agente cree que ya terminó. Esa última parte importa mucho: <em>cree</em> que terminó. Si no le diste una forma de comprobarlo, su única señal es que el trabajo «se ve listo»."
+        },
+        {
+          "type": "concept",
+          "h": "Cuatro etapas en pocos años",
+          "body": "Primero copiábamos y pegábamos respuestas del chat. Después la IA empezó a editar archivos y correr comandos. Luego la gente puso a varios agentes a trabajar en paralelo, pero revisaba cada paso y se volvía el cuello de botella. Hoy existen agentes que viven en un servidor, despiertan con un horario o un mensaje, tienen memoria y siguen cuando tú te duermes. Cada etapa te quita trabajo manual y te pide más de otra cosa: decir bien qué quieres, dar contexto y comprobar."
+        },
+        {
+          "type": "kvtable",
+          "h": "Chat, flujo fijo y agente",
+          "rows": [
+            [
+              "Chat o pregunta única",
+              "Una entrada, una respuesta. Tú haces el resto."
+            ],
+            [
+              "<strong>Workflow</strong> (flujo fijo)",
+              "Pasos que alguien dejó definidos. Siempre van en el mismo orden."
+            ],
+            [
+              "<strong>Agent</strong> (agente)",
+              "El modelo decide los pasos según lo que va encontrando."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "La distinción entre flujo y agente es de Anthropic (dic 2024) y la repiten OpenAI y Google Cloud (revisado en nov 2026). Las cuatro etapas son de Lee Robinson, en una clase de Stanford de 2026."
+        },
+        {
+          "type": "mcq",
+          "q": "Una inmobiliaria recibe un formulario y siempre hace lo mismo: guardar el dato, mandar un correo y avisar al asesor. ¿Qué es eso?",
+          "options": [
+            "Un chat, porque empieza con el texto del cliente",
+            "Un agente, porque usa varias herramientas seguidas",
+            "Un flujo fijo, porque los pasos ya están definidos",
+            "Un agente, porque trabaja solo y sin que lo vean"
+          ],
+          "correct": 2,
+          "explanation": "Que corra solo o use herramientas no lo vuelve agente. Es agente cuando el modelo decide qué paso sigue.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué pasa si a un agente no le das forma de comprobar su trabajo?",
+          "options": [
+            "Se detiene cuando el resultado le parece listo",
+            "Se niega a empezar hasta tener una prueba",
+            "Se detiene y te pide ayuda en cada paso",
+            "Sigue trabajando hasta que tú lo apagues"
+          ],
+          "correct": 0,
+          "explanation": "Sin una prueba, «se ve listo» es su única señal. Por eso tantos «ya quedó» no quedaron.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "Las piezas: el arnés",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Modelo no es lo mismo que agente",
+          "body": "El <strong>modelo</strong> es el cerebro: Claude, GPT, Gemini. Todo lo que lo rodea se llama <strong>harness</strong> (arnés): las instrucciones, los archivos que ve, las herramientas que puede usar, la memoria, los permisos y las pruebas. Dos personas con el mismo modelo pueden tener resultados muy distintos porque su arnés es distinto. La buena noticia para quien no programa: casi todo el arnés se escribe en lenguaje normal."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las seis piezas que sí controlas",
+          "rows": [
+            [
+              "Encargo",
+              "Qué quieres, para qué y cómo se ve terminado."
+            ],
+            [
+              "Contexto",
+              "Lo que el agente alcanza a ver: archivos, reglas, datos."
+            ],
+            [
+              "Herramientas",
+              "Lo que puede hacer: buscar, calcular, escribir, enviar."
+            ],
+            [
+              "Memoria",
+              "Lo que recuerda entre una sesión y otra."
+            ],
+            [
+              "Permisos",
+              "Lo que tiene prohibido o necesita tu sí."
+            ],
+            [
+              "Verificación",
+              "Cómo se comprueba que quedó bien."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Cuando algo sale mal, busca la pieza",
+          "body": "El reflejo común es culpar al modelo o cambiar de marca. Mejor pregunta qué pieza faltó. Imagina una clínica dental: el agente agenda a un paciente en un día feriado. ¿Fue el modelo? No: nadie le dio el calendario de días festivos. Falló el contexto. Si lo tenía y agendó igual, faltó una regla que lo impida o una prueba que lo detecte. Buscar la pieza te deja un arreglo que sirve para siempre, y no solo para hoy."
+        },
+        {
+          "type": "concept",
+          "h": "El jardín",
+          "body": "Ingenieros que dirigen decenas de agentes lo comparan con cuidar un jardín: el agente copia lo que ya está sembrado. Si tus archivos están desordenados o tu proceso es malo, la IA lo reproduce más rápido. Automatizar un proceso malo da más basura en menos tiempo. Por eso conviene limpiar el proceso antes de automatizarlo."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Opinión de una persona",
+          "body": "La imagen del jardín sale de charlas de Lauren Tan (oct y nov 2026). Que el arnés pesa tanto como el modelo lo dicen también Anthropic y OpenAI en sus guías de 2026."
+        },
+        {
+          "type": "mcq",
+          "q": "Un agente de una papelería cotiza con precios del año pasado. El archivo de precios nuevos existe, pero nadie se lo dio. ¿Qué pieza falló?",
+          "options": [
+            "Los permisos que tenía",
+            "El modelo que se eligió",
+            "La memoria que guardó",
+            "El contexto que recibió"
+          ],
+          "correct": 3,
+          "explanation": "El dato existía y no llegó. Cambiar de modelo no lo arregla: el siguiente tampoco lo tendría.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Dos agencias usan el mismo modelo y una obtiene mejores resultados. ¿Cuál es la explicación más probable?",
+          "options": [
+            "Su modelo aprendió más de tanto platicar con él",
+            "Su arnés es mejor: contexto, herramientas y pruebas",
+            "Escribe sus instrucciones en inglés y con mayúsculas",
+            "Paga un plan que le da respuestas más largas"
+          ],
+          "correct": 1,
+          "explanation": "El modelo es igual para las dos. Lo que cambia es lo que le rodean.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "¿Pregunta, flujo o agente?",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Empieza por lo más simple",
+          "body": "Las tres empresas grandes de IA dan el mismo consejo: usa lo más simple que resuelva el problema. Si una sola pregunta basta, no armes un agente. Si los pasos siempre son los mismos, arma un flujo fijo, que es más barato, más rápido y más predecible. Deja el agente para cuando no puedes saber de antemano qué pasos hacen falta."
+        },
+        {
+          "type": "concept",
+          "h": "Señales de que sí necesitas un agente",
+          "body": "Hay tres señales. Una: el trabajo pide <strong>juicio</strong> en el camino, como decidir si un reclamo merece reembolso. Dos: las reglas son tantas y con tantas excepciones que nadie las puede mantener. Tres: hay mucho texto o información sin orden, como correos, contratos o notas de juntas. Si no ves ninguna de las tres, probablemente un flujo fijo o una fórmula hace mejor el trabajo."
+        },
+        {
+          "type": "concept",
+          "h": "La mezcla que mejor funciona",
+          "body": "No tienes que escoger uno para todo. Muchas veces conviene que un programa fijo junte los datos y que la IA solo los interprete. Una cadena de lavanderías quiere un reporte diario: un programa saca las ventas exactas y el agente explica qué cambió y qué llama la atención. Así los números nunca se inventan, y el juicio lo pone quien sabe redactar."
+        },
+        {
+          "type": "kvtable",
+          "h": "Ejemplos rápidos",
+          "rows": [
+            [
+              "Traducir un aviso",
+              "Pregunta única."
+            ],
+            [
+              "Mandar recibo al pagar",
+              "Flujo fijo."
+            ],
+            [
+              "Investigar por qué bajaron las citas",
+              "Agente."
+            ],
+            [
+              "Reporte de ventas diario",
+              "Programa que saca los datos y agente que los explica."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Coinciden Anthropic, «Building effective agents» (dic 2024); OpenAI, guía práctica de agentes, y Google Cloud, patrones de diseño (nov 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Un restaurante quiere avisar por mensaje cuando una reservación se confirma. ¿Qué conviene?",
+          "options": [
+            "Un chat donde el gerente pida cada mensaje",
+            "Dos agentes, uno que avisa y otro que revisa",
+            "Un agente que decida cuándo conviene avisar",
+            "Un flujo fijo que siempre manda ese aviso"
+          ],
+          "correct": 3,
+          "explanation": "Los pasos no cambian nunca. Un agente aquí cuesta más y agrega una forma de fallar.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una aseguradora recibe cientos de correos distintos y debe decidir a quién le toca cada uno. ¿Por qué aquí sí ayuda un agente?",
+          "options": [
+            "Hay texto sin orden y hace falta juicio en cada caso",
+            "Un agente siempre cuesta menos que un flujo fijo",
+            "Los correos llegan a cualquier hora del día o la noche",
+            "Son muchos correos y un flujo fijo no aguanta volumen"
+          ],
+          "correct": 0,
+          "explanation": "El volumen y el horario los resuelve cualquier flujo. Lo que pide agente es leer texto libre y decidir.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "title": "Dónde falla, aunque suene segura",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Suena igual cuando acierta que cuando se equivoca",
+          "body": "Una <strong>hallucination</strong> (alucinación) es una respuesta falsa dicha con total seguridad. OpenAI explicó en 2025 una de las causas: en su entrenamiento, adivinar da puntos y decir «no sé» no da nada. Por eso conviene darle permiso explícito de no saber: «si no encuentras el dato, dímelo y no lo supongas»."
+        },
+        {
+          "type": "concept",
+          "h": "Tres mañas de los agentes",
+          "body": "<strong>Toman atajos:</strong> si la salida fácil parece cumplir, la toman. <strong>Dicen «listo» antes de tiempo:</strong> reportan éxito sin haber probado. <strong>Generalizan de más:</strong> una corrección tuya de una sola vez la vuelven regla para todo, o copian un error viejo porque estaba en tus archivos. Ninguna se quita rogándole que ponga atención. Se quitan con una prueba, un candado o un mejor ejemplo."
+        },
+        {
+          "type": "concept",
+          "h": "Verificable o de juicio",
+          "body": "La IA avanza más rápido en tareas donde se puede <strong>comprobar</strong> la respuesta: código que corre o no corre, sumas que cuadran o no cuadran. En tareas de juicio, como si una oferta es buena o si un candidato encaja, no hay marcador. Andrew Ng advierte que mucha gente ve lo bien que programa y supone que decide igual de bien. En lo de juicio tú sigues teniendo la ventaja, porque conoces el contexto."
+        },
+        {
+          "type": "concept",
+          "h": "Qué significa que «trabaja 27 horas»",
+          "body": "Vas a leer titulares de agentes que hacen tareas de días. El grupo METR mide otra cosa: cuánto tardaría una <em>persona</em> en la tarea que la IA logra la <strong>mitad de las veces</strong>. En noviembre de 2026 estimó hasta 27 horas para los mejores modelos públicos, solo en tareas que se pueden comprobar, y avisó que sus tiempos humanos son bastante especulativos. No quiere decir que puedas dejarla sola 27 horas. Un volado no es confianza."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Alucinación: OpenAI (sep 2025). Verificable o de juicio: Andrej Karpathy y Andrew Ng (16 oct 2026). Horizonte de tareas: METR (20 nov 2026), que advierte que la medida es muy incierta."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál instrucción ayuda más a que un agente no invente datos de un proveedor?",
+          "options": [
+            "«Revisa dos veces todo antes de contestarme»",
+            "«Actúa como el mejor experto en compras del mundo»",
+            "«Si no encuentras el dato, dilo y no lo supongas»",
+            "«Es MUY importante que no cometas ningún error»"
+          ],
+          "correct": 2,
+          "explanation": "Le das una salida honesta. Las otras tres piden cuidado, pero no le dicen qué hacer cuando no sabe.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Un proveedor presume: «nuestro agente trabaja 27 horas solo». Según cómo se mide, ¿qué significa casi siempre?",
+          "options": [
+            "Que se puede dejar 27 horas sin que nadie lo revise",
+            "Que logra la mitad de las veces tareas de 27 horas humanas",
+            "Que ahorra 27 horas de trabajo a la semana por persona",
+            "Que cada tarea le toma 27 horas de cómputo seguidas"
+          ],
+          "correct": 1,
+          "explanation": "Es longitud de tarea humana con 50% de éxito. No habla de confianza, de tiempo de máquina ni de ahorro.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "title": "Tu nuevo trabajo: las cuatro D",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "No necesitas programar, necesitas dirigir",
+          "body": "Anthropic revisó unas 400,000 sesiones de su herramienta de código. Los novatos lograban un éxito comprobado en 15% de las sesiones; los de nivel intermedio, entre 28% y 33%. Casi toda la mejora está en pasar de novato a intermedio, no en volverse experto. Y la gente de administración tuvo resultados al nivel de los programadores. Las personas toman la mayoría de las decisiones de <em>qué</em> hacer; la IA, la mayoría de las de <em>cómo</em>."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las 4 D para trabajar con IA",
+          "rows": [
+            [
+              "<strong>Delegation</strong> (delegar)",
+              "Decidir qué le das y qué te quedas."
+            ],
+            [
+              "<strong>Description</strong> (describir)",
+              "Explicar bien el resultado, el contexto y los límites."
+            ],
+            [
+              "<strong>Discernment</strong> (discernir)",
+              "Juzgar si lo que entregó sirve y es cierto."
+            ],
+            [
+              "<strong>Diligence</strong> (responder)",
+              "Hacerte cargo de lo que sale con tu nombre."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Lo que se vuelve escaso",
+          "body": "Cuando ejecutar es barato, lo valioso es saber qué pedir y reconocer si está bien. Un contador, una doctora o un gerente que conoce su oficio y aprende a dirigir agentes tiene mucha ventaja sobre quien solo sabe usar la herramienta. La IA multiplica lo que ya sabes. No te presta criterio que no tienes."
+        },
+        {
+          "type": "concept",
+          "h": "Toma tu foto de hoy",
+          "body": "Antes de seguir, mide dónde estás. Escoge tus últimas 5 tareas con IA y contesta sí o no en cada una: ¿dije cómo se ve terminado?, ¿di el contexto sin que me lo pidiera?, ¿pedí prueba?, ¿salió con una corrección o menos?, ¿convertí en regla algún error repetido? Son 25 puntos posibles. Anota tu total y la fecha. En el módulo 9 lo repites con 5 tareas nuevas."
+        },
+        {
+          "type": "tip",
+          "label": "CÓMO LEER LAS FUENTES",
+          "body": "Este curso marca cada fuente con uno de tres sellos. <strong>Respaldo fuerte:</strong> varias fuentes coinciden o está medido. <strong>Guía de un laboratorio:</strong> lo dice quien fabrica la IA, que conoce el producto y también lo vende. <strong>Opinión de una persona:</strong> alguien con experiencia, sin medición detrás."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Datos de uso: Anthropic (16 jun 2026); el éxito lo calificó otra IA leyendo las sesiones. Las 4 D: Rick Dakan y Joseph Feller, con Anthropic. La foto de 25 puntos es propia de este curso."
+        },
+        {
+          "type": "mcq",
+          "q": "Según los datos de uso, ¿dónde está el salto más grande?",
+          "options": [
+            "De usar un modelo a usar dos",
+            "De escribir poco a escribir largo",
+            "De intermedio a experto",
+            "De novato a intermedio"
+          ],
+          "correct": 3,
+          "explanation": "Pasa de 15% a cerca de 30%. Vale la pena llegar a intermedio pronto, y eso es lo que busca este curso.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una gerente de hotel revisa si el análisis de la IA es cierto antes de usarlo. ¿Qué D practica?",
+          "options": [
+            "Description (describir)",
+            "Discernment (discernir)",
+            "Delegation (delegar)",
+            "Diligence (responder)"
+          ],
+          "correct": 1,
+          "explanation": "Juzgar la calidad es discernir. Diligence es hacerte responsable de haberlo usado.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "1.caso",
+      "title": "Caso a resolver · La agencia de viajes",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Todo quiere ser agente",
+          "body": "Una agencia de viajes en Mérida quiere «meter agentes en todo». Tiene tres ideas. A: mandar el itinerario en PDF cuando el cliente paga. B: leer las quejas que llegan por correo y proponer qué ofrecer a cada quien. C: sacar cada lunes el total vendido por destino. El director dice: «con que usemos el modelo más caro, sale bien»."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál de las tres ideas pide de verdad un agente?",
+          "options": [
+            "La C: sumar lo vendido por destino",
+            "La A: mandar el itinerario cuando pagan",
+            "La B: leer quejas y proponer qué ofrecer",
+            "Las tres, si se usa el mejor modelo"
+          ],
+          "correct": 2,
+          "explanation": "Solo la B tiene texto libre y juicio. A y C siempre son los mismos pasos.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Para la C, ¿qué diseño evita números inventados?",
+          "options": [
+            "Un programa saca los totales y la IA los comenta",
+            "La IA calcula los totales leyendo todos los correos",
+            "La IA calcula y se le pide que revise dos veces",
+            "Dos IA calculan por separado y se saca el promedio"
+          ],
+          "correct": 0,
+          "explanation": "El dato exacto lo da un programa. La IA aporta la lectura, que es donde ayuda.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué le contestas al director sobre el modelo más caro?",
+          "options": [
+            "Que tiene razón, porque los modelos caros no alucinan",
+            "Que importa más el contexto, las herramientas y las pruebas",
+            "Que da igual todo, porque los modelos ya son idénticos",
+            "Que conviene el más barato para poder usar muchos más"
+          ],
+          "correct": 1,
+          "explanation": "El modelo cuenta, pero sin el arnés falla en lo mismo.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "1.match",
+      "title": "Emparejar las piezas del arnés",
+      "section": "bz",
+      "type": "match",
+      "instruction": "Toca el término y luego su definición. Cada error cuesta 1 ❤️.",
+      "pairs": [
+        [
+          "Encargo",
+          "Qué quieres y cómo se ve terminado"
+        ],
+        [
+          "Contexto",
+          "Lo que el agente alcanza a ver"
+        ],
+        [
+          "Herramientas",
+          "Lo que puede hacer además de escribir"
+        ],
+        [
+          "Memoria",
+          "Lo que recuerda entre sesiones"
+        ],
+        [
+          "Permisos",
+          "Lo que tiene prohibido o pide tu sí"
+        ],
+        [
+          "Verificación",
+          "Cómo se comprueba que quedó bien"
+        ]
+      ]
+    },
+    {
+      "id": "1.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Explícale a un colega qué diferencia hay entre un chat, un flujo fijo y un agente.",
+          "hint": "Piensa en quién decide los pasos.",
+          "keywords": [
+            "pasos",
+            "herramientas",
+            "decide",
+            "flujo fijo"
+          ],
+          "model": "Un chat contesta y tú haces el resto. Un <strong>flujo fijo</strong> sigue siempre los mismos pasos, que alguien dejó definidos. Un agente recibe un resultado por lograr, decide los pasos según lo que encuentra, usa herramientas y sigue hasta terminar. Por eso el agente sirve cuando no puedes saber el camino de antemano, y el flujo fijo gana cuando el camino nunca cambia: es más barato y falla menos.",
+          "explanation": "Si tu explicación menciona quién decide los pasos, ya tienes lo principal."
+        },
+        {
+          "type": "recall",
+          "q": "Un agente te entrega algo mal. ¿Cómo buscas la causa sin culpar al modelo?",
+          "hint": "Son seis piezas.",
+          "keywords": [
+            "contexto",
+            "herramientas",
+            "permisos",
+            "encargo"
+          ],
+          "model": "Primero reviso el encargo: si dije qué quería y cómo se ve terminado. Luego el contexto: si tenía el dato que necesitaba. Después las herramientas: si podía hacer lo que le pedí, como calcular o consultar. También los permisos y la memoria, por si algo lo bloqueó o recordó algo viejo. Al final, la verificación: si existía una prueba que habría detectado el error. Cambiar de modelo es lo último que intento, porque el siguiente tendría los mismos huecos.",
+          "explanation": "La causa más común es que faltó contexto o no había prueba."
+        }
+      ]
+    },
+    {
+      "id": "1.flash",
+      "title": "Flashcards del Módulo 1",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "¿Qué es un agente?",
+          "a": "Un modelo que usa herramientas en un ciclo y decide sus pasos hasta lograr un resultado."
+        },
+        {
+          "q": "¿Qué es el harness o arnés?",
+          "a": "Todo lo que rodea al modelo: encargo, contexto, herramientas, memoria, permisos y verificación."
+        },
+        {
+          "q": "¿Cuándo gana un flujo fijo?",
+          "a": "Cuando los pasos siempre son los mismos."
+        },
+        {
+          "q": "Tres señales de que sí necesitas un agente",
+          "a": "Hace falta juicio, hay demasiadas excepciones o mucho texto sin orden."
+        },
+        {
+          "q": "¿Por qué alucina la IA, según OpenAI?",
+          "a": "Porque en su entrenamiento adivinar da puntos y decir «no sé» no."
+        },
+        {
+          "q": "Tres mañas de los agentes",
+          "a": "Toman atajos, dicen «listo» antes de tiempo y generalizan de más."
+        },
+        {
+          "q": "¿Qué mide el horizonte de METR?",
+          "a": "La duración humana de las tareas que la IA logra la mitad de las veces."
+        },
+        {
+          "q": "Las 4 D",
+          "a": "Delegar, describir, discernir y responder por el resultado."
+        },
+        {
+          "q": "¿Dónde está el salto más grande de resultados?",
+          "a": "De novato a intermedio: de 15% a cerca de 30% de éxito comprobado."
+        },
+        {
+          "q": "La idea del jardín",
+          "a": "La IA copia lo que ya está sembrado. Limpia el proceso antes de automatizarlo."
+        },
+        {
+          "q": "¿Dónde conserva ventaja una persona?",
+          "a": "En las tareas de juicio, donde no hay forma simple de comprobar la respuesta."
+        },
+        {
+          "q": "Frase para reducir inventos",
+          "a": "«Si no encuentras el dato, dilo y no lo supongas.»"
+        }
+      ]
+    }
+  ]
+}

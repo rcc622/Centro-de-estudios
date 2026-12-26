@@ -1,0 +1,292 @@
+{
+  "id": "glosario",
+  "title": "Glosario de IA con agentes",
+  "lessons": [
+    {
+      "id": "glo.1",
+      "title": "Bases y encargo",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Agente",
+          "a": "Modelo que usa herramientas en un ciclo y decide sus pasos hasta lograr un resultado."
+        },
+        {
+          "q": "Workflow (flujo fijo)",
+          "a": "Pasos definidos que siempre van en el mismo orden."
+        },
+        {
+          "q": "Harness (arnés)",
+          "a": "Todo lo que rodea al modelo: encargo, contexto, herramientas, memoria, permisos y pruebas."
+        },
+        {
+          "q": "Loop (ciclo)",
+          "a": "Pensar, actuar, ver el resultado y repetir."
+        },
+        {
+          "q": "Hallucination (alucinación)",
+          "a": "Respuesta falsa dicha con seguridad."
+        },
+        {
+          "q": "Prompt (encargo)",
+          "a": "Lo que le pides: meta, contexto, límites y cómo se ve terminado."
+        },
+        {
+          "q": "Effort (esfuerzo)",
+          "a": "Cuánto piensa y comprueba el modelo antes de contestar."
+        },
+        {
+          "q": "Token",
+          "a": "Pedacito de texto con el que se mide lo que entra y sale."
+        },
+        {
+          "q": "4 D",
+          "a": "Delegar, describir, discernir y responder por el resultado."
+        }
+      ]
+    },
+    {
+      "id": "glo.2",
+      "title": "Contexto y prueba",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Context window (ventana de contexto)",
+          "a": "Todo lo que el agente tiene a la vista ahora."
+        },
+        {
+          "q": "Context rot",
+          "a": "Pérdida de precisión cuando el chat crece demasiado."
+        },
+        {
+          "q": "Compactar",
+          "a": "Resumir el chat para seguir la misma tarea."
+        },
+        {
+          "q": "CLAUDE.md / AGENTS.md",
+          "a": "Archivo de reglas que el agente lee en cada sesión."
+        },
+        {
+          "q": "Memoria",
+          "a": "Lo que sobrevive entre un chat y otro."
+        },
+        {
+          "q": "Dreaming (soñar)",
+          "a": "Repaso que limpia la memoria, con visto bueno humano."
+        },
+        {
+          "q": "Handoff (nota de relevo)",
+          "a": "Documento para que otra sesión continúe el trabajo."
+        },
+        {
+          "q": "Eval (evaluación)",
+          "a": "Examen fijo para medir a un agente."
+        },
+        {
+          "q": "Hill climbing",
+          "a": "Cambiar una cosa, medir y quedarse con lo que mejora."
+        },
+        {
+          "q": "Verify (verificar)",
+          "a": "Skill con el que el agente usa lo que hizo como persona e intenta romperlo."
+        }
+      ]
+    },
+    {
+      "id": "glo.3",
+      "title": "Herramientas, autonomía y seguridad",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Skill",
+          "a": "Procedimiento guardado que se abre cuando toca."
+        },
+        {
+          "q": "MCP",
+          "a": "Enchufe común entre la IA y otras aplicaciones."
+        },
+        {
+          "q": "Hook (candado)",
+          "a": "Programa que corre siempre y puede bloquear una acción."
+        },
+        {
+          "q": "Subagent (subagente)",
+          "a": "Agente aparte que hace una tarea y regresa la conclusión."
+        },
+        {
+          "q": "Chief of staff",
+          "a": "Agente que junta todo y te trae solo las decisiones."
+        },
+        {
+          "q": "Prompt injection",
+          "a": "Orden escondida en algo que el agente lee."
+        },
+        {
+          "q": "Lethal trifecta",
+          "a": "Contenido de extraños, datos privados y salida al exterior."
+        },
+        {
+          "q": "Rule of two (regla de dos)",
+          "a": "Sin supervisión, máximo dos de esas tres."
+        },
+        {
+          "q": "Auto mode (permisos automáticos)",
+          "a": "Otra IA decide si cada acción se permite. Baja el riesgo, no lo quita."
+        },
+        {
+          "q": "Least privilege (menor privilegio)",
+          "a": "Solo el acceso necesario y solo mientras se necesita."
+        },
+        {
+          "q": "Sycophancy (complacencia)",
+          "a": "Tendencia de la IA a darte la razón."
+        },
+        {
+          "q": "Workslop",
+          "a": "Trabajo con IA que se ve bien y le pasa la carga a otro."
+        }
+      ]
+    }
+  ],
+  "conceptos": [
+    {
+      "cat": "Bases y encargo",
+      "items": [
+        {
+          "t": "Agente",
+          "d": "Modelo que usa herramientas en un ciclo y decide sus pasos hasta lograr un resultado."
+        },
+        {
+          "t": "Workflow (flujo fijo)",
+          "d": "Pasos definidos que siempre van en el mismo orden."
+        },
+        {
+          "t": "Harness (arnés)",
+          "d": "Todo lo que rodea al modelo: encargo, contexto, herramientas, memoria, permisos y pruebas."
+        },
+        {
+          "t": "Loop (ciclo)",
+          "d": "Pensar, actuar, ver el resultado y repetir."
+        },
+        {
+          "t": "Hallucination (alucinación)",
+          "d": "Respuesta falsa dicha con seguridad."
+        },
+        {
+          "t": "Prompt (encargo)",
+          "d": "Lo que le pides: meta, contexto, límites y cómo se ve terminado."
+        },
+        {
+          "t": "Effort (esfuerzo)",
+          "d": "Cuánto piensa y comprueba el modelo antes de contestar."
+        },
+        {
+          "t": "Token",
+          "d": "Pedacito de texto con el que se mide lo que entra y sale."
+        },
+        {
+          "t": "4 D",
+          "d": "Delegar, describir, discernir y responder por el resultado."
+        }
+      ]
+    },
+    {
+      "cat": "Contexto y prueba",
+      "items": [
+        {
+          "t": "Context window (ventana de contexto)",
+          "d": "Todo lo que el agente tiene a la vista ahora."
+        },
+        {
+          "t": "Context rot",
+          "d": "Pérdida de precisión cuando el chat crece demasiado."
+        },
+        {
+          "t": "Compactar",
+          "d": "Resumir el chat para seguir la misma tarea."
+        },
+        {
+          "t": "CLAUDE.md / AGENTS.md",
+          "d": "Archivo de reglas que el agente lee en cada sesión."
+        },
+        {
+          "t": "Memoria",
+          "d": "Lo que sobrevive entre un chat y otro."
+        },
+        {
+          "t": "Dreaming (soñar)",
+          "d": "Repaso que limpia la memoria, con visto bueno humano."
+        },
+        {
+          "t": "Handoff (nota de relevo)",
+          "d": "Documento para que otra sesión continúe el trabajo."
+        },
+        {
+          "t": "Eval (evaluación)",
+          "d": "Examen fijo para medir a un agente."
+        },
+        {
+          "t": "Hill climbing",
+          "d": "Cambiar una cosa, medir y quedarse con lo que mejora."
+        },
+        {
+          "t": "Verify (verificar)",
+          "d": "Skill con el que el agente usa lo que hizo como persona e intenta romperlo."
+        }
+      ]
+    },
+    {
+      "cat": "Herramientas, autonomía y seguridad",
+      "items": [
+        {
+          "t": "Skill",
+          "d": "Procedimiento guardado que se abre cuando toca."
+        },
+        {
+          "t": "MCP",
+          "d": "Enchufe común entre la IA y otras aplicaciones."
+        },
+        {
+          "t": "Hook (candado)",
+          "d": "Programa que corre siempre y puede bloquear una acción."
+        },
+        {
+          "t": "Subagent (subagente)",
+          "d": "Agente aparte que hace una tarea y regresa la conclusión."
+        },
+        {
+          "t": "Chief of staff",
+          "d": "Agente que junta todo y te trae solo las decisiones."
+        },
+        {
+          "t": "Prompt injection",
+          "d": "Orden escondida en algo que el agente lee."
+        },
+        {
+          "t": "Lethal trifecta",
+          "d": "Contenido de extraños, datos privados y salida al exterior."
+        },
+        {
+          "t": "Rule of two (regla de dos)",
+          "d": "Sin supervisión, máximo dos de esas tres."
+        },
+        {
+          "t": "Auto mode (permisos automáticos)",
+          "d": "Otra IA decide si cada acción se permite. Baja el riesgo, no lo quita."
+        },
+        {
+          "t": "Least privilege (menor privilegio)",
+          "d": "Solo el acceso necesario y solo mientras se necesita."
+        },
+        {
+          "t": "Sycophancy (complacencia)",
+          "d": "Tendencia de la IA a darte la razón."
+        },
+        {
+          "t": "Workslop",
+          "d": "Trabajo con IA que se ve bien y le pasa la carga a otro."
+        }
+      ]
+    }
+  ]
+}

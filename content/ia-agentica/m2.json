@@ -1,0 +1,553 @@
+{
+  "id": "m2",
+  "title": "Módulo 2 — El encargo: pedir para que salga bien",
+  "sections": {
+    "b1": {
+      "ico": "📝",
+      "title": "Bloque 1",
+      "sub": "Las partes de un buen encargo"
+    },
+    "b2": {
+      "ico": "🚀",
+      "title": "Bloque 2",
+      "sub": "Ambición, límites y opciones"
+    },
+    "b3": {
+      "ico": "🧹",
+      "title": "Bloque 3",
+      "sub": "Lo que ya no hace falta y cómo corregir"
+    },
+    "bz": {
+      "ico": "🏆",
+      "title": "Cierre del módulo",
+      "sub": "Caso, repaso y tarjetas"
+    }
+  },
+  "lessons": [
+    {
+      "id": "2.1",
+      "title": "Las cuatro partes de un encargo",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Di el destino, no cada vuelta",
+          "body": "Los modelos de hoy se pierden menos y deciden mejor los pasos. El consejo cambió: en lugar de dictarle un procedimiento, dile a dónde quieres llegar. OpenAI lo dice así para su modelo de 2026: la guía demasiado específica ahora puede <em>estorbar</em> donde antes ayudaba. Tú pones el resultado, el contexto y los límites. El agente pone el camino."
+        },
+        {
+          "type": "kvtable",
+          "h": "Las cuatro partes",
+          "rows": [
+            [
+              "Meta",
+              "El resultado que quieres, en una o dos frases."
+            ],
+            [
+              "Contexto",
+              "Para quién es, para qué se va a usar y qué debe saber."
+            ],
+            [
+              "Límites",
+              "Lo que no puede tocar, gastar, cambiar ni prometer."
+            ],
+            [
+              "Terminado",
+              "Lo que tiene que ser cierto para decir «listo», y la prueba."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Agrega el porqué",
+          "body": "Una frase con la razón cambia mucho el resultado, porque el modelo puede tomar buenas decisiones en lo que no le dijiste. Compara: «haz una tabla de proveedores» contra «haz una tabla de proveedores; mañana la dueña de la panadería elige uno en cinco minutos». Con la segunda, el agente sabe que debe ser corta, comparable y con una recomendación."
+        },
+        {
+          "type": "concept",
+          "h": "Plantilla para copiar",
+          "body": "<strong>Meta:</strong> quiero [resultado].<br/><strong>Para qué:</strong> lo va a usar [quién] para [decisión].<br/><strong>Contexto:</strong> [archivos, datos, cómo se hace hoy].<br/><strong>Límites:</strong> no [cambies, envíes, gastes] sin mi sí.<br/><strong>Terminado cuando:</strong> [lo que voy a ver y dónde]. Mándame [captura o dato] y dime qué no pudiste comprobar."
+        },
+        {
+          "type": "concept",
+          "h": "Antes y después",
+          "body": "Un taller mecánico pide: «mejora el reporte de citas». Recibe algo bonito que no le sirve. Lo cambia por: «Quiero saber qué días sobran lugares. Lo ve el jefe de taller el lunes. Usa la hoja de citas de los últimos tres meses. No cambies la hoja. Terminado cuando yo vea las citas por día de la semana y el total cuadre con la hoja. Dime qué no pudiste comprobar». El segundo tarda un minuto más en escribirse y ahorra tres vueltas."
+        },
+        {
+          "type": "concept",
+          "h": "Detallado en el qué, libre en el cómo",
+          "body": "¿No se contradice pedir contexto con dar libertad? No: van en renglones distintos. Sé preciso en el <em>resultado</em>, los límites y la prueba. Sé suelto en los <em>pasos</em>. Compara dos encargos de un hotel. Rígido: «abre las 40 quejas, ponlas en una tabla, márcalas por color y pásame la lista para decirte cuál atender». Mejor: «encuentra qué causa las quejas de limpieza y propón cómo se acaban; usa las quejas de tres meses y enséñame la evidencia». El segundo es más corto y pide más."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Las cuatro partes resumen lo que piden OpenAI (guía de GPT-6, 2 oct 2026), Anthropic y Ethan Mollick (ene 2026). Dar la razón: guía de Anthropic para Claude Fable 5. Soltar los pasos también es la práctica de Boris Cherny, quien creó Claude Code (23 dic 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "«Terminado cuando vea la nueva sección en el menú con los datos de diciembre. Mándame captura.» ¿Qué parte del encargo es?",
+          "options": [
+            "Meta, con su contexto",
+            "Terminado, con su prueba",
+            "Límites, con su razón",
+            "Contexto, con su ejemplo"
+          ],
+          "correct": 1,
+          "explanation": "Dice qué será cierto al final y cómo se comprueba.",
+          "difficulty": "easy"
+        },
+        {
+          "type": "mcq",
+          "q": "Una veterinaria pide «hazme un anuncio». ¿Qué dato extra mejora más el resultado?",
+          "options": [
+            "Que debe quedar perfecto porque es urgente y muy importante",
+            "Que imagine que es el mejor publicista de todo el país",
+            "Que lo haga paso por paso, empezando por el primer renglón",
+            "Que busca llenar las citas del martes y a quién va dirigido"
+          ],
+          "correct": 3,
+          "explanation": "El propósito y el público le permiten decidir bien. Las otras tres no agregan información.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Que te entreviste y te lo repita",
+      "section": "b1",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "No tienes que saberlo todo antes de pedir",
+          "body": "Muchas veces sabes lo que quieres solo cuando lo ves. Para eso sirve la entrevista: «Quiero [idea], pero no lo tengo claro. Hazme preguntas, una por una, hasta que puedas escribir el plan. Luego escríbelo y no hagas nada más». El agente te va sacando los detalles que ni sabías que faltaban: quién lo usa, qué pasa si falla, qué queda fuera."
+        },
+        {
+          "type": "concept",
+          "h": "Primero el plan, luego un chat limpio",
+          "body": "Cuando el plan ya quedó escrito, empieza una sesión nueva y pídele que construya con ese documento. El chat de la entrevista está lleno de ideas descartadas, y el agente podría revivirlas. El documento trae solo lo decidido y sirve después para revisar si cumplió."
+        },
+        {
+          "type": "concept",
+          "h": "«Dímelo con tus palabras»",
+          "body": "Antes de que empiece algo largo, agrega: «Explícame mi meta con tus palabras y dime tus tres suposiciones más importantes». Tarda segundos y atrapa malentendidos cuando corregirlos es gratis. Imagina una casa productora que pide «marca la acción del video»: quiere que señale cada movimiento, y el agente entiende que elija los mejores momentos. Con la repetición se ve antes de empezar."
+        },
+        {
+          "type": "concept",
+          "h": "Pídele la palabra exacta",
+          "body": "A veces no te sale porque no conoces el término. Un organizador de bodas dice «que las luces suban suavecito y luego se queden». Un iluminador lo llama de una forma precisa. Pregunta: «Quiero un efecto así y así, ¿qué palabras usa la gente del oficio?». Con el vocabulario correcto, el siguiente encargo sale mucho mejor."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "La entrevista y el chat limpio están en las buenas prácticas de Claude Code (2026) y en un curso de Anthropic de septiembre. Repetir la meta y pedir vocabulario son hábitos de ingenieros que usan IA todo el día (charlas de fines de 2026)."
+        },
+        {
+          "type": "mcq",
+          "q": "Tienes una idea vaga para una app de tu gimnasio. ¿Cuál es el mejor primer mensaje?",
+          "options": [
+            "«Dame una lista de cien ideas de apps que hay en gimnasios»",
+            "«Construye la app completa y luego te digo qué le cambio»",
+            "«Entrevístame hasta poder escribir el plan y no construyas aún»",
+            "«Escribe el plan que tú creas mejor y empieza de inmediato»"
+          ],
+          "correct": 2,
+          "explanation": "Saca de ti lo que falta antes de gastar en construir.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Por qué conviene construir en una sesión nueva después de la entrevista?",
+          "options": [
+            "La sesión vieja se borra sola al terminar la entrevista",
+            "El plan trae lo decidido, sin las ideas que descartaste",
+            "Un chat nuevo siempre usa un modelo más inteligente",
+            "El agente se cansa después de contestar muchas preguntas"
+          ],
+          "correct": 1,
+          "explanation": "No es cansancio: es que las ideas descartadas siguen a la vista del agente.",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Sé ambicioso y ataca la premisa",
+      "section": "b2",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Pedir poquito da poquito",
+          "body": "El agente no ve cuánto esperabas, así que tiende a hacer lo mínimo que cumple. Si pides «mejora un poco este correo», te cambia tres adjetivos. Si quieres la versión completa, dilo: «sé ambicioso: incluye los casos raros, los errores y lo que haría falta para usarlo mañana». No es pedirle que se esfuerce más; es decirle el <em>tamaño</em> de lo que quieres."
+        },
+        {
+          "type": "concept",
+          "h": "Diez veces, no diez por ciento",
+          "body": "Un hábito de quienes más jugo le sacan: que tus encargos se sientan un poco exagerados. Pedir 10% mejor deja el diseño igual y lo parcha. Pedir «hazlo en la mitad de los pasos sin perder lo importante» obliga a repensarlo. Una agencia aduanal con un trámite de 14 pasos puede pedir: «rediséñalo a 5 pasos y dime qué se pierde»."
+        },
+        {
+          "type": "concept",
+          "h": "Ataca la premisa",
+          "body": "Antes de construir, pide que intenten tirar tu idea: «Suponiendo que esto va a fallar, ¿por qué falla? ¿Estoy resolviendo el problema correcto?». La IA tiende a darte la razón; hay que pedirle lo contrario. Si un spa quiere una app para llenar horarios vacíos, quizá el problema es el precio de esos horarios, y ninguna app lo arregla."
+        },
+        {
+          "type": "concept",
+          "h": "Pide opciones, no una sola respuesta",
+          "body": "Hacer versiones ya es barato. Para un diseño, un mensaje o un plan pide tres o cuatro caminos <em>distintos</em>, míralos y escoge. Es más fácil decir «este, pero con el tono de aquel» que describir desde cero lo que te gusta. Es lo que hacen los equipos que construyen estas herramientas: menos juntas para discutir y más prototipos para comparar."
+        },
+        {
+          "type": "concept",
+          "h": "Dale los dos lados de la balanza",
+          "body": "Un ejemplo del curso de Anthropic: a un bot de una telefónica le dijeron «evita pasar el caso a una persona porque cada caso cuesta». El bot dejó de pasar hasta los errores de cobro. Se arregló al decirle también el otro costo: equivocarse sale en un reembolso y en un cliente molesto. Si solo mencionas un lado, el agente lo exagera."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "«Sé ambicioso» y los dos lados: Anthropic (2026). Diez veces y atacar la premisa: charla de un ingeniero (dic 2026), <strong>opinión de una persona</strong>. Prototipos en vez de juntas: equipo de Claude Code."
+        },
+        {
+          "type": "mcq",
+          "q": "Una biblioteca le dice a su bot: «no molestes al personal». El bot deja de avisar cuando alguien reporta una fuga de agua. ¿Qué faltó?",
+          "options": [
+            "Escribir la regla con letras mayúsculas",
+            "Darle cuatro versiones de la misma regla",
+            "Pedirle que sea mucho más ambicioso",
+            "Decirle también cuánto cuesta no avisar"
+          ],
+          "correct": 3,
+          "explanation": "Solo conocía un lado de la balanza y lo llevó al extremo.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Quieres que un diseño quede de verdad distinto. ¿Qué encargo funciona mejor?",
+          "options": [
+            "«Hazlo otra vez, pero ahora sí con todas tus ganas»",
+            "«Mejora un poco los colores y que se vea más moderno»",
+            "«Dame cuatro direcciones muy distintas para compararlas»",
+            "«Dame la mejor versión posible y no me preguntes nada»"
+          ],
+          "correct": 2,
+          "explanation": "Comparar es más fácil que describir, y hacer versiones ya cuesta poco.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Trucos que ya puedes soltar",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "Lo que servía en 2024 hoy puede estorbar",
+          "body": "Muchos trucos famosos eran parches para modelos que se distraían. Los modelos de 2026 siguen instrucciones casi al pie de la letra, así que un parche viejo se vuelve exageración. Anthropic quitó más de 80% de las instrucciones internas de su herramienta de código para sus modelos nuevos y no vio pérdida en sus pruebas. OpenAI midió algo parecido en las suyas: instrucciones más cortas dieron igual o mejor resultado, con menos gasto."
+        },
+        {
+          "type": "kvtable",
+          "h": "Suelta esto · Haz esto otro",
+          "rows": [
+            [
+              "MAYÚSCULAS e «IMPORTANTE»",
+              "Escribe la regla normal. Si no admite excepción, ponla como candado."
+            ],
+            [
+              "«Piensa paso a paso»",
+              "Sube el nivel de esfuerzo del modelo, que es el control real."
+            ],
+            [
+              "«Eres el mejor experto del mundo»",
+              "Di para quién es y qué nivel esperas. El rol ayuda al tono, no a la exactitud."
+            ],
+            [
+              "«Revisa dos veces»",
+              "Dale una prueba concreta que se pase o no se pase."
+            ],
+            [
+              "«No seas flojo, sigue»",
+              "Di cómo se ve terminado."
+            ],
+            [
+              "Repetir la regla en tres lados",
+              "Una vez, en el lugar correcto."
+            ]
+          ]
+        },
+        {
+          "type": "concept",
+          "h": "Pedir bien un cálculo",
+          "body": "«Es crítico que calcules bien» no le da una calculadora. Las instrucciones no agregan capacidad. Si hay números, pide que use una herramienta: una fórmula, una hoja de cálculo o un pequeño programa. Si no tiene, pide que haga la cuenta por pasos antes de dar la cifra. Anthropic lo recomienda en sus guías de 2026 porque reduce los errores de cálculo."
+        },
+        {
+          "type": "concept",
+          "h": "Limpia cuando cambies de modelo",
+          "body": "Cada modelo nuevo se comporta distinto. Cuando cambies, revisa tus instrucciones viejas y pregúntate de cada una: ¿qué problema resolvía?, ¿sigue pasando? Por eso conviene anotar la razón de cada regla cuando la escribes. En el ejemplo de la telefónica, una regla puesta para que el bot no diera datos equivocados terminó haciendo que escondiera datos correctos."
+        },
+        {
+          "type": "warn",
+          "label": "TRAMPA TÍPICA",
+          "body": "Sí hay una frase vieja que sigue sirviendo: los <strong>ejemplos</strong>. Úsalos para mostrar formato y tono. Para ideas, úsalos con cuidado, porque el modelo tiende a copiarlos."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Respaldo fuerte",
+          "body": "Anthropic (24 jul 2026 y buenas prácticas de Claude Code), OpenAI (guía de GPT-5.6) y dos estudios de Wharton de 2025 sobre «paso a paso» y roles de experto, hechos con modelos anteriores."
+        },
+        {
+          "type": "mcq",
+          "q": "Tu agente ignora una regla que nunca debe romperse. ¿Qué haces?",
+          "options": [
+            "Convertirla en un candado que lo impida",
+            "Repetirla en tres documentos distintos",
+            "Escribirla en mayúsculas y al principio",
+            "Decirle que es un experto que no falla"
+          ],
+          "correct": 0,
+          "explanation": "El texto es una petición. Lo que no admite excepción necesita un bloqueo.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Una ferretería necesita que el agente calcule descuentos exactos. ¿Qué ayuda más?",
+          "options": [
+            "Pedirle la misma respuesta tres veces seguidas",
+            "Decirle que es crítico no equivocarse nunca",
+            "Pedirle que actúe como un contador experto",
+            "Darle una fórmula o programa que haga la cuenta"
+          ],
+          "correct": 3,
+          "explanation": "Le falta la herramienta, no las ganas.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Corregir sin empeorar",
+      "section": "b3",
+      "type": "reading",
+      "cards": [
+        {
+          "type": "concept",
+          "h": "La regla de las dos correcciones",
+          "body": "Si ya corregiste dos veces lo mismo y sigue mal, no mandes la tercera. El chat ya contiene dos intentos fallidos y el agente los vuelve a leer en cada turno. Empieza limpio con un encargo nuevo que incluya lo que aprendiste. Casi siempre sale mejor y más barato que insistir."
+        },
+        {
+          "type": "concept",
+          "h": "Señala, no regañes",
+          "body": "«Está mal, hazlo bien» no informa nada. Una buena corrección tiene tres datos: qué viste, qué esperabas y dónde. «En el reporte, la suma de marzo dice 40; en la hoja son 52; revisa si faltan los pagos con tarjeta». Si es visual, manda una captura: describir con palabras que algo está chueco es difícil, y la imagen lo dice sola."
+        },
+        {
+          "type": "concept",
+          "h": "Una cosa a la vez, y cuál va primero",
+          "body": "Cuando pides cinco cosas y te preguntan por dónde empezar, «pues todo» deja que el agente adivine tu prioridad. Mejor: «Primero A y enséñamelo. B y C después, sin esperarme». Así ves pronto lo que más te importa y lo demás avanza."
+        },
+        {
+          "type": "concept",
+          "h": "A la segunda vez, hazlo regla",
+          "body": "Una corrección dicha en el chat se pierde cuando el chat termina. Si el mismo error aparece dos veces, pide: «Ya pasó dos veces. Escribe la regla donde siempre la leas, o pon una prueba que lo detecte, y enséñame cómo quedó». En el módulo 4 verás cuál de las dos conviene."
+        },
+        {
+          "type": "concept",
+          "h": "Vigila el primer minuto",
+          "body": "En un trabajo largo, el error más caro es dejarlo correr en la dirección equivocada. Mira el plan y los primeros pasos. Si se desvía, detenlo de inmediato y redirige. Después puedes soltarlo."
+        },
+        {
+          "type": "tip",
+          "label": "DE DÓNDE SALE · Guía de un laboratorio",
+          "body": "Dos correcciones, capturas y primer minuto: buenas prácticas de Claude Code (2026). Que la segunda vez se vuelva regla lo recomiendan Anthropic y OpenAI."
+        },
+        {
+          "type": "mcq",
+          "q": "Corregiste dos veces el mismo error en una cotización y sigue igual. ¿Qué sigue?",
+          "options": [
+            "Chat nuevo con un encargo que incluya lo aprendido",
+            "Pedirle que explique por qué no puso atención",
+            "Una tercera corrección, pero mucho más detallada",
+            "Cambiar de marca de IA y pegar todo el chat anterior"
+          ],
+          "correct": 0,
+          "explanation": "Cada intento fallido se queda a la vista y pesa.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "¿Cuál corrección es más útil?",
+          "options": [
+            "«No me convence, dale otra vuelta y me lo mandas»",
+            "«Dice 40 y la hoja dice 52: faltan los pagos con tarjeta»",
+            "«Eso no era lo que te pedí, vuelve a leer todo el chat»",
+            "«Otra vez está mal, necesito que pongas más atención»"
+          ],
+          "correct": 1,
+          "explanation": "Dice qué viste, qué esperabas y dónde buscar.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.caso",
+      "title": "Caso a resolver · La cadena de ópticas",
+      "section": "bz",
+      "type": "scenario",
+      "cards": [
+        {
+          "type": "scenario",
+          "label": "CASO A RESOLVER",
+          "h": "Un encargo que siempre rebota",
+          "body": "La encargada de cinco ópticas escribe a su agente: «HAZME UN TABLERO DE CITAS. ES MUY IMPORTANTE. Eres el mejor analista del mundo. Que quede perfecto». Recibe una gráfica genérica. Contesta «no, eso no» y luego «sigue mal». Va por la tercera corrección."
+        },
+        {
+          "type": "mcq",
+          "q": "¿Qué le falta al encargo original?",
+          "options": [
+            "Un rol todavía más específico, como analista de ópticas",
+            "Más énfasis en que es urgente y no admite ningún error",
+            "Para qué se usa, con qué datos y cómo se ve terminado",
+            "La lista exacta de pasos que debe seguir el agente"
+          ],
+          "correct": 2,
+          "explanation": "Tiene volumen y rol, pero cero información.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Ella no tiene claro qué quiere ver. ¿Qué le recomiendas?",
+          "options": [
+            "Que espere a tenerlo claro antes de volver a pedir",
+            "Que pida diez gráficas y use la que se vea mejor",
+            "Que copie el tablero de otra empresa sin cambiarlo",
+            "Que pida una entrevista y después el plan por escrito"
+          ],
+          "correct": 3,
+          "explanation": "La entrevista saca los requisitos que ella no ha puesto en palabras.",
+          "difficulty": "medium"
+        },
+        {
+          "type": "mcq",
+          "q": "Ya lleva dos correcciones fallidas. ¿Cuál es la mejor jugada?",
+          "options": [
+            "Mandar la tercera con capturas de los dos intentos",
+            "Pedirle al agente que se disculpe y vuelva a tratar",
+            "Empezar limpio con el plan que salió de la entrevista",
+            "Subir el nivel de esfuerzo en ese mismo chat"
+          ],
+          "correct": 2,
+          "explanation": "Lo limpio y con plan gana a insistir en un chat lleno de intentos.",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "id": "2.order",
+      "title": "Ordenar un encargo grande",
+      "section": "bz",
+      "type": "order",
+      "instruction": "Acomoda los 6 pasos con ▲▼ y verifica.",
+      "items": [
+        "Pide que te entreviste hasta tener el plan",
+        "Revisa el plan y corrige lo que no va",
+        "Abre un chat limpio con el plan escrito",
+        "Pide que repita la meta y sus suposiciones",
+        "Vigila los primeros pasos",
+        "Recibe el resultado con su prueba"
+      ],
+      "explanation": "Primero sacas los detalles y decides. Luego construyes en limpio, confirmas que entendió, vigilas el arranque y al final pides la prueba."
+    },
+    {
+      "id": "2.recall",
+      "title": "Explícalo con tus palabras",
+      "section": "bz",
+      "type": "cards",
+      "cards": [
+        {
+          "type": "recall",
+          "q": "Escribe de memoria las partes de un buen encargo y por qué importa la última.",
+          "hint": "Son cuatro, más una razón.",
+          "keywords": [
+            "meta",
+            "contexto",
+            "límites",
+            "terminado"
+          ],
+          "model": "Un buen encargo lleva la meta, que es el resultado que quiero; el contexto, que dice para quién es y qué debe saber; los límites, que son lo que no puede tocar ni enviar; y cómo se ve terminado, con su prueba. Ayuda sumar una frase con el porqué. La última parte importa porque sin ella el agente se detiene cuando el trabajo «se ve listo», y entonces la revisión completa me toca a mí.",
+          "explanation": "Si olvidaste «terminado», no eres el único: es la parte que más se omite."
+        },
+        {
+          "type": "recall",
+          "q": "Un amigo escribe sus prompts con mayúsculas, «piensa paso a paso» y «eres un experto». ¿Qué le dices?",
+          "hint": "Los parches de ayer.",
+          "keywords": [
+            "mayúsculas",
+            "esfuerzo",
+            "prueba",
+            "candado"
+          ],
+          "model": "Le digo que eso eran parches para modelos viejos. Las mayúsculas hoy hacen que el modelo exagere la regla; si una regla no admite excepción, va como candado. «Paso a paso» ya no es el control: eso lo mueve el nivel de esfuerzo. El rol de experto cambia el tono, no la exactitud. Le sirve más decir para quién es, dar el contexto y poner una prueba concreta que se pase o no se pase.",
+          "explanation": "Lo que sí sigue vigente: ser claro, dar contexto y mostrar un ejemplo del formato."
+        }
+      ]
+    },
+    {
+      "id": "2.flash",
+      "title": "Flashcards del Módulo 2",
+      "section": "bz",
+      "type": "flashcards",
+      "cards": [
+        {
+          "q": "Las 4 partes del encargo",
+          "a": "Meta, contexto, límites y terminado."
+        },
+        {
+          "q": "¿Qué agrega el porqué?",
+          "a": "Deja que el agente decida bien lo que no le dijiste."
+        },
+        {
+          "q": "Frase para una idea vaga",
+          "a": "«Entrevístame hasta poder escribir el plan, y no construyas aún.»"
+        },
+        {
+          "q": "¿Por qué construir en un chat nuevo?",
+          "a": "Porque el plan trae lo decidido, sin las ideas descartadas."
+        },
+        {
+          "q": "Frase para atrapar malentendidos",
+          "a": "«Explícame mi meta con tus palabras y dime tus tres suposiciones.»"
+        },
+        {
+          "q": "¿Para qué sirve «sé ambicioso»?",
+          "a": "Para decir el tamaño de lo que quieres, no para que se esfuerce más."
+        },
+        {
+          "q": "Atacar la premisa",
+          "a": "Pedir que intenten tirar tu idea antes de construirla."
+        },
+        {
+          "q": "Los dos lados de la balanza",
+          "a": "Di el costo de actuar y el de no actuar. Si no, exagera uno."
+        },
+        {
+          "q": "En lugar de «piensa paso a paso»…",
+          "a": "Sube el nivel de esfuerzo."
+        },
+        {
+          "q": "En lugar de «calcula con cuidado»…",
+          "a": "Dale una fórmula o un programa."
+        },
+        {
+          "q": "Regla de las dos correcciones",
+          "a": "A la tercera, chat nuevo con lo aprendido."
+        },
+        {
+          "q": "Una buena corrección tiene…",
+          "a": "Qué viste, qué esperabas y dónde."
+        },
+        {
+          "q": "Error repetido dos veces",
+          "a": "Se vuelve regla escrita o prueba."
+        }
+      ]
+    }
+  ]
+}

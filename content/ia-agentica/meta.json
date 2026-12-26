@@ -1,0 +1,150 @@
+{
+  "id": "ia-agentica",
+  "title": "IA con agentes",
+  "subtitle": "De pedir bien a dirigir agentes · 9 módulos",
+  "description": "Aprende a dirigir agentes de IA sin programar: encargos claros, contexto, verificación, skills, autonomía, seguridad y criterio. Basado en fuentes de 2025 y 2026, con el respaldo de cada idea. Cerrado el 24 de diciembre de 2026.",
+  "icon": "🤖",
+  "color": "#6C5CE7",
+  "structure": "modules",
+  "units": [
+    {
+      "id": "m1",
+      "title": "Módulo 1 — De preguntar a dirigir",
+      "subtitle": "Chat, flujo y agente, dónde falla y tu punto de partida",
+      "coverage": "Bases",
+      "diagnostic": {
+        "file": "m1-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m1-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Módulo 2 — El encargo: pedir para que salga bien",
+      "subtitle": "Meta, contexto, límites y terminado",
+      "coverage": "Prompts",
+      "diagnostic": {
+        "file": "m2-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m2-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Módulo 3 — Contexto y memoria",
+      "subtitle": "Ventana, archivo de reglas, relevos y memoria",
+      "coverage": "Contexto",
+      "diagnostic": {
+        "file": "m3-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m3-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Módulo 4 — Verificar: de «ya quedó» a la prueba",
+      "subtitle": "Evidencia, pruebas propias y revisión",
+      "coverage": "Verificación",
+      "diagnostic": {
+        "file": "m4-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m4-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Módulo 5 — Herramientas, skills y candados",
+      "subtitle": "Reglas, skills, conectores y candados",
+      "coverage": "Herramientas",
+      "diagnostic": {
+        "file": "m5-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m5-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Módulo 6 — Autonomía: soltar poco a poco",
+      "subtitle": "Escalera de confianza, rutinas y equipos",
+      "coverage": "Autonomía",
+      "diagnostic": {
+        "file": "m6-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m6-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Módulo 7 — Seguridad: qué puede tocar y qué puede salir mal",
+      "subtitle": "Órdenes escondidas, regla de dos y permisos",
+      "coverage": "Seguridad",
+      "diagnostic": {
+        "file": "m7-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m7-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m8",
+      "title": "Módulo 8 — De primera mano: cómo trabajan quienes lo construyen",
+      "subtitle": "Doce prácticas de quien creó la herramienta, y su contrapeso",
+      "coverage": "De primera mano",
+      "diagnostic": {
+        "file": "m8-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m8-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "m9",
+      "title": "Módulo 9 — Criterio, costo y tu propio sistema",
+      "subtitle": "Modelo, costo, exceso de confianza y plan mensual",
+      "coverage": "Criterio",
+      "diagnostic": {
+        "file": "m9-diagnostic.json",
+        "passingScore": 80
+      },
+      "unitQuiz": {
+        "file": "m9-quiz.json",
+        "passingScore": 75
+      }
+    },
+    {
+      "id": "mock",
+      "title": "Examen final — IA con agentes",
+      "subtitle": "40 preguntas · 60 min · pasas con 32",
+      "coverage": "Los 9 módulos · preguntas propias",
+      "kind": "mock-exam"
+    },
+    {
+      "id": "glosario",
+      "title": "Glosario de IA con agentes",
+      "subtitle": "Tarjetas · 3 bloques de repaso",
+      "coverage": "Términos en inglés explicados en español"
+    }
+  ]
+}
