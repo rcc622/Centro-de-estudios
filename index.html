@@ -3531,7 +3531,7 @@ function renderLesson(){
         <div style="flex:1;margin:0 12px">
           <div class="progress-wrap"><div class="progress-bar" style="width:${pct}%"></div></div>
         </div>
-        ${'speechSynthesis' in window || lesson.audio ? `<button class="back-btn listen-btn" ${lesson.audio ? `data-src="${lesson.audio.src}"` : ''} onclick="listenCard(this)" aria-label="${lesson.audio ? 'Escuchar la lección' : 'Escuchar esta tarjeta'}">🎧</button>` : ''}
+        ${'speechSynthesis' in window || lesson.audio ? `<button class="back-btn listen-btn" ${lesson.audio ? `data-src="${lesson.audio.src}"` : ''} onclick="listenCard(this)" aria-label="${lessonAudioFor(lesson, card) ? 'Escuchar la lección' : 'Escuchar esta tarjeta'}">🎧</button>` : ''}
         <div class="stat stat-hearts"><span class="ico">${DB.hearts > 0 ? '❤️' : '💔'}</span>${DB.hearts}</div>
       </div>
     </div>
@@ -6215,6 +6215,11 @@ function cardSpeechText(card, answered){
     default: return t(card.q || card.title || card.h || card.body);
   }
 }
+// ¿🎧 toca la grabación en esta tarjeta? En preguntas no: la grabación de un
+// caso dice la respuesta, y las preguntas de lectura no están grabadas.
+function lessonAudioFor(lesson, card){
+  return !!lesson.audio && lesson.type !== 'scenario' && !['mcq','fill','recall'].includes(card?.type);
+}
 function listenCard(btn){
   const course = COURSES[CURRENT.courseId];
   const day = course?.days.find(d => d.id === CURRENT.dayId);
@@ -6223,7 +6228,9 @@ function listenCard(btn){
   // Con audio grabado, 🎧 usa el reproductor (sigue con la pantalla bloqueada).
   // Si la lección tiene marcas, arranca en la tarjeta que estás viendo.
   if(card?.type === 'audio-embed'){ playerPlay(course.id, card.src); return; }
-  if(lesson?.audio){ playerPlay(course.id, lesson.audio.src, lesson.audio.marks?.[LESSON_STATE.cardIdx]); return; }
+  if(lesson?.audio && (lessonAudioFor(lesson, card) || (PLAYER_Q.tracks[PLAYER_Q.i]?.src === lesson.audio.src && !PLAYER.paused))){
+    playerPlay(course.id, lesson.audio.src, lesson.audio.marks?.[LESSON_STATE.cardIdx]); return;
+  }
   const txt = cardSpeechText(card, LESSON_STATE.answers?.[LESSON_STATE.cardIdx]);
   if(!txt.trim()){ showToast('Esta tarjeta no tiene texto para leer', 1600); return; }
   speakText(txt, null, btn);
@@ -6288,7 +6295,10 @@ const mmss = s => Math.floor((s||0)/60) + ':' + String(Math.floor((s||0)%60)).pa
 // Reproduce una pista del curso; si ya es la actual, pausa o reanuda.
 function playerPlay(courseId, src, at){
   haptic(HAPTIC.tap);
-  if(PLAYER_Q.tracks[PLAYER_Q.i]?.src === src){ playerToggle(); return; }
+  if(PLAYER_Q.tracks[PLAYER_Q.i]?.src === src){
+    if(PLAYER.paused && at > PLAYER.currentTime) PLAYER.currentTime = at; // ya pasaste de ahí
+    playerToggle(); return;
+  }
   const tracks = playerTracks(courseId);
   PLAYER_Q = {courseId, tracks, i:-1};
   playerLoad(tracks.findIndex(t => t.src === src), at);

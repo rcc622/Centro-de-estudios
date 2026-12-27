@@ -8,7 +8,7 @@
 //     si hay versión nueva. Si offline, sirve lo cacheado.
 //
 // Cómo invalidar el cache: bumpear CACHE_VERSION (forces purge en activate).
-const CACHE_VERSION = 'cer-v2026-12-26';
+const CACHE_VERSION = 'cer-v2026-12-26b';
 // Audios aparte: no se borran al publicar una versión nueva de la app (su
 // nombre de archivo ya trae la versión, ej. audio-m1-v2.mp3).
 const AUDIO_CACHE = 'cer-audio';

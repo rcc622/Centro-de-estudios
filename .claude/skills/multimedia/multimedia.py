@@ -69,10 +69,11 @@ def cmd_status():
             if not rec:
                 continue
             aud = next((k for k in rec['cards'] if k.get('type') == 'audio-embed'), None)
-            ok = aud and os.path.exists(aud['src'])
+            narrada = any(l.get('audio') for l in d.get('lessons', []))  # ver lecciones.py
+            ok = narrada or (aud and os.path.exists(aud['src']))
             if not ok:
                 faltan += 1
-            print(f'   {u["id"]:8} guion={"sí" if u["id"] in g else "NO":2}  audio={"sí" if ok else "NO"}')
+            print(f'   {u["id"]:8} guion={"sí" if u["id"] in g else "NO":2}  audio={"lecciones completas" if narrada else "sí" if ok else "NO"}')
     print(f'\nUnidades con recall sin audio: {faltan}')
 
 def cmd_compress(src, cid, uid):

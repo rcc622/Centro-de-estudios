@@ -695,7 +695,7 @@ Botón 🔊 en las dos caras de cada flashcard y en cada término del glosario (
 Chrome en Android corta `speechSynthesis` en cuanto la app deja de verse, así que la voz del sistema no sirve para oír con el celular bloqueado. Un archivo de audio sí sigue. El reproductor (`PLAYER`, sección REPRODUCTOR de `index.html`) es un solo `Audio` fuera del DOM que `render()` reemplaza: cambiar de tarjeta o de vista no lo corta.
 
 - **Pistas de un curso** (`playerTracks`): en orden, cada `lesson.audio` y cada tarjeta `audio-embed`. Al terminar una, sigue la otra. Si el curso tiene al menos una, su vista muestra «Escuchar el curso».
-- **Lección narrada:** campo opcional en la lección. Con él, 🎧 toca la grabación en vez de la voz del sistema y arranca en la tarjeta visible.
+- **Lección narrada:** campo opcional en la lección. Con él, 🎧 toca la grabación en vez de la voz del sistema y arranca en la tarjeta visible (en preguntas y casos sigue la voz del sistema, porque la grabación de un caso dice la respuesta). Se generan con `.claude/skills/multimedia/lecciones.py`; hoy las tiene Scrum completo.
   ```json
   { "id": "1.1", "title": "Qué es Scrum", "audio": { "src": "content/scrum-sfc/assets/audio-1.1-v1.mp3", "duration": "1:48", "marks": [0, 14.2, 39.8] }, "cards": [...] }
   ```
@@ -878,7 +878,7 @@ Validaciones mentales:
 
 Claude Code tiene conectado el MCP de ElevenLabs. Twilio está importado dentro de ElevenLabs (no hay MCP de Twilio aparte).
 
-- **Cobertura (2026-11-13):** meta-410 día 1-6, meta-400 módulo 1-7, paneles-corella módulo 1. Las unidades sin recall (glosarios, simulacros) no llevan audio. Guiones de cada curso en `source/<curso>/audio/guiones.md`.
+- **Cobertura (2026-12-26):** resúmenes en meta-410 día 1-6, meta-400 módulo 1-7 y paneles-corella módulo 1; lecciones completas en scrum-sfc (24, 40 min). Las unidades sin recall (glosarios, simulacros) no llevan audio. Guiones de cada curso en `source/<curso>/audio/guiones.md`.
 - **Resúmenes en audio** (meta-410, día 1 a 6): voz **Randy De Rosas** (`voice_id` EQdYdxpkGKpMCC5nZMgi, acento mexicano), modelo `eleven_v4`. Son la primera tarjeta de cada lección `N.recall`: escuchas el resumen y luego lo explicas con tus palabras. Costo real: ~5,650 créditos (~$1 USD) los 6. El guion sale de las respuestas modelo de los recall de ese día, así que no mete material nuevo.
 - **Video** (piloto): 5 s, 720p, `bytedance-seedance-v2.5`, ~14,000 créditos (~$2.55 USD) por clip. Caro para lo que dura: úsalo solo para metáforas visuales puntuales. Se sube a YouTube unlisted y entra con `video-embed`. Nunca al repo.
 - **Tutor por llamada**: agente de ElevenLabs "Tutor · Centro de Estudios" (`agent_0701m79qrsa0e1gvcga8sqhj1vdm`, rama `agtbrch_8401m79qrtcffw8r1283wnd9p7kh`), en español y con voz Randy. Cubre los 3 cursos activos; pregunta primero cuál repasar. Hace repaso activo: una pregunta a la vez, te pide explicarlo con tus palabras y te dice qué concepto te faltó. Bases de conocimiento (una por curso, generadas con `multimedia.py kb <curso>` en `source/<curso>/tutor/kb-tutor.txt` y leídas por ElevenLabs desde la URL raw de GitHub):

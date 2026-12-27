@@ -43,6 +43,22 @@ Herramienta: `python3 .claude/skills/multimedia/multimedia.py` (correr desde la 
    recall, `multimedia.py status` en 0 pendientes.
 8. **CLAUDE.md** (sección Multimedia): anotar los IDs de documentos nuevos del tutor.
 
+## Lecciones completas (`lesson.audio`)
+
+Para oír un curso entero con el celular bloqueado. Sustituye al resumen de 1 min: una unidad
+con lecciones narradas no necesita `audio-embed`. Piloto: Scrum (2026-12-26), 24 lecciones,
+40 min, 18,100 créditos. **Pide el sí de Randall con el costo antes de grabar otro curso.**
+
+1. `lecciones.py guion <curso>` → `source/<curso>/audio/lecciones.json`. Revísalo a mano:
+   tablas, símbolos, montos y corchetes (`[x]` es una instrucción para la voz, no texto).
+2. En ElevenLabs: un flow, un nodo `tts` por lección (`creative_add_flow_node`, eleven_v4, voz
+   Randy, texto de `lecciones.py texto <curso> <lección>`) y una sola corrida por cada 20 nodos
+   (`creative_run_flow_nodes`, `generations_count` 1, primero con `estimate_only`).
+   Costo medido: ~0.5 créditos por carácter. Una lección de más de ~2,500 caracteres pasa de 1 MB.
+3. Bajar los mp3 como `<lección>.mp3` a una carpeta y `lecciones.py insert <curso> <carpeta>`.
+   La carpeta debe traer solo lo nuevo: cada corrida crea una versión nueva del archivo.
+4. Subir `CACHE_VERSION` en `sw.js`.
+
 ## Reglas
 
 - Audio: mono 48 kbps, <1 MB, nombre versionado (`-v2` si se regenera, por el caché del service worker).
