@@ -8,7 +8,10 @@
 //     si hay versión nueva. Si offline, sirve lo cacheado.
 //
 // Cómo invalidar el cache: bumpear CACHE_VERSION (forces purge en activate).
-const CACHE_VERSION = 'cer-v2026-12-24';
+const CACHE_VERSION = 'cer-v2026-12-26';
+// Audios aparte: no se borran al publicar una versión nueva de la app (su
+// nombre de archivo ya trae la versión, ej. audio-m1-v2.mp3).
+const AUDIO_CACHE = 'cer-audio';
 
 // Lista de assets críticos que se precargan al instalar el SW. La app
 // arranca con esto disponible sin red. El resto se cachea on-demand.
@@ -52,7 +55,7 @@ self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
       .then(names => Promise.all(
-        names.filter(n => n !== CACHE_VERSION).map(n => caches.delete(n))
+        names.filter(n => n !== CACHE_VERSION && n !== AUDIO_CACHE).map(n => caches.delete(n))
       ))
       .then(() => self.clients.claim())
   );
@@ -62,8 +65,12 @@ self.addEventListener('fetch', e => {
   if(e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
   if(url.origin !== self.location.origin) return;
-  // Audio/video piden por rangos (206). La Cache API no guarda respuestas
-  // parciales y Safari exige 206: que esas peticiones vayan directo a la red.
+  if(/\/assets\/.*\.(mp3|m4a|ogg)$/i.test(url.pathname)){
+    e.respondWith(serveAudio(e.request));
+    return;
+  }
+  // Video pide por rangos (206) y la Cache API no guarda respuestas
+  // parciales: esas peticiones van directo a la red.
   if(e.request.headers.has('range')) return;
 
   e.respondWith(
@@ -89,3 +96,34 @@ self.addEventListener('fetch', e => {
     )
   );
 });
+
+// Audio de los cursos: se baja completo UNA vez, se guarda y de ahí se sirve,
+// también sin red. El reproductor pide por rangos, así que la respuesta 206 se
+// arma aquí. _bajando evita bajar dos veces el mismo archivo en paralelo.
+const _bajando = new Map();
+async function audioCompleto(url){
+  const cache = await caches.open(AUDIO_CACHE);
+  const hit = await cache.match(url);
+  if(hit) return hit;
+  if(!_bajando.has(url)){
+    _bajando.set(url, fetch(url).then(async r => {
+      if(r.status === 200) await cache.put(url, r.clone());
+      return r;
+    }).finally(() => _bajando.delete(url)));
+  }
+  return (await _bajando.get(url)).clone();
+}
+async function serveAudio(req){
+  const resp = await audioCompleto(req.url);
+  const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.get('range') || '');
+  if(!m || resp.status !== 200) return resp;
+  const blob = await resp.blob();
+  const ini = +m[1], fin = m[2] ? Math.min(+m[2], blob.size - 1) : blob.size - 1;
+  if(ini > fin) return new Response(null, {status: 416, headers: {'Content-Range': `bytes */${blob.size}`}});
+  return new Response(blob.slice(ini, fin + 1), {status: 206, headers: {
+    'Content-Type': resp.headers.get('Content-Type') || 'audio/mpeg',
+    'Content-Range': `bytes ${ini}-${fin}/${blob.size}`,
+    'Content-Length': String(fin - ini + 1),
+    'Accept-Ranges': 'bytes'
+  }});
+}

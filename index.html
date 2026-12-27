@@ -579,8 +579,10 @@ button.rm-b{cursor:pointer}
 .audio-embed-head .audio-info{flex:1;min-width:0}
 .audio-embed-head .audio-title{font-weight:800;font-size:14.5px;line-height:1.2;margin-bottom:3px}
 .audio-embed-head .audio-source{font-size:11px;opacity:.85;font-weight:600}
-.audio-player{width:100%;display:block;border-radius:10px;background:rgba(0,0,0,.18);height:42px}
-.audio-player::-webkit-media-controls-panel{background:rgba(255,255,255,.95)}
+.audio-embed-btn{width:100%;min-height:46px;border:none;border-radius:12px;background:#fff;color:#0B6B31;font:800 15px/1 inherit;font-family:inherit;cursor:pointer}
+.audio-embed-btn:active{transform:scale(.98)}
+.audio-embed-btn svg,.day-status svg{width:22px;height:22px;fill:currentColor;vertical-align:-6px;margin-right:4px}
+.day-status[data-course]{color:#156AD8}
 .audio-card:active{transform:scale(.98)}
 .audio-card .audio-ico{font-size:30px;flex-shrink:0;line-height:1}
 .audio-card .audio-info{flex:1;min-width:0}
@@ -1229,6 +1231,24 @@ button.rm-b{cursor:pointer}
 .cert-note{font-size:12px;color:#6C6E71;text-align:center;line-height:1.5;margin:0 6px 14px}
 .listen-btn{font-size:18px;margin-right:8px;flex-shrink:0}
 .listen-btn.on{background:#EAF2FE;border-color:#156AD8;animation:speakPulse .9s ease-in-out infinite}
+
+/* ============ REPRODUCTOR (audio grabado, sigue con pantalla bloqueada) ============ */
+.plr{flex-shrink:0;position:relative;display:flex;align-items:center;gap:2px;padding:10px 6px 6px 16px;background:#F0F6FF;border-top:1px solid #CFE0F7}
+.plr-info{flex:1;min-width:0}
+.plr-title{font-size:13.5px;font-weight:800;color:#1C1E21;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plr-sub{font-size:11.5px;font-weight:600;color:#565A60;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px;font-variant-numeric:tabular-nums}
+.plr-btn{width:44px;height:44px;flex-shrink:0;border:none;background:none;border-radius:50%;color:#156AD8;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.plr-btn svg{width:22px;height:22px;fill:currentColor}
+.plr-btn:active{background:#DCE9FC}
+.plr-btn:disabled{opacity:.3}
+.plr-btn.main{background:#156AD8;color:#fff}
+.plr-btn.x{color:#565A60}
+.plr-seek{position:absolute;left:0;right:0;top:-10px;width:100%;height:20px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.plr-seek::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,#156AD8 var(--p,0%),#CFE0F7 var(--p,0%))}
+.plr-seek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:#156AD8;border:none}
+.plr-seek::-moz-range-track{height:4px;background:linear-gradient(90deg,#156AD8 var(--p,0%),#CFE0F7 var(--p,0%))}
+.plr-seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#156AD8;border:none}
+.plr :focus-visible{outline:3px solid #FFA726;outline-offset:1px}
 </style>
 </head>
 <body>
@@ -1469,6 +1489,7 @@ let _battleAudio = null;
 function startBattleMusic(){
   if(DB.soundEnabled === false) return;
   stopBattleMusic();
+  PLAYER.pause();
   try {
     _battleAudio = new Audio('content/battles/music/battle-theme-a.mp3');
     _battleAudio.loop = true;
@@ -2859,6 +2880,7 @@ function render(){
   else if(VIEW === 'certificate') html = renderCertificate();
   else html = renderHome();
   app.innerHTML = icoize(html);
+  playerMount();
   updateStreakIcon();
   if(VIEW === 'day'){ restoreDayScroll(); initDayBlockBar(); }
 }
@@ -3096,6 +3118,7 @@ function renderCourse(){
         <p>${course.subtitle}</p>
       </div>
       ${readinessCardHtml(course.id)}
+      ${playerCourseHtml(course.id)}
       <div class="section-title">Plan de ${course.days.length} unidades</div>
       ${course.days.map((day, idx) => {
         const unlocked = isDayUnlocked(course.id, idx);
@@ -3441,9 +3464,7 @@ function renderLesson(){
             ${srcLbl}
           </div>
         </div>
-        <audio class="audio-player" controls preload="metadata" src="${card.src}">
-          Tu navegador no soporta audio HTML5. <a href="${card.src}" target="_blank">Descargar</a>.
-        </audio>
+        <button class="audio-embed-btn" data-src="${card.src}" onclick="playerPlay('${course.id}','${card.src}')">Reproducir</button>
       </div>`;
   } else if(card.type === 'video-embed'){
     // Convierte URL de YouTube/Vimeo en embed iframe
@@ -3510,7 +3531,7 @@ function renderLesson(){
         <div style="flex:1;margin:0 12px">
           <div class="progress-wrap"><div class="progress-bar" style="width:${pct}%"></div></div>
         </div>
-        ${'speechSynthesis' in window ? `<button class="back-btn listen-btn" onclick="listenCard(this)" aria-label="Escuchar esta tarjeta">🎧</button>` : ''}
+        ${'speechSynthesis' in window || lesson.audio ? `<button class="back-btn listen-btn" ${lesson.audio ? `data-src="${lesson.audio.src}"` : ''} onclick="listenCard(this)" aria-label="${lesson.audio ? 'Escuchar la lección' : 'Escuchar esta tarjeta'}">🎧</button>` : ''}
         <div class="stat stat-hearts"><span class="ico">${DB.hearts > 0 ? '❤️' : '💔'}</span>${DB.hearts}</div>
       </div>
     </div>
@@ -4118,6 +4139,7 @@ function roadmapTour(i){
   R.tour = i; R.open = null; roadmapRender();
   setTimeout(() => document.querySelector('.rm-stage.on')?.scrollIntoView({block:'start', behavior:'smooth'}), 30);
   if(!('speechSynthesis' in window)) return;
+  PLAYER.pause();
   const token = R.token = Math.random();
   const frases = lesson.stages[i].say.match(/[^.!?]+[.!?]+/g) || [lesson.stages[i].say];
   const voz = speechSynthesis.getVoices().find(v => /es[-_]MX/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^es/i.test(v.lang));
@@ -6159,6 +6181,7 @@ function speakText(text, lang, btn){
     if(ult && (ult.length + t.length) < 220) trozos[trozos.length-1] = ult + ' ' + t;
     else trozos.push(t.length > 400 ? t.slice(0, 400) : t);
   }
+  PLAYER.pause();
   const off = () => { btn?.classList.remove('on'); if(_speakBtn === btn) _speakBtn = null; };
   _speakBtn = btn;
   btn?.classList.add('on');
@@ -6197,9 +6220,10 @@ function listenCard(btn){
   const day = course?.days.find(d => d.id === CURRENT.dayId);
   const lesson = day?.lessons.find(l => l.id === CURRENT.lessonId);
   const card = lesson?.cards?.[LESSON_STATE.cardIdx];
-  // En una tarjeta de audio, 🎧 reproduce el audio grabado, no la voz sintética
-  const player = card?.type === 'audio-embed' && document.querySelector('audio.audio-player');
-  if(player){ stopSpeak(); if(player.paused) player.play().catch(() => {}); else player.pause(); return; }
+  // Con audio grabado, 🎧 usa el reproductor (sigue con la pantalla bloqueada).
+  // Si la lección tiene marcas, arranca en la tarjeta que estás viendo.
+  if(card?.type === 'audio-embed'){ playerPlay(course.id, card.src); return; }
+  if(lesson?.audio){ playerPlay(course.id, lesson.audio.src, lesson.audio.marks?.[LESSON_STATE.cardIdx]); return; }
   const txt = cardSpeechText(card, LESSON_STATE.answers?.[LESSON_STATE.cardIdx]);
   if(!txt.trim()){ showToast('Esta tarjeta no tiene texto para leer', 1600); return; }
   speakText(txt, null, btn);
@@ -6226,6 +6250,167 @@ function stopSpeak(){
   speechSynthesis.cancel();
   _speakBtn?.classList?.remove('on');
   _speakBtn = null;
+}
+
+// ============================================================
+// REPRODUCTOR — audio grabado que sigue sonando con la pantalla
+// bloqueada o en otra app. Android corta speechSynthesis en cuanto la
+// app deja de verse; un archivo de audio no. Vive fuera del DOM que
+// render() reemplaza, así que cambiar de tarjeta o de vista no lo corta.
+// Pistas de un curso: lesson.audio (lección narrada) y tarjetas audio-embed.
+// ============================================================
+const PLAYER = new Audio();
+let PLAYER_Q = {courseId:null, tracks:[], i:-1};
+const PLAYER_KEY = 'cer_player'; // dónde te quedaste, por curso (aparte de cer_v1)
+const PLR_SVG = {
+  play:  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',
+  prev:  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zM9.5 12l8.5 6V6z"/></svg>',
+  next:  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>',
+  close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>'
+};
+
+function playerTracks(courseId){
+  const out = [];
+  for(const d of COURSES[courseId]?.days || []) for(const l of d.lessons || []){
+    if(l.audio?.src) out.push({src:l.audio.src, dur:l.audio.duration, title:l.title, unit:d.title});
+    for(const c of l.cards || []) if(c?.type === 'audio-embed') out.push({src:c.src, dur:c.duration, title:c.title || l.title, unit:d.title});
+  }
+  return out;
+}
+function playerSaved(){ try { return JSON.parse(localStorage.getItem(PLAYER_KEY)) || {}; } catch(e){ return {}; } }
+function playerSave(){
+  const t = PLAYER_Q.tracks[PLAYER_Q.i]; if(!t) return;
+  try { localStorage.setItem(PLAYER_KEY, JSON.stringify({...playerSaved(), [PLAYER_Q.courseId]: {src:t.src, t:PLAYER.ended ? 0 : PLAYER.currentTime}})); } catch(e){}
+}
+const mmss = s => Math.floor((s||0)/60) + ':' + String(Math.floor((s||0)%60)).padStart(2,'0');
+
+// Reproduce una pista del curso; si ya es la actual, pausa o reanuda.
+function playerPlay(courseId, src, at){
+  haptic(HAPTIC.tap);
+  if(PLAYER_Q.tracks[PLAYER_Q.i]?.src === src){ playerToggle(); return; }
+  const tracks = playerTracks(courseId);
+  PLAYER_Q = {courseId, tracks, i:-1};
+  playerLoad(tracks.findIndex(t => t.src === src), at);
+}
+function playerPlayCourse(courseId){
+  if(PLAYER_Q.courseId === courseId){ haptic(HAPTIC.tap); playerToggle(); return; }
+  const tracks = playerTracks(courseId), last = playerSaved()[courseId];
+  const t = tracks.find(x => x.src === last?.src);
+  playerPlay(courseId, (t || tracks[0]).src, t ? last.t : 0);
+}
+function playerLoad(i, at){
+  const t = PLAYER_Q.tracks[i]; if(!t) return;
+  stopSpeak();
+  PLAYER_Q.i = i;
+  PLAYER.src = t.src;
+  if(at) PLAYER.currentTime = at;
+  PLAYER.play().catch(() => {});
+  if('mediaSession' in navigator){
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: t.title, artist: COURSES[PLAYER_Q.courseId]?.title || '', album: t.unit,
+      artwork: [{src:'icon-192.png', sizes:'192x192', type:'image/png'}, {src:'icon-512.png', sizes:'512x512', type:'image/png'}]
+    });
+    playerAction('previoustrack', playerPrev);
+    playerAction('nexttrack', PLAYER_Q.tracks[i+1] ? playerNext : null);
+  }
+  // Deja lista la siguiente (sw.js la guarda) para que el cambio de pista
+  // no dependa de la red con el celular bloqueado.
+  const sig = PLAYER_Q.tracks[i+1];
+  if(sig && navigator.serviceWorker?.controller) fetch(sig.src).catch(() => {});
+  playerMount();
+}
+function playerToggle(){ if(PLAYER.paused){ stopSpeak(); PLAYER.play().catch(() => {}); } else PLAYER.pause(); }
+function playerNext(){ playerLoad(PLAYER_Q.i + 1); }
+function playerPrev(){ if(PLAYER.currentTime > 3 || PLAYER_Q.i === 0) PLAYER.currentTime = 0; else playerLoad(PLAYER_Q.i - 1); }
+function playerClose(){
+  PLAYER.pause(); playerSave();
+  PLAYER_Q = {courseId:null, tracks:[], i:-1};
+  PLAYER.removeAttribute('src'); PLAYER.load();
+  if('mediaSession' in navigator) navigator.mediaSession.metadata = null;
+  document.getElementById('plr')?.remove();
+  playerSync();
+}
+function playerAction(name, fn){ try { navigator.mediaSession.setActionHandler(name, fn); } catch(e){} }
+
+// Fila «Escuchar el curso» en la vista del curso (solo si hay audios).
+function playerCourseHtml(courseId){
+  const tr = playerTracks(courseId); if(!tr.length) return '';
+  const secs = tr.reduce((a, t) => a + String(t.dur || '0').split(':').reduce((m, x) => m*60 + (+x || 0), 0), 0);
+  const last = tr.find(t => t.src === playerSaved()[courseId]?.src);
+  return `
+    <div class="day-card" role="button" tabindex="0" onclick="playerPlayCourse('${courseId}')" onkeydown="if(event.key==='Enter')this.click()">
+      <div class="day-num">🎧</div>
+      <div class="day-info">
+        <div class="day-title">Escuchar el curso</div>
+        <div class="day-sub">${last ? `Sigue en: ${last.title}` : `${tr.length} audio${tr.length===1?'':'s'} · ${Math.max(1, Math.round(secs/60))} min · sigue con la pantalla bloqueada`}</div>
+      </div>
+      <div class="day-status" data-course="${courseId}"></div>
+    </div>`;
+}
+// Barra encima del menú o del botón de avance. En pantallas sin esas barras
+// (battle, celebraciones) no se muestra, pero el audio sigue.
+function playerMount(){
+  const t = PLAYER_Q.tracks[PLAYER_Q.i];
+  if(t){
+    let bar = document.getElementById('plr');
+    if(!bar){
+      bar = document.createElement('div');
+      bar.id = 'plr'; bar.className = 'plr';
+      bar.innerHTML = `
+        <input class="plr-seek" type="range" min="0" max="100" step="1" value="0" aria-label="Avance del audio" oninput="PLAYER.currentTime = this.value"/>
+        <div class="plr-info"><div class="plr-title"></div><div class="plr-sub"></div></div>
+        <button class="plr-btn" onclick="playerPrev()" aria-label="Anterior">${PLR_SVG.prev}</button>
+        <button class="plr-btn main" onclick="haptic(HAPTIC.tap);playerToggle()"></button>
+        <button class="plr-btn nx" onclick="playerNext()" aria-label="Siguiente audio">${PLR_SVG.next}</button>
+        <button class="plr-btn x" onclick="playerClose()" aria-label="Cerrar reproductor">${PLR_SVG.close}</button>`;
+    }
+    bar.querySelector('.plr-title').textContent = t.title;
+    bar.querySelector('.nx').disabled = !PLAYER_Q.tracks[PLAYER_Q.i+1];
+    const abajo = document.querySelector('#app > .action-bar, #app > .bnav');
+    if(abajo && abajo.previousElementSibling !== bar) abajo.before(bar);
+  }
+  playerSync();
+}
+function playerSync(){
+  const src = PLAYER_Q.tracks[PLAYER_Q.i]?.src, on = !!src && !PLAYER.paused;
+  document.querySelectorAll('.listen-btn[data-src]').forEach(b => b.classList.toggle('on', on && b.dataset.src === src));
+  document.querySelectorAll('.audio-embed-btn').forEach(b => { const ya = on && b.dataset.src === src; b.innerHTML = (ya ? PLR_SVG.pause : PLR_SVG.play) + (ya ? 'Pausar' : 'Reproducir'); });
+  document.querySelectorAll('.day-status[data-course]').forEach(b => { b.innerHTML = on && b.dataset.course === PLAYER_Q.courseId ? PLR_SVG.pause : PLR_SVG.play; });
+  const bar = document.getElementById('plr'); if(!bar || !src) return;
+  const m = bar.querySelector('.main');
+  m.innerHTML = on ? PLR_SVG.pause : PLR_SVG.play;
+  m.setAttribute('aria-label', on ? 'Pausar' : 'Reproducir');
+  playerTick();
+}
+function playerTick(){
+  const bar = document.getElementById('plr'), t = PLAYER_Q.tracks[PLAYER_Q.i]; if(!bar || !t) return;
+  const d = PLAYER.duration || 0, c = PLAYER.currentTime, sk = bar.querySelector('.plr-seek');
+  sk.max = d || 100; sk.value = c;
+  sk.style.setProperty('--p', (d ? c/d*100 : 0) + '%');
+  sk.setAttribute('aria-valuetext', `${mmss(c)} de ${mmss(d)}`);
+  bar.querySelector('.plr-sub').textContent = `${mmss(c)} / ${d ? mmss(d) : (t.dur || '–')} · ${t.unit}`;
+}
+function playerPos(){
+  if(!('mediaSession' in navigator) || !isFinite(PLAYER.duration)) return;
+  try { navigator.mediaSession.setPositionState({duration:PLAYER.duration, position:Math.min(PLAYER.currentTime, PLAYER.duration), playbackRate:PLAYER.playbackRate}); } catch(e){}
+}
+PLAYER.addEventListener('play', playerSync);
+PLAYER.addEventListener('pause', () => { playerSync(); playerSave(); });
+PLAYER.addEventListener('ended', () => { if(PLAYER_Q.tracks[PLAYER_Q.i+1]) playerNext(); });
+PLAYER.addEventListener('loadedmetadata', () => { playerTick(); playerPos(); });
+PLAYER.addEventListener('seeked', () => { playerTick(); playerPos(); });
+PLAYER.addEventListener('timeupdate', () => { playerTick(); if(Math.floor(PLAYER.currentTime) % 10 === 0) playerSave(); });
+PLAYER.addEventListener('error', () => { if(PLAYER_Q.tracks[PLAYER_Q.i]){ playerSync(); showToast('No se pudo cargar el audio. Revisa tu conexión.', 2600, 'error'); } });
+// Un video de la lección también pausa el audio
+document.addEventListener('play', () => PLAYER.pause(), true);
+if('mediaSession' in navigator){
+  playerAction('play', () => { stopSpeak(); PLAYER.play().catch(() => {}); });
+  playerAction('pause', () => PLAYER.pause());
+  playerAction('seekto', e => { PLAYER.currentTime = e.seekTime; });
+  playerAction('seekbackward', e => { PLAYER.currentTime = Math.max(0, PLAYER.currentTime - (e.seekOffset || 10)); });
+  playerAction('seekforward', e => { PLAYER.currentTime = Math.min(PLAYER.duration || 0, PLAYER.currentTime + (e.seekOffset || 10)); });
+  playerAction('stop', () => playerClose());
 }
 
 // ============================================================

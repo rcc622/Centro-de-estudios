@@ -458,7 +458,7 @@ Estructura:
   "source": "NotebookLM Audio Overview"
 }
 ```
-- A diferencia de `audio-link` (que abre URL externa en pestaña nueva), este renderea `<audio controls>` HTML5 inline
+- A diferencia de `audio-link` (que abre URL externa en pestaña nueva), este muestra un botón que suena en el **reproductor** de la app (ver "Reproductor"): sigue con la pantalla bloqueada y al cambiar de tarjeta
 - `src` debe ser ruta **relativa** desde la raíz del repo (audio dentro de `content/<curso>/assets/`)
 - Soporta `.mp3`, `.m4a`, `.ogg`, `.wav`
 - Pesos: <5MB por archivo (GitHub Pages tiene 1GB total y 100GB/mes bandwidth)
@@ -690,6 +690,21 @@ Botón 🔊 en las dos caras de cada flashcard y en cada término del glosario (
 
 **Modo escuchar (🎧).** El header de toda lección estándar trae un botón 🎧 que lee en voz alta la tarjeta actual (`listenCard` → `cardSpeechText`): concept, tip, warn, quote, kvtable, mcq/fill (con la explicación si ya respondiste) y recall (con la respuesta modelo si ya la revelaste). `speakText` parte el texto en trozos de ~220 caracteres por oración y los encola, porque algunos motores de voz cortan los textos largos a la mitad. En una tarjeta `audio-embed`, 🎧 reproduce o pausa el audio grabado en vez de usar la voz sintética. `nextCard` y `exitLesson` cortan la voz.
 
+### Reproductor — audio que sigue con la pantalla bloqueada
+
+Chrome en Android corta `speechSynthesis` en cuanto la app deja de verse, así que la voz del sistema no sirve para oír con el celular bloqueado. Un archivo de audio sí sigue. El reproductor (`PLAYER`, sección REPRODUCTOR de `index.html`) es un solo `Audio` fuera del DOM que `render()` reemplaza: cambiar de tarjeta o de vista no lo corta.
+
+- **Pistas de un curso** (`playerTracks`): en orden, cada `lesson.audio` y cada tarjeta `audio-embed`. Al terminar una, sigue la otra. Si el curso tiene al menos una, su vista muestra «Escuchar el curso».
+- **Lección narrada:** campo opcional en la lección. Con él, 🎧 toca la grabación en vez de la voz del sistema y arranca en la tarjeta visible.
+  ```json
+  { "id": "1.1", "title": "Qué es Scrum", "audio": { "src": "content/scrum-sfc/assets/audio-1.1-v1.mp3", "duration": "1:48", "marks": [0, 14.2, 39.8] }, "cards": [...] }
+  ```
+  `marks` es el segundo en que empieza cada tarjeta (mismo orden que `cards`); opcional.
+- **Pantalla bloqueada:** Media Session API (título, curso, pausa, anterior, siguiente, adelantar).
+- **Sin red:** `sw.js` baja cada audio una sola vez a la caché `cer-audio`, que NO se borra al subir `CACHE_VERSION`. Al empezar una pista se deja lista la siguiente. Audio regenerado = nombre nuevo (`-v2`).
+- **Dónde te quedaste:** `localStorage` `cer_player`, aparte de `cer_v1`.
+- La voz del sistema, la música de los battles y los videos pausan el reproductor.
+
 ### Iconografía propia — `ICO` + `icoize()`
 
 La app tiene un set de 25 iconos propios (sólidos, con color, `viewBox` 24×24) en la constante `ICO`. Sustituyen a los emojis del sistema, que se ven distintos en cada teléfono y no son nuestros.
@@ -857,7 +872,7 @@ Validaciones mentales:
 - Imágenes: solo si pesan <300KB (comprimir/WebP antes de subir).
 - El service worker sirve `content/*/assets/` cache-first SIN revalidación: si cambias un asset, cámbiale el nombre de archivo.
 - **Excepción (decidida por Randall 2026-11-13): audios cortos dentro de la app.** Resúmenes de ~1 min, mono 48 kbps, **< 1 MB** cada uno, en `content/<curso>/assets/` con nombre versionado (`audio-day1-v1.mp3`; si se regenera → `-v2`). Se muestran con card `audio-embed`. El guion se guarda en `source/<curso>/audio/guiones.md`. Comando de compresión: `ffmpeg -i in.mp3 -ac 1 -b:a 48k content/<curso>/assets/audio-dayN-v1.mp3`. Video sigue FUERA del repo.
-- El service worker deja pasar directo a la red las peticiones con header `Range` (audio/video piden por rangos y la Cache API no guarda respuestas 206).
+- El service worker sirve el audio por rangos desde la caché `cer-audio` (ver "Reproductor"). El video con header `Range` pasa directo a la red.
 
 ### Multimedia con ElevenLabs y Twilio (2026-11-13)
 
